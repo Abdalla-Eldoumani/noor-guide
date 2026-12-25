@@ -35,6 +35,7 @@ export function StepByStep({ steps }: { steps: StepData[] }) {
   const number = new Intl.NumberFormat(locale);
   const [current, setCurrent] = useState(0);
   const [completed, setCompleted] = useState<Set<number>>(() => new Set());
+  const stepRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
 
@@ -43,9 +44,27 @@ export function StepByStep({ steps }: { steps: StepData[] }) {
     if (moved.current) headingRef.current?.focus();
   }, [current]);
 
+  // A link that ends in #step-5 opens on that step.
+  useEffect(() => {
+    const open = () => {
+      const number = Number(/^#step-(\d+)$/.exec(window.location.hash)?.[1]);
+      if (!(number >= 1 && number <= steps.length)) return;
+      setCurrent(number - 1);
+      stepRef.current?.scrollIntoView();
+    };
+    const frame = requestAnimationFrame(open);
+    window.addEventListener("hashchange", open);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", open);
+    };
+  }, [steps.length]);
+
   const goTo = (index: number) => {
     moved.current = true;
     setCurrent(index);
+    // Keeps the router's own state, so Back still works.
+    window.history.replaceState(window.history.state, "", `#step-${index + 1}`);
   };
 
   const finishCurrent = () => {
@@ -100,7 +119,11 @@ export function StepByStep({ steps }: { steps: StepData[] }) {
         })}
       </ol>
 
-      <section className="space-y-4 rounded-panel border border-rule px-5 py-6 sm:px-7">
+      <section
+        ref={stepRef}
+        id={`step-${current + 1}`}
+        className="scroll-mt-6 space-y-4 rounded-panel border border-rule px-5 py-6 sm:px-7"
+      >
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
           <p className="font-ui text-caption text-ink-2">
             {t("stepIndicator", { current: current + 1, total: steps.length })}
