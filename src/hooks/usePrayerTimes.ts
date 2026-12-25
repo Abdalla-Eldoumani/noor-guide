@@ -2,7 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { useNow } from "next-intl";
-import { fetchPrayerTimes, getNextPrayer, PrayerTimesError, type PrayerDay } from "@/lib/prayer-times";
+import {
+  fetchPrayerTimes,
+  getNextPrayer,
+  PrayerTimesError,
+  requestKey,
+  type PrayerDay,
+} from "@/lib/prayer-times";
 
 interface Result {
   key: string;
@@ -11,10 +17,10 @@ interface Result {
 }
 
 export function usePrayerTimes(lat: number | null, lng: number | null, method: number) {
-  const key = lat === null || lng === null ? null : `${lat},${lng},${method}`;
-  const [result, setResult] = useState<Result | null>(null);
-  // Re-renders once a minute so the next prayer moves on by itself.
+  // Re-renders once a minute, so the next prayer moves on and a new day loads by itself.
   const now = useNow({ updateInterval: 60000 });
+  const key = lat === null || lng === null ? null : requestKey(lat, lng, method, now);
+  const [result, setResult] = useState<Result | null>(null);
 
   useEffect(() => {
     if (key === null || lat === null || lng === null) return;
@@ -31,7 +37,7 @@ export function usePrayerTimes(lat: number | null, lng: number | null, method: n
     };
   }, [key, lat, lng, method]);
 
-  // A result for an earlier location or method does not count.
+  // A result for an earlier day, location or method does not count.
   const current = result && result.key === key ? result : null;
   const day = current?.day ?? null;
 
