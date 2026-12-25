@@ -15,7 +15,7 @@
     "progress": "Progress"
   },
   "home": {
-    "title": "Learn the foundations of Islam, one lesson at a time.",
+    "title": "Learn the foundations of Islam, from belief to your first prayer.",
     "subline": "Free, with no account, in English, Arabic and French.",
     "doorsLabel": "Where to begin",
     "shahadaTitle": "I have just taken my shahada",
@@ -30,7 +30,7 @@
     "sourcesHeading": "About the sources",
     "sourcesQuran": "The Arabic of the Quran is quoted from published editions of the text, with its surah and verse. Its meaning is given in the Saheeh International translation.",
     "sourcesHadith": "Each hadith gives its collection and number so you can look it up. Translations of hadith, du'as and the words said in prayer are our own unless marked otherwise.",
-    "sourcesReview": "Most of the rulings have not yet been checked by a scholar, so ask a local imam or teacher before relying on a detail. Where the schools of Islamic law differ, the lessons say so."
+    "sourcesReview": "No scholar has reviewed the rulings yet, so ask a local imam or teacher before relying on a detail. Where the schools of Islamic law differ, the lessons say so."
   },
   "path": {
     "lessons": "{count, plural, one {# lesson} other {# lessons}}",
@@ -53,6 +53,8 @@
     "partOf": "Part {number} of {total}",
     "partNumber": "Part {number}",
     "schoolsNote": "The schools of Islamic law differ on some details of this lesson. A local imam or teacher can explain them.",
+    "reviewNote": "No scholar has reviewed these rulings yet. Ask a local imam or teacher before you rely on a detail.",
+    "contentsLabel": "In this lesson",
     "markComplete": "Mark this part as done",
     "alreadyComplete": "You have finished this part.",
     "pagerLabel": "More parts",
@@ -99,7 +101,6 @@
     "onceStanding": "Once standing"
   },
   "surahs": {
-    "startHere": "Start here",
     "surahNumberLabel": "Surah {number}",
     "translationNote": "The English meanings on this page are the Saheeh International translation.",
     "playFullSurah": "Play the whole surah",
@@ -230,7 +231,8 @@
   },
   "footer": {
     "sourcesNote": "Each lesson names its sources: a surah and verse, a hadith collection and number, or the consensus of scholars.",
-    "copyright": "© {year} Noor Guide. Free and open source."
+    "copyright": "© {year} Noor Guide. Free and open source.",
+    "credit": "Made by <author>Abdalla Eldoumani</author>. <source>Source on GitHub</source>."
   },
   "breadcrumb": {
     "home": "Home",
