@@ -27,7 +27,7 @@ export function PathContents({ rows, detail = "length" }: { rows: ModuleSummary[
         const meta =
           detail === "progress"
             ? t("lessonsDone", { done: doneCount, total: row.lessons.length })
-            : `${t("lessons", { count: row.lessons.length })} · ${t("minutes", { minutes: row.minutes })}`;
+            : `${t("lessons", { count: row.lessons.length })}${locale === "ar" ? "،" : ","} ${t("minutes", { minutes: row.minutes })}`;
 
         return (
           <li key={row.id} className="border-b border-rule last:border-b-0">
