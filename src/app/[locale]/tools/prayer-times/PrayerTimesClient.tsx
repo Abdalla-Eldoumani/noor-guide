@@ -9,10 +9,10 @@ import { LocationPicker } from "@/components/tools/LocationPicker";
 import { LocationBar, LocationPrivacy } from "@/components/tools/LocationBar";
 import { PrayerTimesDisplay } from "@/components/tools/PrayerTimesDisplay";
 
-// "DD-MM-YYYY" as AlAdhan writes it.
+// "DD-MM-YYYY" as AlAdhan writes it, read and shown in UTC so no zone moves it to another day.
 function parseDay(value: string): Date {
   const [dd, mm, yyyy] = value.split("-").map(Number);
-  return new Date(yyyy, mm - 1, dd);
+  return new Date(Date.UTC(yyyy, mm - 1, dd));
 }
 
 export function PrayerTimesClient() {
@@ -29,6 +29,7 @@ export function PrayerTimesClient() {
   );
 
   const showTimes = location && !editing;
+  const date = day && format.dateTime(parseDay(day.date), { dateStyle: "long", timeZone: "UTC" });
 
   return (
     <div className="mt-8 space-y-8">
@@ -82,10 +83,12 @@ export function PrayerTimesClient() {
 
           {day && !loading && !error && (
             <section className="space-y-4">
-              {day.stale && (
+              {day.stale ? (
                 <p className="rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
-                  {t("staleNote", { date: format.dateTime(parseDay(day.date), { dateStyle: "long" }) })}
+                  {t("staleNote", { date: date ?? "" })}
                 </p>
+              ) : (
+                <p className="text-body text-ink">{date}</p>
               )}
               <PrayerTimesDisplay timings={day.timings} nextPrayer={day.stale ? null : nextPrayer} />
               {day.timezone && (
