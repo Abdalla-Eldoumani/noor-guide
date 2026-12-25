@@ -1,28 +1,17 @@
 #!/usr/bin/env node
 // Writes the Quran text for every cited passage into src/data/content/*.json
 // from a published edition in each locale: Uthmani, Saheeh International,
-// Hamidullah. It fetches; it never translates. That is what lets the content
-// claim `translation_provenance: "fetched"` truthfully.
+// Hamidullah. The six surahs of the surahs lesson are compared with their own
+// editions and never rewritten.
 //
-//   node scripts/fetch-scripture.mjs --check    report differences, write nothing
+//   node scripts/fetch-scripture.mjs --check    exit 1 if any field differs, write nothing
 //   node scripts/fetch-scripture.mjs            write the files and the manifest
 //
-// It also writes src/data/scripture-manifest.json, recording the ayah count and
-// a hash of the Arabic per passage so a reviewer can see at a glance whether a
-// passage changed.
+// src/data/scripture-manifest.json keeps a hash per passage and per surah, and
+// verify-citations.mjs compares the stored text with it on every build.
 //
-// Two things this deliberately does not do:
-//
-// Hadith is not fetched. An earlier version pulled hadith from the Encyclopedia
-// of Translated Prophetic Hadiths keyed by an id map. That map is now a
-// verification record (src/data/hadith-mapping.json) carrying no encyclopedia
-// ids, so the loop had nothing to key on and failed on every entry, including
-// the record's own `_readme`. Hadith Arabic is read from the collection by hand
-// and recorded there instead.
-//
-// A passage is not narrowed. If the reference names a range, the whole range is
-// written in all three locales. Storing a clause of the Arabic beside a
-// full-range translation is how the two came to describe different passages.
+// Hadith is not fetched: its Arabic is read from the collection by hand and
+// recorded in src/data/hadith-mapping.json.
 
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -31,22 +20,29 @@ import path from "node:path";
 
 const ROOT = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
 const CONTENT = path.join(ROOT, "src", "data", "content");
+const SURAHS = path.join(CONTENT, "surahs.json");
 const MANIFEST = path.join(ROOT, "src", "data", "scripture-manifest.json");
 const CHECK = process.argv.includes("--check") || process.argv.includes("--dry-run");
 
 const EDITIONS = { ar: "quran-uthmani", en: "en.sahih", fr: "fr.hamidullah" };
+const SURAH_EDITIONS = { ar: "quran.com imlaei", en: "quran.com 20 (Saheeh International)", fr: "fr.hamidullah" };
 
-// The field each locale lives in. These nodes predate the suffixed convention,
-// so English is the bare name.
+// The field each locale lives in; English has the bare name.
 const FIELDS = { ar: "arabic", en: "translation", fr: "translation_fr" };
 
 const ARABIC = /[؀-ۿ]/;
-const sha256 = (value) => createHash("sha256").update(value, "utf8").digest("hex");
 
-// The Uthmani edition carries the basmalah on the opening ayah of every surah
-// but al-Fatihah and at-Tawbah, where it is not part of the ayah. Matched
-// without diacritics because the edition's vowel marks are not stable enough to
-// compare against a literal.
+// The same vowel marks can be stored in two orders that look identical, and
+// the editions disagree on which one they use.
+const normalise = (value) => String(value ?? "").normalize("NFC");
+
+export function hashText(verses) {
+  const text = verses.flatMap((verse) => Object.values(FIELDS).map((field) => normalise(verse[field])));
+  return createHash("sha256").update(text.join("\n"), "utf8").digest("hex");
+}
+
+// The Uthmani edition puts the basmalah before the first ayah of every surah
+// but al-Fatihah and at-Tawbah, and it is not part of that ayah.
 const BASMALAH =
   /^[^\s]*ب[^\s]*س[^\s]*م[^\s]*\s+[^\s]*ل[^\s]*ل[^\s]*ه[^\s]*\s+[^\s]*ر[^\s]*ح[^\s]*م[^\s]*ن[^\s]*\s+[^\s]*ر[^\s]*ح[^\s]*ي[^\s]*م[^\s]*\s+/u;
 
@@ -115,10 +111,23 @@ export async function fetchQuranRange(reference) {
   };
 }
 
-// Every node carrying a parseable `reference` alongside stored scripture text
-// counts. Keying on `type === "quran"` missed nine passages, which is why their
-// English stayed a paraphrase while their French was a published edition.
-function eachQuranNode(data, visit) {
+async function fetchSurah(number) {
+  const quranCom = "https://api.quran.com/api/v4/quran";
+  const [arabic, english, french] = await Promise.all([
+    getJson(`${quranCom}/verses/imlaei?chapter_number=${number}`),
+    getJson(`${quranCom}/translations/20?chapter_number=${number}`),
+    getJson(`https://api.alquran.cloud/v1/surah/${number}/fr.hamidullah`),
+  ]);
+  return arabic.verses.map((verse, index) => ({
+    arabic: verse.text_imlaei,
+    translation: english.translations[index].text.replace(/<sup[^>]*>.*?<\/sup>/g, "").trim(),
+    translation_fr: french.data.ayahs[index].text.trim(),
+  }));
+}
+
+// Any node with a parseable `reference` beside stored text counts, whether or
+// not it carries a `type` tag.
+export function eachQuranNode(data, visit) {
   (function walk(node) {
     if (Array.isArray(node)) return node.forEach(walk);
     if (!node || typeof node !== "object") return;
@@ -131,7 +140,7 @@ function eachQuranNode(data, visit) {
 }
 
 async function main() {
-  const manifest = { quran: {} };
+  const manifest = { quran: {}, surahs: {} };
   const problems = [];
   const cache = new Map();
   let changed = 0;
@@ -166,7 +175,7 @@ async function main() {
 
       manifest.quran[canonical] = {
         ayahCount: verse.ayahCount,
-        sha256: sha256(verse.ar),
+        sha256: hashText([{ arabic: verse.ar, translation: verse.en, translation_fr: verse.fr }]),
         editions: EDITIONS,
       };
 
@@ -195,6 +204,31 @@ async function main() {
     }
   }
 
+  for (const surah of JSON.parse(readFileSync(SURAHS, "utf8")).surahs) {
+    let published;
+    try {
+      published = await fetchSurah(surah.number);
+    } catch (error) {
+      problems.push(`surah ${surah.number}: ${error.message}`);
+      continue;
+    }
+    if (published.length !== surah.verses.length) {
+      problems.push(`surah ${surah.number}: ${surah.verses.length} verses stored, ${published.length} published`);
+      continue;
+    }
+    surah.verses.forEach((verse, index) => {
+      for (const field of Object.values(FIELDS)) {
+        if (normalise(verse[field]) === normalise(published[index][field])) unchanged += 1;
+        else problems.push(`surahs.json ${surah.number}:${verse.verse} ${field} differs from the published edition`);
+      }
+    });
+    manifest.surahs[surah.number] = {
+      ayahCount: published.length,
+      sha256: hashText(published),
+      editions: SURAH_EDITIONS,
+    };
+  }
+
   if (!CHECK) {
     mkdirSync(path.dirname(MANIFEST), { recursive: true });
     writeFileSync(MANIFEST, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
@@ -202,12 +236,12 @@ async function main() {
 
   for (const problem of problems) console.error(problem);
   console.error(
-    `\n${Object.keys(manifest.quran).length} passages, ` +
+    `\n${Object.keys(manifest.quran).length} passages and ${Object.keys(manifest.surahs).length} surahs, ` +
       `${changed} fields ${CHECK ? "differ from" : "written from"} the published editions, ` +
       `${unchanged} already matched`,
   );
   console.error(`${problems.length} unresolved`);
-  return problems.length;
+  return problems.length + (CHECK ? changed : 0);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
