@@ -6,6 +6,7 @@ import {
   getWuduBreakers,
   getWuduObligations,
   getWuduSunan,
+  awaitingReview,
   getModuleById,
   getModuleNav,
   type ModuleNav,
@@ -83,12 +84,25 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
     };
   });
 
+  const obligationsHeading = pick(data, "obligations_heading") ?? data.obligations_heading;
+  const sunanHeading = pick(data, "sunan_heading") ?? data.sunan_heading;
+  const contents = [
+    { id: "before", title: t("prereqHeading") },
+    { id: "steps", title: t("stepsHeading") },
+    ...(data.dua_after_wudu.verified ? [{ id: "dua", title: t("duaHeading") }] : []),
+    { id: "obligations", title: obligationsHeading },
+    { id: "sunan", title: sunanHeading },
+    { id: "breakers", title: t("breakersHeading") },
+  ];
+
   return (
     <LessonContent
       nav={nav}
       title={pick(data, "title") ?? data.title_en}
       titleAr={locale === "ar" ? undefined : data.title_ar}
       schoolsNote
+      unreviewed={awaitingReview(getWuduObligations(), getWuduSunan())}
+      contents={contents}
     >
       <section className="space-y-6">
         <p className="text-body text-ink">{pick(data.introduction, "content")}</p>
@@ -100,7 +114,7 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
         />
       </section>
 
-      <section>
+      <section id="before" className="scroll-mt-6">
         <h2 className="font-prose text-section font-semibold text-ink">{t("prereqHeading")}</h2>
         <ul className="mt-4 list-disc space-y-2 ps-5 text-body text-ink marker:text-ink-2">
           {(pick<string[]>(data, "prerequisites") ?? data.prerequisites).map((item) => (
@@ -109,13 +123,13 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
         </ul>
       </section>
 
-      <section>
+      <section id="steps" className="scroll-mt-6">
         <h2 className="mb-5 font-prose text-section font-semibold text-ink">{t("stepsHeading")}</h2>
         <StepByStep steps={steps} />
       </section>
 
       {data.dua_after_wudu.verified && (
-        <section>
+        <section id="dua" className="scroll-mt-6">
           <h2 className="mb-5 font-prose text-section font-semibold text-ink">{t("duaHeading")}</h2>
           <RecitationBlockquote>
             <ArabicText
@@ -132,14 +146,14 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
         </section>
       )}
 
-      <RulingList heading={pick(data, "obligations_heading") ?? data.obligations_heading} items={getWuduObligations()} />
-      <RulingList heading={pick(data, "sunan_heading") ?? data.sunan_heading} items={getWuduSunan()} />
+      <RulingList id="obligations" heading={obligationsHeading} items={getWuduObligations()} />
+      <RulingList id="sunan" heading={sunanHeading} items={getWuduSunan()} />
 
       <p className="rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
         {pick(data, "madhab_note") ?? data.madhab_note}
       </p>
 
-      <section>
+      <section id="breakers" className="scroll-mt-6">
         <h2 className="font-prose text-section font-semibold text-ink">{t("breakersHeading")}</h2>
         <ul className="mt-5 list-disc space-y-5 ps-5 marker:text-ink-2">
           {getWuduBreakers().map((breaker) => {
