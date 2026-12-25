@@ -2,7 +2,7 @@
   "quran": {
     "Quran 112:1-4": {
       "ayahCount": 4,
-      "sha256": "b54a6e4f6d5df36ffd0204d1af289a3d677a89c496786ed789670c941afd7793",
+      "sha256": "02bb844e59d8f8ded783bf320f31a2d2f1a8a2c6aea3d59b3a1f22cc19f24f50",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -11,7 +11,7 @@
     },
     "Quran 42:11": {
       "ayahCount": 1,
-      "sha256": "f9879a2314fd8239a7ac3799cba15ede12bc3720da26c4a39f37a87886853dd4",
+      "sha256": "3897ecdbd99822b4260fa9b6703b73dd681401e679927596d00b2c565b376671",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -20,7 +20,7 @@
     },
     "Quran 50:17-18": {
       "ayahCount": 2,
-      "sha256": "dd8f49e1ff308e77fa66f8fddbf6203e2b84ba71763dd59c73692d49db49ca21",
+      "sha256": "be09610139eb72572a7427605c213ca8755ef0f3ad6f7edce6866b0aa5d9c1aa",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -29,7 +29,7 @@
     },
     "Quran 3:3-4": {
       "ayahCount": 2,
-      "sha256": "ee6329c8f4dc02c1c5a205d57e5a8cfa3f23e5526173d161359eeff0878742fa",
+      "sha256": "2f4883c7a8861bc2aeffcf9b548e7882b5925d0c4004f05c386abfa93d590201",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -38,7 +38,7 @@
     },
     "Quran 33:40": {
       "ayahCount": 1,
-      "sha256": "68032522c0fb85fccf856d77120f8ee66a19963708e726bc54e3999d2601a874",
+      "sha256": "896328a0204d0b0ae4ee8981c7904059c2a0b2da11e529c84b1925dd4e151ce3",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -47,7 +47,7 @@
     },
     "Quran 21:47": {
       "ayahCount": 1,
-      "sha256": "60385e7d46d205063683307a00cd38e41d1fb0cef26d95c15a9972ef3d774e57",
+      "sha256": "8718b9efd961d98677928e7606f59cdf24cc72eb14fe3cec500868794c652709",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -56,7 +56,7 @@
     },
     "Quran 54:49": {
       "ayahCount": 1,
-      "sha256": "59673c83ffcba3eb503d602a39de6f53d3c07b16fd95eb080277ef2fd3acee92",
+      "sha256": "52003c4d1ca2c5cdf4f424cd9e4f09d958df81232b799c5ac5f9fb2307417fde",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
@@ -65,10 +65,66 @@
     },
     "Quran 2:183": {
       "ayahCount": 1,
-      "sha256": "7d9115842a97092adabbb78b14c0be34e8c0160ef2bc55903db4300fe9d2883d",
+      "sha256": "e6ab9534e5ae17980cc9d9f48065eed6f7d646ccb4bc506088cf3a68e01d18be",
       "editions": {
         "ar": "quran-uthmani",
         "en": "en.sahih",
+        "fr": "fr.hamidullah"
+      }
+    }
+  },
+  "surahs": {
+    "1": {
+      "ayahCount": 7,
+      "sha256": "637509fbdf6d8dc42699ef4557263a66b64e67b7913f4c51e26b359fe7554f8f",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
+        "fr": "fr.hamidullah"
+      }
+    },
+    "103": {
+      "ayahCount": 3,
+      "sha256": "e56ab45312413c6d024ea0ea719627ab5765a509ee6b508e5a00a0bfd5c32a09",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
+        "fr": "fr.hamidullah"
+      }
+    },
+    "108": {
+      "ayahCount": 3,
+      "sha256": "ee7e3bafa5b5b4ce2b7ded96fbf67f89fd8894520c1ee321f5a177506dbb988a",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
+        "fr": "fr.hamidullah"
+      }
+    },
+    "112": {
+      "ayahCount": 4,
+      "sha256": "db8718f8fc44573cdacb04c69654ba986065d12f2aab0cfbbd6cea3195b81bac",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
+        "fr": "fr.hamidullah"
+      }
+    },
+    "113": {
+      "ayahCount": 5,
+      "sha256": "afe544bfb1036112b03d4fe056ed381467b1367373b0ad7cb68f356b88eaa9c7",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
+        "fr": "fr.hamidullah"
+      }
+    },
+    "114": {
+      "ayahCount": 6,
+      "sha256": "942d6c9d18fc802c0d636554e8e4d237fe33690ad78ba5cc1d7c7f28959500a7",
+      "editions": {
+        "ar": "quran.com imlaei",
+        "en": "quran.com 20 (Saheeh International)",
         "fr": "fr.hamidullah"
       }
     }
