@@ -49,6 +49,11 @@ const glossary = glossaryJson as unknown as GlossaryData;
 const phrases = phrasesJson as unknown as ArabicPhrasesData;
 const learningPath = learningPathJson as unknown as LearningPathData;
 
+// True while a scholar still has to sign off any ruling in these lists.
+export function awaitingReview(...lists: RulingItem[][]): boolean {
+  return lists.some((items) => items.some((item) => item.needs_scholarly_review));
+}
+
 const verifiedOnly = <T extends { verified: boolean }>(items: T[]): T[] =>
   items.filter((item) => item.verified === true);
 
