@@ -28,7 +28,7 @@ function allowed(locale, text) {
 // inside Arabic prose. Marking it with `lang` is what makes screen readers
 // switch voice, so the same attribute is the signal that it is intentional.
 function stripForeignMarked(html, locale) {
-  const tags = "span|p|h[1-6]|div|blockquote|option|li|td|abbr";
+  const tags = "a|span|p|h[1-6]|div|blockquote|option|li|td|abbr";
   const pattern = new RegExp(
     `<(${tags})\\b[^>]*\\blang="(?!${locale}\\b)[^"]*"[^>]*>[\\s\\S]*?</\\1>`,
     "gi",
