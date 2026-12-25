@@ -24,20 +24,10 @@ export function HadithBlock({ text, reference, grade, provenance }: HadithBlockP
   return (
     <figure className="space-y-2 border-s border-rule ps-5">
       {showText && <blockquote className="text-body text-ink">{text}</blockquote>}
-      <figcaption className="flex flex-wrap items-baseline gap-x-2 font-ui text-caption text-ink-2">
+      <figcaption className="flex flex-wrap items-baseline gap-x-5 gap-y-1 font-ui text-caption text-ink-2">
         <SourceReference type="hadith" reference={reference} />
-        {grade && grade !== "n/a" && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span>{t(`grades.${grade}`)}</span>
-          </>
-        )}
-        {credit && (
-          <>
-            <span aria-hidden="true">·</span>
-            <span>{credit}</span>
-          </>
-        )}
+        {grade && grade !== "n/a" && <span>{t(`grades.${grade}`)}</span>}
+        {credit && <span>{credit}</span>}
       </figcaption>
     </figure>
   );
