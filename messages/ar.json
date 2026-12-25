@@ -232,7 +232,7 @@
   "footer": {
     "sourcesNote": "تذكر كل وحدة مصادرها: سورة وآية، أو كتاب حديث ورقمه، أو إجماع العلماء.",
     "copyright": "© {year} نور. مجّاني ومفتوح المصدر.",
-    "credit": "من إعداد <author>Abdalla Eldoumani</author>. <source>الشيفرة على GitHub</source>."
+    "credit": "من إعداد <author>Abdalla Eldoumani</author>. <source>الشيفرة المصدرية</source>."
   },
   "breadcrumb": {
     "home": "الرئيسية",
