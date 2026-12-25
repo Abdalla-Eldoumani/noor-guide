@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import {
@@ -9,6 +10,7 @@ import {
   getSalahSunan,
   getSujudAsSahw,
   getSalahNullifiers,
+  awaitingReview,
   getModuleById,
   getModuleNav,
   type ModuleNav,
@@ -103,7 +105,32 @@ function SalahLesson({ nav }: { nav: ModuleNav }) {
     };
   });
 
-  const sections: SalahSection[] = [data.tashahhud, data.salawat_ibrahimiyyah, data.tasleem];
+  const recitations: { id: string; section: SalahSection }[] = [
+    { id: "tashahhud", section: data.tashahhud },
+    { id: "salawat", section: data.salawat_ibrahimiyyah },
+    { id: "tasleem", section: data.tasleem },
+  ].filter(({ section }) => section.verified);
+
+  const rulings = [
+    { id: "shurut", heading: pick(data, "shurut_heading") ?? data.shurut_heading, items: getSalahShurut() },
+    { id: "arkan", heading: pick(data, "arkan_heading") ?? data.arkan_heading, items: getSalahArkan() },
+    { id: "wajibat", heading: pick(data, "wajibat_heading") ?? data.wajibat_heading, items: getSalahWajibat() },
+    { id: "sunan", heading: pick(data, "sunan_heading") ?? data.sunan_heading, items: getSalahSunan() },
+    {
+      id: "sujud-as-sahw",
+      heading: pick(data, "sujud_as_sahw_heading") ?? data.sujud_as_sahw_heading,
+      items: getSujudAsSahw(),
+    },
+    { id: "nullifiers", heading: pick(data, "nullifiers_heading") ?? data.nullifiers_heading, items: getSalahNullifiers() },
+  ];
+
+  const contents = [
+    { id: "before", title: t("prereqHeading") },
+    { id: "five-prayers", title: t("fivePrayersHeading") },
+    { id: "rakah", title: t("rakahHeading") },
+    ...recitations.map(({ id, section }) => ({ id, title: pick(section, "title") ?? section.title_en })),
+    ...rulings.map(({ id, heading }) => ({ id, title: heading })),
+  ];
 
   return (
     <LessonContent
@@ -111,6 +138,8 @@ function SalahLesson({ nav }: { nav: ModuleNav }) {
       title={pick(data, "title") ?? data.title_en}
       titleAr={locale === "ar" ? undefined : data.title_ar}
       schoolsNote
+      unreviewed={awaitingReview(...rulings.map(({ items }) => items))}
+      contents={contents}
     >
       <section className="space-y-6">
         <p className="text-body text-ink">{pick(data.introduction, "content")}</p>
@@ -122,7 +151,7 @@ function SalahLesson({ nav }: { nav: ModuleNav }) {
         />
       </section>
 
-      <section>
+      <section id="before" className="scroll-mt-6">
         <h2 className="font-prose text-section font-semibold text-ink">{t("prereqHeading")}</h2>
         <ul className="mt-4 list-disc space-y-2 ps-5 text-body text-ink marker:text-ink-2">
           {(pick<string[]>(data, "prerequisites") ?? data.prerequisites).map((item) => (
@@ -131,7 +160,7 @@ function SalahLesson({ nav }: { nav: ModuleNav }) {
         </ul>
       </section>
 
-      <section>
+      <section id="five-prayers" className="scroll-mt-6">
         <h2 className="font-prose text-section font-semibold text-ink">{t("fivePrayersHeading")}</h2>
         <div className="mt-5 overflow-x-auto">
           <table className="w-full min-w-[30rem] border-collapse text-start">
@@ -170,62 +199,53 @@ function SalahLesson({ nav }: { nav: ModuleNav }) {
         </div>
       </section>
 
-      <section>
+      <section id="rakah" className="scroll-mt-6">
         <h2 className="font-prose text-section font-semibold text-ink">{t("rakahHeading")}</h2>
         <p className="mb-5 mt-2 text-small text-ink-2">{t("rakahSubheading")}</p>
         <StepByStep steps={steps} />
       </section>
 
-      {sections
-        .filter((section) => section.verified)
-        .map((section) => {
-          const when = pick(section, "when");
-          const instruction = pick(section, "instruction");
-          const fingerNote = pick(section, "finger_note");
-          const words = recitation(section.recitation);
-          return (
-            <section key={section.title_en} className="space-y-4">
-              <h2 className="flex flex-wrap items-baseline gap-x-3 font-prose text-section font-semibold text-ink">
-                <span>{pick(section, "title") ?? section.title_en}</span>
-                {locale !== "ar" && (
-                  <span lang="ar" dir="rtl" className="font-quran text-arabic font-normal text-ink-2">
-                    {section.title_ar}
-                  </span>
-                )}
-              </h2>
-              {when && <p className="text-small text-ink-2">{t("whenLabel", { when })}</p>}
-              {instruction && <p className="text-body text-ink">{instruction}</p>}
-              <RecitationBlockquote>
-                <ArabicText
-                  arabic={words.arabic}
-                  transliteration={words.transliteration}
-                  translation={words.translation}
-                  credit={words.credit}
-                />
-                {fingerNote && <p className="text-small text-ink-2">{fingerNote}</p>}
-                <SourceReference type={section.source.type} reference={section.source.reference} />
-              </RecitationBlockquote>
-            </section>
-          );
-        })}
+      {recitations.map(({ id, section }) => {
+        const when = pick(section, "when");
+        const instruction = pick(section, "instruction");
+        const fingerNote = pick(section, "finger_note");
+        const words = recitation(section.recitation);
+        return (
+          <section key={id} id={id} className="scroll-mt-6 space-y-4">
+            <h2 className="flex flex-wrap items-baseline gap-x-3 font-prose text-section font-semibold text-ink">
+              <span>{pick(section, "title") ?? section.title_en}</span>
+              {locale !== "ar" && (
+                <span lang="ar" dir="rtl" className="font-quran text-arabic font-normal text-ink-2">
+                  {section.title_ar}
+                </span>
+              )}
+            </h2>
+            {when && <p className="text-small text-ink-2">{t("whenLabel", { when })}</p>}
+            {instruction && <p className="text-body text-ink">{instruction}</p>}
+            <RecitationBlockquote>
+              <ArabicText
+                arabic={words.arabic}
+                transliteration={words.transliteration}
+                translation={words.translation}
+                credit={words.credit}
+              />
+              {fingerNote && <p className="text-small text-ink-2">{fingerNote}</p>}
+              <SourceReference type={section.source.type} reference={section.source.reference} />
+            </RecitationBlockquote>
+          </section>
+        );
+      })}
 
-      <RulingList heading={pick(data, "shurut_heading") ?? data.shurut_heading} items={getSalahShurut()} />
-
-      <p className="rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
-        {pick(data, "madhab_note") ?? data.madhab_note}
-      </p>
-
-      <RulingList heading={pick(data, "arkan_heading") ?? data.arkan_heading} items={getSalahArkan()} />
-      <RulingList heading={pick(data, "wajibat_heading") ?? data.wajibat_heading} items={getSalahWajibat()} />
-      <RulingList heading={pick(data, "sunan_heading") ?? data.sunan_heading} items={getSalahSunan()} />
-      <RulingList
-        heading={pick(data, "sujud_as_sahw_heading") ?? data.sujud_as_sahw_heading}
-        items={getSujudAsSahw()}
-      />
-      <RulingList
-        heading={pick(data, "nullifiers_heading") ?? data.nullifiers_heading}
-        items={getSalahNullifiers()}
-      />
+      {rulings.map(({ id, heading, items }) => (
+        <Fragment key={id}>
+          {id === "arkan" && (
+            <p className="rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
+              {pick(data, "madhab_note") ?? data.madhab_note}
+            </p>
+          )}
+          <RulingList id={id} heading={heading} items={items} />
+        </Fragment>
+      ))}
     </LessonContent>
   );
 }
