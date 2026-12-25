@@ -23,12 +23,14 @@ export function ProgressClient({ rows }: { rows: ModuleSummary[] }) {
   );
   const percent = total ? (done / total) * 100 : 0;
 
+  // Without its own zone the date would be read in the zone the site was built in.
+  const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
   const facts = [
     { label: t("lessonsCompletedLabel"), value: t("lessonsCompletedValue", { done, total }) },
     { label: t("streakLabel"), value: t("streakValue", { count: currentStreak(progress, now) }) },
     {
       label: t("startedLabel"),
-      value: progress.startedAt ? format.dateTime(new Date(progress.startedAt), { dateStyle: "long" }) : t("notStarted"),
+      value: progress.startedAt ? format.dateTime(new Date(progress.startedAt), { dateStyle: "long", timeZone }) : t("notStarted"),
     },
   ];
 
