@@ -1,6 +1,6 @@
 import type { AlAdhanResponse, AlAdhanTimings } from "@/types/api";
-import { getItem, setItem } from "./storage";
-import { roundCoordinate } from "./geolocation";
+import { getItem, setItem } from "./storage.ts";
+import { roundCoordinate } from "./geolocation.ts";
 
 const API_BASE = "https://api.aladhan.com/v1";
 const CACHE_KEY = "noor-prayer-times-cache";
@@ -25,9 +25,16 @@ interface CachedPrayerTimes {
 }
 
 export class PrayerTimesError extends Error {
-  constructor(public kind: "network" | "service") {
+  kind: "network" | "service";
+
+  constructor(kind: "network" | "service") {
     super(kind);
+    this.kind = kind;
   }
+}
+
+export function requestKey(lat: number, lng: number, method: number, now: Date): string {
+  return `${lat},${lng},${method},${now.toDateString()}`;
 }
 
 function todayDateString(): string {
