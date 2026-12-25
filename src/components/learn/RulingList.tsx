@@ -11,14 +11,14 @@ function sourceType(source: string): "quran" | "hadith" | "scholarly_consensus" 
   return "hadith";
 }
 
-export function RulingList({ heading, items }: { heading: string; items: RulingItem[] }) {
+export function RulingList({ id, heading, items }: { id?: string; heading: string; items: RulingItem[] }) {
   const locale = useLocale();
   const number = new Intl.NumberFormat(locale);
 
   if (items.length === 0) return null;
 
   return (
-    <section>
+    <section id={id} className="scroll-mt-6">
       <h2 className="font-prose text-section font-semibold text-ink">{heading}</h2>
       <ol className="mt-5 space-y-5">
         {items.map((item, index) => {
