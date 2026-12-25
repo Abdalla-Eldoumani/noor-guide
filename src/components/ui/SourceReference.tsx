@@ -1,28 +1,9 @@
 import { useTranslations } from "next-intl";
+import { parseCitation } from "@/lib/citation";
 
 interface SourceReferenceProps {
   type: "quran" | "hadith" | "scholarly_consensus";
   reference: string;
-}
-
-// Content stores a reference as an English collection name and a locator, such
-// as "Sahih Bukhari 6312" or "Quran 5:6". Splitting them lets the name be
-// translated while the locator stays as written.
-const COLLECTION_SLUGS: Record<string, string> = {
-  "sahih bukhari": "bukhari",
-  "sahih al-bukhari": "bukhari",
-  "sahih muslim": "muslim",
-  "sunan abu dawud": "abudawud",
-  "sunan an-nasa'i": "nasai",
-  "jami' at-tirmidhi": "tirmidhi",
-  quran: "quran",
-};
-
-function splitReference(reference: string): { slug?: string; locator: string } {
-  const match = reference.match(/^(.*?)\s*(\d[\w:.-]*)$/);
-  if (!match) return { locator: reference };
-  const [, name, locator] = match;
-  return { slug: COLLECTION_SLUGS[name.trim().toLowerCase()], locator };
 }
 
 export function SourceReference({ type, reference }: SourceReferenceProps) {
@@ -32,13 +13,16 @@ export function SourceReference({ type, reference }: SourceReferenceProps) {
     return <p className="font-ui text-caption text-ink-2">{t("consensus")}</p>;
   }
 
-  const { slug, locator } = splitReference(reference);
+  const citation = parseCitation(reference);
   return (
     <p className="font-ui text-caption text-ink-2">
-      {slug ? (
-        <>
-          {t(`collections.${slug}`)} <span dir="ltr">{locator}</span>
-        </>
+      {citation ? (
+        <a
+          href={citation.url}
+          className="underline decoration-ink-2/40 underline-offset-4 transition-colors duration-150 hover:text-fajr hover:decoration-fajr"
+        >
+          {t(`collections.${citation.slug}`)} <span dir="ltr">{citation.locator}</span>
+        </a>
       ) : (
         <span dir="ltr" lang="en">
           {reference}
