@@ -10,13 +10,13 @@ Noor Guide is a static Next.js site with no backend. Every page is prerendered a
 
 All religious content is JSON in `src/data/content/`, twelve files: `learning-path.json` (the nine modules, their order and their lesson ids), one file per module (`aqeedah`, `pillars`, `wudu-steps`, `salah-steps`, `surahs`, `duas-daily`, `taharah`, `prayer-practice`, `janazah`), `glossary.json` and `arabic-phrases.json`. They are the single source of every Quran passage, hadith, du'a and instruction on the site.
 
-`src/lib/content.ts` is the only reader. Every list it returns is filtered on `verified === true`, including the sections of the three newer modules, so an item that has not been reviewed cannot render. The file is imported by server code only: pages and server components read from it and hand client components the strings they need as props, which keeps the content JSON out of the browser bundles. `getModuleNav` derives each module's number and its previous and next modules from `learning-path.json`, so a new module is linked in by adding it there.
+`src/lib/content.ts` is the only reader. It drops any list item without `verified: true`. Every item has it today, so it doesn't mean a scholar has looked. 115 rulings carry `needs_scholarly_review: true`, none has been signed off yet, and a lesson that holds one prints a line about it at the top. The file is imported by server code only: pages and server components read from it and hand client components the strings they need as props, which keeps the content JSON out of the browser bundles. `getModuleNav` derives each module's number and its previous and next modules from `learning-path.json`, so a new module is linked in by adding it there.
 
-`src/data/hadith-mapping.json` records, for every citation, the narrator, the wording confirmed, the grading and the source checked. `scripts/verify-citations.mjs` gates the build on it. `src/data/scripture-manifest.json` pins the editions and hashes of the cited Quran passages that `scripts/fetch-scripture.mjs` writes.
+`src/data/hadith-mapping.json` records, for every citation, the narrator, the wording confirmed, the grading and the source checked. `src/data/scripture-manifest.json` holds a hash of each cited Quran passage and of each of the six surahs, taken from the published editions by `scripts/fetch-scripture.mjs`. `scripts/verify-citations.mjs` runs before every build and fails when a citation has no entry or the stored text no longer matches its hash.
 
 ## Routes and rendering
 
-Routes are `/`, `/learn`, `/learn/<module>`, `/learn/glossary`, `/tools`, `/tools/<tool>` and `/progress`, each under `/ar` and `/fr` as well. Pages are server components. A lesson page renders the whole lesson on the server and nests the few interactive pieces as client components: `LessonContent` (progress and the mark-as-done button), `StepByStep`, `SurahPlayer`, `MemorizationHelper` and `BookmarkToggle`. The glossary search, the progress page and the three tools are client components fed by a server page that sets the title and metadata.
+Routes are `/`, `/learn`, `/learn/<module>`, `/learn/glossary`, `/tools`, `/tools/<tool>` and `/progress`, each under `/ar` and `/fr` as well. Pages are server components. A lesson page renders the whole lesson on the server and nests the few interactive pieces as client components: `LessonContent` (the contents list, progress and the mark-as-done button), `StepByStep` (which opens on step 5 for a link that ends in `#step-5`), `SurahPlayer`, `MemorizationHelper` and `BookmarkToggle`. The glossary search, the progress page and the three tools are client components fed by a server page that sets the title and metadata.
 
 Unmatched URLs under a locale render the localized not-found view from `src/app/[locale]/[...rest]/page.tsx`. `src/proxy.ts` is the next-intl middleware. The Open Graph card in `src/app/[locale]/opengraph-image.tsx` is rendered by Satori, which lays out with flexbox only and cannot shape Arabic, so every multi-child element sets `display: flex` and the Arabic site uses the English card.
 
@@ -33,7 +33,7 @@ Unmatched URLs under a locale render the localized not-found view from `src/app/
 
 ## Prayer times, qibla and the mosque finder
 
-`src/lib/prayer-times.ts` asks `api.aladhan.com/v1/timings/<DD-MM-YYYY>` with rounded coordinates and the chosen method, and caches the day per location and method. If the service cannot be reached, a cached day for the same place is shown and labelled with its date. The next prayer is computed in the location's own time zone, which AlAdhan returns, so typed-in coordinates for another city still mark the right prayer.
+`src/lib/prayer-times.ts` asks `api.aladhan.com/v1/timings/<DD-MM-YYYY>` with rounded coordinates and the chosen method, and caches the day per location and method. The date is part of the request's key, so a page left open past midnight loads the new day. If the service cannot be reached, a cached day for the same place is shown and labelled with its date. The next prayer is computed in the location's own time zone, which AlAdhan returns, so typed-in coordinates for another city still mark the right prayer.
 
 `src/lib/qibla.ts` computes the great-circle bearing to the Kaaba on the device; the compass in `QiblaCompass.tsx` is drawn from that bearing and measures from true north. The mosque finder only builds outbound Google Maps and OpenStreetMap links.
 
@@ -57,5 +57,7 @@ The hand-drawn glyphs for the modules and tools are in `src/components/ui/Glyphs
 - `npm run dev` runs the development server.
 - `npm run build` runs `verify:i18n` and `verify:citations`, then prerenders every route in every locale.
 - `npm run lint` and `npm run type-check` run ESLint and `tsc --noEmit`.
-- `node scripts/fetch-scripture.mjs --check` compares the cited Quran passages with the published editions.
+- `npm test` covers the streak, the next prayer, the qibla, the citation links and the hash check, on Node's own test runner.
+- `node scripts/fetch-scripture.mjs --check` compares the stored Quran text with the published editions and exits 1 on a difference. A weekly workflow runs it.
+- `node --experimental-strip-types scripts/list-citations.mjs` prints every citation with the address it links to.
 - `ANALYZE=true npm run build` adds a bundle analyzer report.
