@@ -18,6 +18,20 @@ export default function Footer() {
         </p>
         <p>{t("sourcesNote")}</p>
         <p>{t("copyright", { year: new Date().getFullYear() })}</p>
+        <p>
+          {t.rich("credit", {
+            author: (chunks) => (
+              <a href="https://abdallaeldoumani.com" lang="en" dir="ltr" className="text-link">
+                {chunks}
+              </a>
+            ),
+            source: (chunks) => (
+              <a href="https://github.com/Abdalla-Eldoumani/noor-guide" className="text-link">
+                {chunks}
+              </a>
+            ),
+          })}
+        </p>
       </div>
     </footer>
   );
