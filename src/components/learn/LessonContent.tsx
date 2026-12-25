@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
+import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
 import { useProgress } from "@/hooks/useProgress";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
@@ -17,10 +18,12 @@ interface LessonContentProps {
   titleAr?: string;
   // These lessons set out acts on which the schools differ in detail; say so before the reader starts.
   schoolsNote?: boolean;
+  unreviewed?: boolean;
+  contents?: { id: string; title: string }[];
   children: ReactNode;
 }
 
-export function LessonContent({ nav, title, titleAr, schoolsNote, children }: LessonContentProps) {
+export function LessonContent({ nav, title, titleAr, schoolsNote, unreviewed, contents, children }: LessonContentProps) {
   const t = useTranslations("lesson");
   const tCrumb = useTranslations("breadcrumb");
   const { progress, visit, completeLessons } = useProgress();
@@ -57,10 +60,30 @@ export function LessonContent({ nav, title, titleAr, schoolsNote, children }: Le
             </span>
           </p>
         )}
-        {schoolsNote && (
-          <p className="mt-6 rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
-            {t("schoolsNote")}
-          </p>
+        {(schoolsNote || unreviewed) && (
+          <div className="mt-6 space-y-2 rounded-panel border border-rule px-4 py-3 font-ui text-ui text-ink-2">
+            {schoolsNote && <p>{t("schoolsNote")}</p>}
+            {unreviewed && <p>{t("reviewNote")}</p>}
+          </div>
+        )}
+        {contents && (
+          <nav aria-labelledby="contents" className="mt-8 scroll-mt-6">
+            <h2 id="contents" className="font-prose text-subsection font-semibold text-ink">
+              {t("contentsLabel")}
+            </h2>
+            <ol className="mt-2 border-y border-rule py-1 sm:columns-2 sm:gap-x-8">
+              {contents.map((section) => (
+                <li key={section.id}>
+                  <NextLink
+                    href={`#${section.id}`}
+                    className="block break-inside-avoid py-2 font-ui text-ui text-ink transition-colors duration-150 hover:text-fajr"
+                  >
+                    {section.title}
+                  </NextLink>
+                </li>
+              ))}
+            </ol>
+          </nav>
         )}
       </header>
 
