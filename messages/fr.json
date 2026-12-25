@@ -15,7 +15,7 @@
     "progress": "Progression"
   },
   "home": {
-    "title": "Apprends les fondements de l'islam, une leçon après l'autre.",
+    "title": "Apprends les fondements de l'islam, de la croyance à ta première prière.",
     "subline": "Gratuit, sans compte, en français, en anglais et en arabe.",
     "doorsLabel": "Par où commencer",
     "shahadaTitle": "Je viens de prononcer la chahâda",
@@ -30,7 +30,7 @@
     "sourcesHeading": "À propos des sources",
     "sourcesQuran": "L'arabe du Coran est cité d'après des éditions publiées du texte, avec sa sourate et son verset. Son sens est rendu par la traduction de Muhammad Hamidullah.",
     "sourcesHadith": "Chaque hadîth indique son recueil et son numéro pour que tu puisses le retrouver. Les traductions des hadîths, des invocations et des paroles de la prière sont les nôtres, sauf mention contraire.",
-    "sourcesReview": "La plupart des règles n'ont pas encore été vérifiées par un savant\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi. Quand les écoles juridiques divergent, les leçons le signalent."
+    "sourcesReview": "Aucun savant n'a encore vérifié ces règles\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi. Quand les écoles juridiques divergent, les leçons le signalent."
   },
   "path": {
     "lessons": "{count, plural, one {# leçon} other {# leçons}}",
@@ -53,6 +53,8 @@
     "partOf": "Partie {number} sur {total}",
     "partNumber": "Partie {number}",
     "schoolsNote": "Les écoles juridiques de l'islam divergent sur certains détails de cette leçon. Un imam ou un enseignant près de chez toi peut te les expliquer.",
+    "reviewNote": "Aucun savant n'a encore vérifié ces règles. Avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi.",
+    "contentsLabel": "Dans cette leçon",
     "markComplete": "Marquer cette partie comme terminée",
     "alreadyComplete": "Tu as terminé cette partie.",
     "pagerLabel": "Autres parties",
@@ -99,7 +101,6 @@
     "onceStanding": "Une fois debout"
   },
   "surahs": {
-    "startHere": "Commence ici",
     "surahNumberLabel": "Sourate {number}",
     "translationNote": "Les sens en français sur cette page sont ceux de la traduction de Muhammad Hamidullah.",
     "playFullSurah": "Écouter toute la sourate",
@@ -230,7 +231,8 @@
   },
   "footer": {
     "sourcesNote": "Chaque leçon cite ses sources\u00a0: une sourate et un verset, un recueil de hadîths et un numéro, ou le consensus des savants.",
-    "copyright": "© {year} Noor Guide. Gratuit et open source."
+    "copyright": "© {year} Noor Guide. Gratuit et open source.",
+    "credit": "Fait par <author>Abdalla Eldoumani</author>. <source>Code source sur GitHub</source>."
   },
   "breadcrumb": {
     "home": "Accueil",
