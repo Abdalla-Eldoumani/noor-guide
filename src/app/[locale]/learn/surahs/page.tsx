@@ -56,7 +56,7 @@ function SurahsLesson({ nav }: { nav: ModuleNav }) {
         {locale !== "ar" && <p className="font-ui text-caption text-ink-2">{t("translationNote")}</p>}
       </section>
 
-      {getSurahs().map((surah, index) => {
+      {getSurahs().map((surah) => {
         const verses = surah.verses.map((verse) => ({
           verse: verse.verse,
           arabic: verse.arabic,
@@ -66,10 +66,7 @@ function SurahsLesson({ nav }: { nav: ModuleNav }) {
         return (
           <section key={surah.id} aria-labelledby={`${surah.id}-title`} className="space-y-6">
             <header className="space-y-1">
-              <p className="font-ui text-caption text-ink-2">
-                {index === 0 ? `${t("startHere")} · ` : ""}
-                {t("surahNumberLabel", { number: surah.number })}
-              </p>
+              <p className="font-ui text-caption text-ink-2">{t("surahNumberLabel", { number: surah.number })}</p>
               <h2
                 id={`${surah.id}-title`}
                 className="flex flex-wrap items-baseline gap-x-3 font-prose text-section font-semibold text-ink"
