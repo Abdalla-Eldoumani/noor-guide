@@ -28,9 +28,9 @@
     "pathIntro": "Neuf parties, chacune fondée sur la précédente.",
     "toolsHeading": "Des outils pour chaque jour",
     "sourcesHeading": "À propos des sources",
-    "sourcesQuran": "L'arabe du Coran est cité d'après des éditions publiées du texte, avec sa sourate et son verset. Son sens est rendu par la traduction de Muhammad Hamidullah.",
-    "sourcesHadith": "Chaque hadîth indique son recueil et son numéro pour que tu puisses le retrouver. Les traductions des hadîths, des invocations et des paroles de la prière sont les nôtres, sauf mention contraire.",
-    "sourcesReview": "Aucun savant n'a encore vérifié ces règles\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi. Quand les écoles juridiques divergent, les leçons le signalent."
+    "sourcesQuran": "L'arabe du Coran est le texte de quran.com, avec sa sourate et son verset. Son sens est rendu par la traduction de Muhammad Hamidullah.",
+    "sourcesHadith": "Chaque hadith indique son recueil et son numéro pour que tu puisses le retrouver. Les traductions des hadiths, des invocations et des paroles de la prière sont les nôtres, sauf mention contraire.",
+    "sourcesReview": "Les règles ont été comparées aux ouvrages de savants cités sous chacune d'elles. Aucun savant n'a relu ce site\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi. Quand les écoles juridiques divergent, les leçons le signalent."
   },
   "path": {
     "lessons": "{count, plural, one {# leçon} other {# leçons}}",
@@ -53,7 +53,7 @@
     "partOf": "Partie {number} sur {total}",
     "partNumber": "Partie {number}",
     "schoolsNote": "Les écoles juridiques de l'islam divergent sur certains détails de cette leçon. Un imam ou un enseignant près de chez toi peut te les expliquer.",
-    "reviewNote": "Aucun savant n'a encore vérifié ces règles. Avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi.",
+    "reviewNote": "Ces règles ont été comparées aux ouvrages cités sous chacune d'elles. Aucun savant n'a relu cette page\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi.",
     "contentsLabel": "Dans cette leçon",
     "markComplete": "Marquer cette partie comme terminée",
     "alreadyComplete": "Tu as terminé cette partie.",
@@ -80,7 +80,7 @@
     "stepsHeading": "Les étapes des ablutions",
     "duaHeading": "Invocation après les ablutions",
     "breakersHeading": "Ce qui annule les ablutions",
-    "repeat": "Répéter {count} fois"
+    "repeat": "{count, plural, one {Cette étape se fait une seule fois.} other {Cette étape se fait # fois.}}"
   },
   "salah": {
     "prereqHeading": "Avant de prier",
@@ -91,7 +91,7 @@
     "tableHeaderSunnahBefore": "Sunna avant",
     "tableHeaderSunnahAfter": "Sunna après",
     "rakahHeading": "Les étapes d'une rak'a",
-    "rakahSubheading": "Chaque unité de prière suit ces étapes. Le nombre de rak'ât varie selon la prière\u00a0; voir le tableau ci-dessus.",
+    "rakahSubheading": "Voici les étapes d'une rak'a (unité de prière). L'intention, le takbîr d'ouverture et l'invocation d'ouverture ne se font que dans la première. Le nombre de rak'ât varie selon la prière\u00a0; voir le tableau ci-dessus.",
     "positionStanding": "Debout",
     "positionBowing": "Inclinaison",
     "positionProstrating": "Prosternation",
@@ -162,7 +162,7 @@
     "nextPrayerLabel": "Prochaine",
     "staleNote": "Impossible de joindre le service\u00a0; voici les horaires enregistrés pour le {date}.",
     "timezoneNote": "Heures locales de <zone>{timezone}</zone>.",
-    "footerNote": "Les horaires sont calculés à partir de ta position et de la méthode choisie. Ils peuvent différer légèrement de ceux de ta mosquée. Autant que possible, suis le calendrier de ta mosquée locale."
+    "footerNote": "Les horaires sont calculés à partir de ta position et de la méthode choisie. Ils peuvent différer légèrement de ceux de ta mosquée. Autant que possible, suis les horaires de ta mosquée."
   },
   "prayerMethods": {
     "isna": "Société islamique d'Amérique du Nord (ISNA)",
@@ -195,7 +195,7 @@
   },
   "masjidFinder": {
     "title": "Trouve une mosquée près de chez toi",
-    "subtitle": "Repère les mosquées de ta région pour la prière en groupe et la vie communautaire.",
+    "subtitle": "Repère les mosquées de ta région pour la prière en commun et la vie communautaire.",
     "googleSearchTitle": "Rechercher sur Google Maps",
     "googleSearchBody": "Avec des avis et des itinéraires.",
     "osmSearchTitle": "Rechercher sur OpenStreetMap",
@@ -230,7 +230,7 @@
     "learn": "Aller au parcours"
   },
   "footer": {
-    "sourcesNote": "Chaque leçon cite ses sources\u00a0: une sourate et un verset, un recueil de hadîths et un numéro, ou le consensus des savants.",
+    "sourcesNote": "Chaque leçon cite ses sources\u00a0: une sourate et un verset, un recueil de hadiths et un numéro, et pour chaque règle les ouvrages de savants auxquels elle a été comparée.",
     "copyright": "© {year} Noor Guide. Gratuit et open source.",
     "credit": "Fait par <author>Abdalla Eldoumani</author>. <source>Code source sur GitHub</source>."
   },
@@ -256,6 +256,7 @@
     },
     "grades": {
       "sahih": "Sahîh",
+      "hasan sahih": "Hasan sahîh",
       "hasan": "Hasan"
     },
     "creditQuran": "Traduction\u00a0: Muhammad Hamidullah",
