@@ -9,27 +9,13 @@ const SIZES = {
   long: { widths: [1200], width: 1200, height: 2809 },
 } as const;
 
-// The mean of each picture, to stand there until it has come.
-const COLOURS: Record<WallHour, string> = {
-  "before-dawn": "#5f6171",
-  sunrise: "#867360",
-  morning: "#c5c2bd",
-  noon: "#c7c5c4",
-  afternoon: "#c5c1be",
-  late: "#bbb1a3",
-  "last-light": "#7e6a5d",
-  dusk: "#5c626e",
-  night: "#5b4830",
-  "lamp-off": "#20293b",
-};
-
 export const wallSet = (hour: WallHour, frame: Frame, type: "avif" | "webp") =>
   SIZES[frame].widths.map((width) => `/wall/${hour}-${frame}-${width}.${type} ${width}w`).join(", ");
 
 interface WallProps {
   hour: WallHour;
   frame: Frame;
-  // How wide the picture is drawn, as for an <img>.
+  // How wide the picture is drawn, for the browser to choose a file.
   sizes: string;
   // Swaps to the upright picture on a screen that's taller than it's wide.
   uprightSizes?: string;
@@ -69,7 +55,7 @@ export function Wall({ hour, frame, sizes, uprightSizes, beside, alt = "", first
         loading={first ? "eager" : "lazy"}
         fetchPriority={first ? "high" : undefined}
         decoding="async"
-        style={{ backgroundColor: COLOURS[hour] }}
+        style={{ backgroundColor: `var(--wall-${hour})` }}
         className={className}
       />
     </picture>
