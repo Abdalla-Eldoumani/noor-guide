@@ -2,33 +2,33 @@
   "module_id": "wudu",
   "title_en": "Wudu: How to Perform Ablution",
   "title_ar": "الوضوء",
-  "title_fr": "Le wudû' : comment accomplir les ablutions",
+  "title_fr": "Le woudoû'\u00a0: comment accomplir les ablutions",
   "introduction": {
-    "content_en": "Before praying, a Muslim must be in a state of ritual purity. Wudu (ablution) is the washing of specific body parts as taught by the Prophet Muhammad ﷺ. It is a prerequisite for prayer: your salah is not valid without it.",
-    "content_ar": "قبل الصلاة، يجب على المسلم أن يكون على طهارة. الوضوء غسل أعضاء مخصوصة كما علّمنا النبي محمد ﷺ، وهو شرط للصلاة: لا تصح صلاتك بدونه.",
-    "content_fr": "Avant de prier, le musulman doit être en état de pureté rituelle. Le wudû' (les ablutions) consiste à laver certaines parties du corps selon l'enseignement du Prophète Mouhammad ﷺ. C'est une condition de la prière : ta salât n'est pas valide sans lui.",
+    "content_en": "Before praying, a Muslim must be in a state of ritual purity. Wudu (ablution) means washing and wiping certain parts of the body as the Prophet Muhammad ﷺ taught. It is a condition for the prayer, so your prayer is not valid without it.",
+    "content_ar": "قبل الصلاة يجب أن يكون المسلم على طهارة. والوضوء غسل أعضاء مخصوصة ومسح الرأس كما علّمنا النبي محمد ﷺ، وهو شرط للصلاة، فلا تصح صلاتك بدونه.",
+    "content_fr": "Avant de prier, le musulman doit être en état de pureté rituelle. Le woudoû' (les ablutions) consiste à laver et à essuyer certaines parties du corps selon l'enseignement du Prophète Mouhammad ﷺ. C'est une condition de la prière\u00a0: ta prière n'est pas valable sans lui.",
     "source": {
       "type": "hadith",
       "reference": "Sahih Muslim 225",
-      "text_en": "The Prophet ﷺ said: 'Allah does not accept the prayer of any one of you if he is in a state of impurity until he performs wudu.'",
-      "text_ar": "لاَ تُقْبَلُ صَلاَةُ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ",
-      "text_fr": "Le Prophète ﷺ dit : « Allah n'accepte pas la prière de l'un d'entre vous s'il est en état d'impureté, jusqu'à ce qu'il fasse les ablutions. »",
+      "text_en": "The Prophet ﷺ said: 'The prayer of any one of you is not accepted when he has broken his wudu, until he makes wudu.'",
+      "text_ar": "لاَ تُقْبَلُ صَلاَةُ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ",
+      "text_fr": "Le Prophète ﷺ a dit\u00a0: «\u00a0La prière de l'un d'entre vous n'est pas acceptée lorsqu'il a perdu ses ablutions, jusqu'à ce qu'il les fasse.\u00a0»",
       "grade": "sahih",
       "translation_provenance": "project"
     }
   },
   "prerequisites": [
-    "Water must be clean and pure (tahir)",
+    "Water must be pure and plain (tahur), such as tap, rain, river or sea water",
     "The intention (niyyah) to perform wudu must be in the heart",
     "Remove anything that prevents water from reaching the skin (nail polish, heavy makeup, etc.)"
   ],
   "prerequisites_ar": [
-    "أن يكون الماء طاهرًا نقيًا",
-    "أن تكون النية في القلب لأداء الوضوء",
-    "إزالة كل ما يمنع وصول الماء إلى البشرة، كطلاء الأظافر والمكياج الكثيف ونحوهما"
+    "أن يكون الماء طهورًا، كماء الصنبور والمطر والنهر والبحر",
+    "أن تنوي الوضوء بقلبك",
+    "إزالة كل ما يمنع وصول الماء إلى البشرة، كطلاء الأظافر ومساحيق التجميل الكثيفة"
   ],
   "prerequisites_fr": [
-    "L'eau doit être propre et pure (tâhir)",
+    "L'eau doit être pure et naturelle (tahoûr), comme l'eau du robinet, de pluie, de rivière ou de mer",
     "L'intention (niyya) d'accomplir les ablutions doit être dans le cœur",
     "Retire tout ce qui empêche l'eau d'atteindre la peau (vernis à ongles, maquillage épais, etc.)"
   ],
@@ -42,9 +42,9 @@
       "instruction_en": "Make the intention in your heart to perform wudu for the sake of Allah.",
       "instruction_ar": "انوِ في قلبك أداء الوضوء لله تعالى.",
       "instruction_fr": "Forme dans ton cœur l'intention d'accomplir les ablutions pour Allah.",
-      "notes": "The narration says actions are judged by their intentions. It does not mention speaking the intention.",
-      "notes_ar": "يدل الحديث على أن الأعمال تُقدَّر بالنيات، ولا يذكر التلفظ بها.",
-      "notes_fr": "Le hadith dit que les actes valent selon leurs intentions. Il ne mentionne pas le fait de la prononcer.",
+      "notes": "The hadith says that actions go by intentions. It does not mention saying the intention aloud.",
+      "notes_ar": "في الحديث أن الأعمال بالنيات، وليس فيه التلفظ بها.",
+      "notes_fr": "Le hadith dit que les actes valent par leurs intentions. Il ne parle pas de la prononcer.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Bukhari 1",
@@ -56,17 +56,23 @@
       "id": "wudu-step-2",
       "order": 2,
       "title_en": "Say Bismillah",
-      "title_ar": "بسم الله",
-      "title_fr": "Dire Bismillah",
+      "title_ar": "التسمية",
+      "title_fr": "Dire Bismillâh",
       "instruction_en": "Say 'Bismillah' (In the name of Allah) before beginning.",
       "instruction_ar": "قل: بسم الله، قبل البدء بالوضوء.",
-      "instruction_fr": "Dis « Bismillah » (au nom d'Allah) avant de commencer.",
+      "instruction_fr": "Dis «\u00a0Bismillâh\u00a0» (au nom d'Allah) avant de commencer.",
       "content": {
-        "arabic": "بِسْمِ اللَّهِ",
+        "arabic": "بِسْمِ اللَّهِ",
         "transliteration": "Bismillah",
         "translation": "In the name of Allah",
         "translation_fr": "Au nom d'Allah",
         "translation_provenance": "project"
+      },
+      "source": {
+        "type": "hadith",
+        "reference": "Sunan an-Nasa'i 78",
+        "grade": "sahih",
+        "graded_by": "al-Albani"
       },
       "verified": true
     },
@@ -81,7 +87,7 @@
       "instruction_fr": "Lave les deux mains jusqu'aux poignets trois fois, en commençant par la main droite. Veille à ce que l'eau passe entre les doigts.",
       "repetitions": 3,
       "notes": "Always start with the right side. The Prophet ﷺ loved starting with the right in all things.",
-      "notes_ar": "ابدأ دائمًا باليمين. كان النبي ﷺ يُعجبه التيمن في شأنه كله.",
+      "notes_ar": "ابدأ دائمًا باليمين، فقد كان النبي ﷺ يعجبه التيمن في شأنه كله.",
       "notes_fr": "Commence toujours par le côté droit. Le Prophète ﷺ aimait commencer par la droite en toute chose.",
       "source": {
         "type": "hadith",
@@ -97,9 +103,14 @@
       "title_ar": "المضمضة",
       "title_fr": "Se rincer la bouche",
       "instruction_en": "Take water into your mouth with your right hand, swish it around thoroughly, and spit it out. Do this three times.",
-      "instruction_ar": "خذ الماء في فمك بيدك اليمنى، ومضمض به فاك جيدًا، ثم أخرجه. كرّر ذلك ثلاث مرات.",
+      "instruction_ar": "خذ الماء بيدك اليمنى إلى فمك، وحرّكه فيه جيدًا، ثم أخرجه. كرّر ذلك ثلاث مرات.",
       "instruction_fr": "Prends de l'eau dans ta bouche avec la main droite, rince bien, puis recrache. Fais-le trois fois.",
       "repetitions": 3,
+      "source": {
+        "type": "hadith",
+        "reference": "Sahih Bukhari 159",
+        "grade": "sahih"
+      },
       "verified": true
     },
     {
@@ -109,9 +120,14 @@
       "title_ar": "الاستنشاق والاستنثار",
       "title_fr": "Se rincer le nez",
       "instruction_en": "Sniff water into your nose with your right hand, then blow it out with your left hand. Do this three times.",
-      "instruction_ar": "استنشق الماء بأنفك بيدك اليمنى، ثم استنثره بيدك اليسرى. كرّر ذلك ثلاث مرات.",
+      "instruction_ar": "استنشق الماء بأنفك من يدك اليمنى، ثم أخرجه بيدك اليسرى. كرّر ذلك ثلاث مرات.",
       "instruction_fr": "Aspire de l'eau par le nez avec la main droite, puis expulse-la avec la main gauche. Fais-le trois fois.",
       "repetitions": 3,
+      "source": {
+        "type": "hadith",
+        "reference": "Sahih Bukhari 159",
+        "grade": "sahih"
+      },
       "verified": true
     },
     {
@@ -124,9 +140,9 @@
       "instruction_ar": "اغسل وجهك كاملًا ثلاث مرات. حدّ الوجه من منابت الشعر إلى الذقن، ومن الأذن إلى الأذن. واحرص على أن يعمّ الماء جميع أجزائه.",
       "instruction_fr": "Lave tout le visage trois fois. Le visage s'étend de la racine des cheveux au menton, et d'une oreille à l'autre. Veille à ce que l'eau couvre chaque partie.",
       "repetitions": 3,
-      "notes": "Men with beards should run wet fingers through the beard.",
-      "notes_ar": "من كان له لحية فليُخلّلها بأصابعه المبتلة.",
-      "notes_fr": "Les hommes portant la barbe passent leurs doigts mouillés à travers la barbe.",
+      "notes": "If you have a thick beard, run wet fingers through it.",
+      "notes_ar": "من كانت له لحية كثيفة خلّلها بأصابعه المبتلة.",
+      "notes_fr": "Si tu as une barbe épaisse, passes-y tes doigts mouillés.",
       "source": {
         "type": "quran",
         "reference": "Quran 5:6"
@@ -140,7 +156,7 @@
       "title_ar": "غسل اليدين إلى المرفقين",
       "title_fr": "Laver les bras",
       "instruction_en": "Wash the right arm from fingertips to the elbow (including the elbow) three times. Then wash the left arm the same way three times.",
-      "instruction_ar": "اغسل يدك اليمنى من رؤوس الأصابع إلى المرفق، ويُدخَل المرفق، ثلاث مرات. ثم اغسل اليسرى مثل ذلك ثلاث مرات.",
+      "instruction_ar": "اغسل يدك اليمنى من أطراف الأصابع إلى المرفق، والمرفق داخل في الغسل، ثلاث مرات. ثم اغسل اليسرى مثلها ثلاث مرات.",
       "instruction_fr": "Lave le bras droit du bout des doigts jusqu'au coude inclus, trois fois. Puis lave le bras gauche de la même manière, trois fois.",
       "repetitions": 3,
       "notes": "Always start with the right arm before the left.",
@@ -158,13 +174,14 @@
       "title_en": "Wipe the Head",
       "title_ar": "مسح الرأس",
       "title_fr": "Essuyer la tête",
-      "instruction_en": "With wet hands, wipe over your head from the front (hairline) to the back, and then bring your hands back to the front. This is done once.",
-      "instruction_ar": "بلّ يديك ثم امسح بهما رأسك من مقدّمته إلى مؤخرته، ثم ردّهما إلى المقدمة. ويُفعل ذلك مرة واحدة.",
-      "instruction_fr": "Avec les mains humides, passe-les sur la tête de l'avant (racine des cheveux) vers l'arrière, puis ramène-les vers l'avant. Cela se fait une seule fois.",
+      "instruction_en": "With wet hands, wipe over your head from the front (hairline) to the back, and then bring your hands back to the front.",
+      "instruction_ar": "بلّ يديك ثم امسح بهما رأسك من مقدّمته إلى مؤخرته، ثم ردّهما إلى المقدمة.",
+      "instruction_fr": "Avec les mains humides, passe-les sur la tête de l'avant (racine des cheveux) vers l'arrière, puis ramène-les vers l'avant.",
       "repetitions": 1,
       "source": {
-        "type": "quran",
-        "reference": "Quran 5:6"
+        "type": "hadith",
+        "reference": "Sahih Bukhari 185",
+        "grade": "sahih"
       },
       "verified": true
     },
@@ -174,10 +191,16 @@
       "title_en": "Wipe the Ears",
       "title_ar": "مسح الأذنين",
       "title_fr": "Essuyer les oreilles",
-      "instruction_en": "With wet fingers, wipe the inside of your ears with your index fingers and the outside with your thumbs. This is done once.",
-      "instruction_ar": "بأصابع مبلّلة، امسح داخل أذنيك بالسبابتين وظاهرهما بالإبهامين. ويُفعل ذلك مرة واحدة.",
-      "instruction_fr": "Avec les doigts humides, essuie l'intérieur des oreilles avec les index et l'extérieur avec les pouces. Cela se fait une seule fois.",
+      "instruction_en": "With wet fingers, wipe the inside of your ears with your index fingers and the outside with your thumbs.",
+      "instruction_ar": "امسح بأصابعك المبتلة باطن أذنيك بالسبابتين وظاهرهما بالإبهامين.",
+      "instruction_fr": "Avec les doigts humides, essuie l'intérieur des oreilles avec les index et l'extérieur avec les pouces.",
       "repetitions": 1,
+      "source": {
+        "type": "hadith",
+        "reference": "Sunan an-Nasa'i 102",
+        "grade": "hasan sahih",
+        "graded_by": "al-Albani"
+      },
       "verified": true
     },
     {
@@ -186,13 +209,13 @@
       "title_en": "Wash the Feet",
       "title_ar": "غسل القدمين",
       "title_fr": "Laver les pieds",
-      "instruction_en": "Wash the right foot up to and including the ankle three times, making sure water goes between the toes. Then wash the left foot the same way.",
-      "instruction_ar": "اغسل قدمك اليمنى إلى الكعبين، ويُدخَل الكعبان، ثلاث مرات، واحرص على وصول الماء بين أصابع القدم. ثم اغسل اليسرى مثل ذلك.",
-      "instruction_fr": "Lave le pied droit jusqu'à la cheville incluse, trois fois, en veillant à ce que l'eau passe entre les orteils. Puis lave le pied gauche de la même manière.",
+      "instruction_en": "Wash the right foot up to and including the ankles three times, making sure water goes between the toes. Then wash the left foot the same way.",
+      "instruction_ar": "اغسل قدمك اليمنى إلى الكعبين، والكعبان داخلان في الغسل، ثلاث مرات، واحرص على وصول الماء بين أصابع القدم. ثم اغسل اليسرى مثلها.",
+      "instruction_fr": "Lave le pied droit jusqu'aux chevilles incluses, trois fois, en veillant à ce que l'eau passe entre les orteils. Puis lave le pied gauche de la même manière.",
       "repetitions": 3,
-      "notes": "Use your little finger to wash between the toes.",
-      "notes_ar": "استعن بإصبعك الصغرى لتخليل ما بين أصابع القدم.",
-      "notes_fr": "Utilise ton auriculaire pour laver entre les orteils.",
+      "notes": "The Prophet ﷺ used his little finger to rub between the toes (Sunan Abu Dawud 148, graded sahih by al-Albani).",
+      "notes_ar": "كان النبي ﷺ يدلك أصابع رجليه بخنصره (سنن أبي داود 148، وصححه الألباني).",
+      "notes_fr": "Le Prophète ﷺ frottait ses orteils avec l'auriculaire (Abou Dâwoud 148, jugé sahîh par al-Albânî).",
       "source": {
         "type": "quran",
         "reference": "Quran 5:6"
@@ -201,13 +224,13 @@
     }
   ],
   "dua_after_wudu": {
-    "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
-    "transliteration": "Ashhadu an la ilaha illallahu wahdahu la sharika lahu, wa ashhadu anna Muhammadan abduhu wa rasuluh.",
+    "arabic": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+    "transliteration": "Ash-hadu an la ilaha illallahu wahdahu la sharika lah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.",
     "translation": "I bear witness that there is no god but Allah alone, with no partner, and I bear witness that Muhammad is His servant and messenger.",
     "translation_fr": "J'atteste qu'il n'y a de divinité qu'Allah, Seul et sans associé, et j'atteste que Mouhammad est Son serviteur et Son messager.",
     "source": {
       "type": "hadith",
-      "reference": "Sahih Muslim 234",
+      "reference": "Sahih Muslim 234b",
       "grade": "sahih"
     },
     "verified": true,
@@ -217,9 +240,23 @@
     {
       "id": "breaker-1",
       "description": "Anything that exits from the private parts (urine, stool, gas)",
-      "description_ar": "كل ما يخرج من السبيلين كالبول والغائط والريح",
+      "description_ar": "كل ما يخرج من السبيلين، كالبول والغائط والريح",
       "description_fr": "Tout ce qui sort des parties intimes (urine, selles, gaz)",
       "source": "Sahih Bukhari 135",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/60",
+          "url": "https://shamela.ws/book/11811/54"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/111",
+          "url": "https://shamela.ws/book/11430/10205"
+        }
+      ],
       "verified": true
     },
     {
@@ -227,10 +264,42 @@
       "description": "Deep sleep (light dozing while seated does not break wudu)",
       "description_ar": "النوم العميق، أما النعاس الخفيف وأنت جالس فلا ينقض الوضوء",
       "description_fr": "Le sommeil profond (somnoler légèrement en position assise n'annule pas les ablutions)",
-      "notes": "The schools differ on this. Ibn Rushd (Bidayat al-Mujtahid) reports that the majority separate heavy sleep from light sleep, that Abu Hanifa counts only sleep lying down, that al-Shafi'i excepts only sleep while seated, and that Malik looks at how heavy the sleep is, how long it lasts and the posture.",
-      "notes_ar": "للعلماء في ذلك أقوال. ينقل ابن رشد في بداية المجتهد أن الجمهور يفرّقون بين النوم الثقيل والنوم الخفيف، وأن أبا حنيفة لا يوجب الوضوء إلا من النوم مضطجعًا، وأن الشافعي لا يستثني إلا النوم جالسًا، وأن مالكًا يراعي الاستثقال والطول والهيئة.",
-      "notes_fr": "Les écoles divergent. Ibn Rushd (Bidayat al-Mujtahid) rapporte que la majorité distingue le sommeil lourd du sommeil léger, qu'Abou Hanifa ne retient que le sommeil couché, qu'al-Shafi'i n'excepte que le sommeil assis, et que Malik tient compte de la profondeur du sommeil, de sa durée et de la posture.",
-      "source": "Sunan Abu Dawud 203",
+      "notes": "The schools differ on the details. For the Hanafis it is sleep lying down that breaks it. The Malikis look at how deep the sleep is. The Shafi'is excuse someone asleep sitting firmly on the ground, and the Hanbalis excuse a little sleep while sitting.",
+      "notes_ar": "اختلفت المذاهب في التفصيل: فينقضه عند الحنفية نوم المضطجع، وينظر المالكية إلى ثقل النوم، ويستثني الشافعية من نام جالسًا متمكنًا من الأرض، ويعذر الحنابلة في النوم اليسير جالسًا.",
+      "notes_fr": "Les écoles divergent sur les détails. Pour les hanafites, c'est le sommeil en position couchée qui les annule. Les malikites regardent si le sommeil est profond. Les chaféites exceptent celui qui dort assis, bien calé sur le sol, et les hanbalites excusent un peu de sommeil en position assise.",
+      "source": "Jami' at-Tirmidhi 96",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/61",
+          "url": "https://shamela.ws/book/11811/55"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/387",
+          "url": "https://shamela.ws/book/11430/28937"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/388",
+          "url": "https://shamela.ws/book/11430/28939"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/389",
+          "url": "https://shamela.ws/book/11430/28940"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/390",
+          "url": "https://shamela.ws/book/11430/28943"
+        }
+      ],
       "verified": true
     },
     {
@@ -238,26 +307,92 @@
       "description": "Loss of consciousness",
       "description_ar": "زوال العقل بإغماء أو نحوه",
       "description_fr": "La perte de connaissance",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/61",
+          "url": "https://shamela.ws/book/11811/55"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/393",
+          "url": "https://shamela.ws/book/11430/28948"
+        }
+      ],
       "verified": true
     },
     {
       "id": "breaker-4",
-      "description": "Bleeding from a wound (difference of opinion among scholars: some say it breaks wudu, some say it doesn't)",
-      "description_ar": "الدم الخارج من جرح، وفيه خلاف بين العلماء: بعضهم يرى أنه ينقض الوضوء وبعضهم لا يرى ذلك.",
-      "description_fr": "Le saignement d'une plaie (divergence entre les savants : certains disent que cela annule les ablutions, d'autres non)",
-      "notes": "Ibn Rushd (Bidayat al-Mujtahid) reports that Abu Hanifa and his companions, al-Thawri and Ahmad count flowing blood as breaking wudu, while al-Shafi'i and Malik count only what comes out of the two private passages.",
-      "notes_ar": "ينقل ابن رشد في بداية المجتهد أن أبا حنيفة وأصحابه والثوري وأحمد يرون الدم السائل ناقضًا للوضوء، وأن الشافعي ومالكًا لا يعدّان ناقضًا إلا ما يخرج من السبيلين.",
-      "notes_fr": "Ibn Rushd (Bidayat al-Mujtahid) rapporte qu'Abou Hanifa et ses compagnons, al-Thawri et Ahmad tiennent le sang qui coule pour un annulateur des ablutions, alors qu'al-Shafi'i et Malik ne retiennent que ce qui sort des deux voies.",
+      "description": "Bleeding from a wound, for some of the schools",
+      "description_ar": "الدم الخارج من جرح، عند بعض المذاهب",
+      "description_fr": "Le saignement d'une plaie, pour certaines écoles",
+      "notes": "The Hanafis hold that flowing blood breaks wudu, and the Hanbalis that a lot of it does. The Malikis and Shafi'is count only what comes out of the two private passages. Salih al-Fawzan prefers this last view and says that renewing the wudu is still better.",
+      "notes_ar": "ينقض الدم السائل الوضوء عند الحنفية، وينقضه الكثير منه عند الحنابلة. ولا ينقضه عند المالكية والشافعية إلا ما خرج من السبيلين. ورجّح صالح الفوزان أنه لا ينقض، وقال إن إعادة الوضوء أحسن خروجًا من الخلاف.",
+      "notes_fr": "Pour les hanafites, le sang qui coule annule les ablutions, et pour les hanbalites, beaucoup de sang. Les malikites et les chaféites ne retiennent que ce qui sort des deux voies. Sâlih al-Fawzân préfère ce dernier avis et dit que refaire les ablutions reste mieux.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/61",
+          "url": "https://shamela.ws/book/11811/55"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/111",
+          "url": "https://shamela.ws/book/11430/10204"
+        }
+      ],
       "verified": true
     },
     {
       "id": "breaker-5",
-      "description": "Touching the private part with the hand, skin contact between a man and a woman, and eating camel meat (the schools differ on each)",
-      "description_ar": "مسّ الفرج باليد، ولمس الرجل للمرأة، وأكل لحم الإبل (وللمذاهب في كل منها أقوال مختلفة)",
-      "description_fr": "Toucher le sexe avec la main, le contact de la peau entre un homme et une femme, et manger de la viande de chameau (les écoles divergent sur chacun)",
-      "notes": "Ibn Rushd (Bidayat al-Mujtahid): for touching the private part, al-Shafi'i, Ahmad and Dawud require wudu and Abu Hanifa does not, while the Maliki position is divided. For touching a woman, al-Shafi'i requires wudu, Malik and most of his companions require it when there is pleasure, and Abu Hanifa does not require it. For camel meat, among the four schools only the Hanbali school requires wudu (Bughyat al-Muqtasid, a commentary on the Bidayat).",
-      "notes_ar": "ينقل ابن رشد في بداية المجتهد: في مسّ الفرج يوجب الشافعي وأحمد وداود الوضوء ولا يوجبه أبو حنيفة، وللمالكية أقوال. وفي لمس المرأة يوجبه الشافعي، ويوجبه مالك وجمهور أصحابه مع اللذة، ولا يوجبه أبو حنيفة. وفي لحم الإبل لا يوجب الوضوء من المذاهب الأربعة إلا مذهب أحمد (بغية المقتصد شرح بداية المجتهد).",
-      "notes_fr": "Ibn Rushd (Bidayat al-Mujtahid) : pour le contact du sexe, al-Shafi'i, Ahmad et Dawud exigent les ablutions, Abou Hanifa non, et l'école malikite est partagée. Pour le contact d'une femme, al-Shafi'i les exige, Malik et la plupart de ses compagnons les exigent en cas de plaisir, Abou Hanifa ne les exige pas. Pour la viande de chameau, parmi les quatre écoles seule l'école hanbalite les exige (Bughyat al-Muqtasid, commentaire de la Bidaya).",
+      "description": "Touching the private part with the hand, skin contact between a man and a woman, and eating camel meat, for some of the schools",
+      "description_ar": "مس الفرج باليد، ولمس الرجل للمرأة، وأكل لحم الإبل، عند بعض المذاهب",
+      "description_fr": "Toucher le sexe avec la main, le contact de la peau entre un homme et une femme, et manger de la viande de chameau, pour certaines écoles",
+      "notes": "Touching the private part breaks it for the Malikis, Shafi'is and Hanbalis, and not for the Hanafis. Skin contact between a man and a woman who are not close relatives breaks it for the Shafi'is. For the Malikis and Hanbalis it does so only with desire, and for the Hanafis not at all. Camel meat breaks it for the Hanbalis only.",
+      "notes_ar": "ينقضه مس الفرج عند المالكية والشافعية والحنابلة دون الحنفية. وينقضه عند الشافعية تلامس بشرة الرجل والمرأة من غير المحارم، وعند المالكية والحنابلة إذا كان بشهوة، ولا ينقضه عند الحنفية. وأما لحم الإبل فينقضه عند الحنابلة وحدهم.",
+      "notes_fr": "Toucher le sexe les annule pour les malikites, les chaféites et les hanbalites, mais non pour les hanafites. Le contact de la peau entre un homme et une femme qui ne sont pas proches parents les annule pour les chaféites. Pour les malikites et les hanbalites, seulement s'il y a désir, et pour les hanafites, jamais. La viande de chameau ne les annule que pour les hanbalites.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/61",
+          "url": "https://shamela.ws/book/11811/55"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/117",
+          "url": "https://shamela.ws/book/11430/10216"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/118",
+          "url": "https://shamela.ws/book/11430/10219"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/119",
+          "url": "https://shamela.ws/book/11430/10221"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "1/299",
+          "url": "https://shamela.ws/book/622/346"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "17/121",
+          "url": "https://shamela.ws/book/11430/10224"
+        }
+      ],
       "verified": true
     }
   ],
@@ -268,11 +403,43 @@
       "description_ar": "النية بالقلب قبل الشروع.",
       "description_fr": "L'intention (niyya), formée dans le cœur avant de commencer.",
       "source": "Sahih Bukhari 1",
+      "note": "The Malikis, Shafi'is and Hanbalis hold that wudu is not valid without it. For the Hanafis it is a sunnah.",
+      "note_ar": "لا يصح الوضوء بدونها عند المالكية والشافعية والحنابلة، وهي سنة عند الحنفية.",
+      "note_fr": "Pour les malikites, les chaféites et les hanbalites, les ablutions ne sont pas valables sans elle. Pour les hanafites, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/41",
+          "url": "https://shamela.ws/book/11811/35"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/16",
+          "url": "https://shamela.ws/book/11820/12"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "19",
+          "url": "https://shamela.ws/book/11355/10"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "12",
+          "url": "https://shamela.ws/book/12096/8"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/354",
+          "url": "https://shamela.ws/book/11430/28871"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "The schools differ on how much weight it carries. Ibn Rushd (Bidayat al-Mujtahid) reports that Malik, al-Shafi'i and Ahmad require it for wudu to be valid, while Abu Hanifa and al-Thawri do not.",
-      "note_ar": "للمذاهب في ذلك خلاف. ينقل ابن رشد في بداية المجتهد أن مالكًا والشافعي وأحمد يشترطون النية لصحة الوضوء، وأن أبا حنيفة والثوري لا يشترطونها.",
-      "note_fr": "Les écoles divergent sur son poids. Ibn Rushd (Bidayat al-Mujtahid) rapporte que Malik, al-Shafi'i et Ahmad l'exigent pour la validité des ablutions, alors qu'Abou Hanifa et al-Thawri ne l'exigent pas."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-fard-2",
@@ -280,17 +447,60 @@
       "description_ar": "غسل الوجه مرة، من منابت الشعر إلى الذقن ومن الأذن إلى الأذن.",
       "description_fr": "Laver tout le visage une fois, de la racine des cheveux au menton et d'une oreille à l'autre.",
       "source": "Quran 5:6",
+      "note": "The Hanbalis count the mouth and the nose as part of the face, so for them rinsing both is obligatory. For the other schools it is a sunnah.",
+      "note_ar": "الفم والأنف من الوجه عند الحنابلة، فتجب عندهم المضمضة والاستنشاق، وهما سنة عند بقية المذاهب.",
+      "note_fr": "Les hanbalites comptent la bouche et le nez dans le visage, si bien que les rincer est obligatoire pour eux. Pour les autres écoles, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/41",
+          "url": "https://shamela.ws/book/11811/35"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "1/219",
+          "url": "https://shamela.ws/book/622/267"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/332",
+          "url": "https://shamela.ws/book/11430/28826"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/360",
+          "url": "https://shamela.ws/book/11430/28882"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-fard-3",
       "description": "Washing both arms up to and including the elbows.",
-      "description_ar": "غسل اليدين إلى المرفقين مع المرفقين.",
+      "description_ar": "غسل اليدين إلى المرفقين، والمرفقان داخلان في الغسل.",
       "description_fr": "Laver les deux bras jusqu'aux coudes, coudes inclus.",
       "source": "Quran 5:6",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/41",
+          "url": "https://shamela.ws/book/11811/35"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/341",
+          "url": "https://shamela.ws/book/11430/28845"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-fard-4",
@@ -298,29 +508,98 @@
       "description_ar": "مسح الرأس باليدين المبلولتين.",
       "description_fr": "Essuyer la tête avec les mains humides.",
       "source": "Quran 5:6",
+      "note": "The schools differ on how much has to be wiped. The Malikis and Hanbalis say the whole head, the Hanafis a quarter of it, and the Shafi'is any part of it.",
+      "note_ar": "واختلفت المذاهب في القدر الواجب مسحه: فهو الرأس كله عند المالكية والحنابلة، وربعه عند الحنفية، وأي جزء منه عند الشافعية.",
+      "note_fr": "Les écoles divergent sur la part à essuyer. Les malikites et les hanbalites disent toute la tête, les hanafites un quart, et les chaféites n'importe quelle partie.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/42",
+          "url": "https://shamela.ws/book/11811/36"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/15",
+          "url": "https://shamela.ws/book/11820/11"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "12",
+          "url": "https://shamela.ws/book/12096/8"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/348",
+          "url": "https://shamela.ws/book/11430/28858"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-fard-5",
       "description": "Washing both feet up to and including the ankles.",
-      "description_ar": "غسل الرجلين إلى الكعبين مع الكعبين.",
+      "description_ar": "غسل الرجلين إلى الكعبين، والكعبان داخلان في الغسل.",
       "description_fr": "Laver les deux pieds jusqu'aux chevilles, chevilles incluses.",
       "source": "Quran 5:6",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/42",
+          "url": "https://shamela.ws/book/11811/36"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/352",
+          "url": "https://shamela.ws/book/11430/28866"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/354",
+          "url": "https://shamela.ws/book/11430/28870"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-fard-6",
       "description": "Performing them in the order given in the verse, without a long pause between them.",
       "description_ar": "الترتيب كما ورد في الآية، والموالاة بين الأعضاء.",
       "description_fr": "Les accomplir dans l'ordre donné par le verset, sans longue interruption entre eux.",
-      "source": "Sahih Muslim 226",
+      "source": "Sahih Muslim 226a",
+      "note": "The order is obligatory for the Shafi'is and Hanbalis and a sunnah for the Hanafis and Malikis. Not pausing is obligatory for the Malikis and Hanbalis and a sunnah for the Hanafis and Shafi'is.",
+      "note_ar": "الترتيب واجب عند الشافعية والحنابلة، وسنة عند الحنفية والمالكية. والموالاة واجبة عند المالكية والحنابلة، وسنة عند الحنفية والشافعية.",
+      "note_fr": "L'ordre est obligatoire pour les chaféites et les hanbalites, et une sunna pour les hanafites et les malikites. Ne pas s'interrompre est obligatoire pour les malikites et les hanbalites, et une sunna pour les hanafites et les chaféites.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/42",
+          "url": "https://shamela.ws/book/11811/36"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/355",
+          "url": "https://shamela.ws/book/11430/28873"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/356",
+          "url": "https://shamela.ws/book/11430/28874"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "The schools differ on both. Order is obligatory for the Shafi'i and Hanbali schools and recommended for the Hanafi and Maliki schools. Continuity is obligatory for the Maliki and Hanbali schools and not obligatory for the Hanafi and Shafi'i schools (Ibn Rushd, Bidayat al-Mujtahid, as set out in the commentary Bughyat al-Muqtasid).",
-      "note_ar": "للمذاهب في ذلك خلاف. الترتيب واجب عند الشافعية والحنابلة، وسنة عند الحنفية والمالكية. والموالاة واجبة عند المالكية والحنابلة، وغير واجبة عند الحنفية والشافعية (ابن رشد، بداية المجتهد، كما في شرحها بغية المقتصد).",
-      "note_fr": "Les écoles divergent sur les deux points. L'ordre est obligatoire pour les chaféites et les hanbalites, recommandé pour les hanafites et les malikites. La continuité est obligatoire pour les malikites et les hanbalites, non obligatoire pour les hanafites et les chaféites (Ibn Rushd, Bidayat al-Mujtahid, tel que présenté dans le commentaire Bughyat al-Muqtasid)."
+      "compared_with_books": "2026-12-27"
     }
   ],
   "obligations_heading": "What is obligatory (fard)",
@@ -331,46 +610,155 @@
       "id": "wudu-sunnah-1",
       "description": "Saying Bismillah before beginning.",
       "description_ar": "التسمية عند البدء.",
-      "description_fr": "Dire Bismillah avant de commencer.",
+      "description_fr": "Dire Bismillâh avant de commencer.",
       "source": "Sunan Abu Dawud 101",
+      "note": "The Hanbalis hold it obligatory. For the other schools it is recommended.",
+      "note_ar": "وهي واجبة عند الحنابلة، ومستحبة عند بقية المذاهب.",
+      "note_fr": "Les hanbalites la tiennent pour obligatoire. Pour les autres écoles, elle est recommandée.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/43",
+          "url": "https://shamela.ws/book/11811/37"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "1/207",
+          "url": "https://shamela.ws/book/622/255"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/358",
+          "url": "https://shamela.ws/book/11430/28878"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-2",
       "description": "Cleaning the teeth with the siwak. The Prophet ﷺ said he would have ordered it for every prayer had it not been hard on his followers.",
       "description_ar": "تنظيف الأسنان بالسواك. قال النبي ﷺ إنه لو لم يكن في ذلك مشقة على أمته لأمرهم به مع كل صلاة.",
-      "description_fr": "Se nettoyer les dents avec le siwak. Le Prophète ﷺ a dit qu'il l'aurait ordonné pour chaque prière si cela n'avait pas été pénible pour sa communauté.",
+      "description_fr": "Se nettoyer les dents avec le siwâk. Le Prophète ﷺ a dit qu'il l'aurait ordonné pour chaque prière si cela n'avait pas été pénible pour sa communauté.",
       "source": "Sahih Bukhari 887",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/44",
+          "url": "https://shamela.ws/book/11811/38"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/367",
+          "url": "https://shamela.ws/book/11430/28896"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-3",
       "description": "Washing the hands three times before starting.",
-      "description_ar": "غسل الكفين ثلاثاً قبل البدء.",
+      "description_ar": "غسل الكفين ثلاثًا قبل البدء.",
       "description_fr": "Laver les mains trois fois avant de commencer.",
       "source": "Sahih Bukhari 159",
+      "note": "The Hanbalis hold it obligatory for someone who has just woken from a night's sleep.",
+      "note_ar": "وهو واجب عند الحنابلة على من قام من نوم الليل.",
+      "note_fr": "Les hanbalites le tiennent pour obligatoire au réveil d'une nuit de sommeil.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/44",
+          "url": "https://shamela.ws/book/11811/38"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "1/210",
+          "url": "https://shamela.ws/book/622/258"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/360",
+          "url": "https://shamela.ws/book/11430/28882"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-4",
       "description": "Rinsing the mouth and the nose three times each.",
-      "description_ar": "المضمضة والاستنشاق ثلاثاً.",
+      "description_ar": "المضمضة والاستنشاق ثلاثًا ثلاثًا.",
       "description_fr": "Se rincer la bouche et le nez trois fois chacun.",
       "source": "Sahih Bukhari 159",
+      "note": "For the Hanbalis doing it once is obligatory, and the second and third times are the sunnah.",
+      "note_ar": "والمرة الأولى منهما واجبة عند الحنابلة، والثانية والثالثة سنة.",
+      "note_fr": "Pour les hanbalites, la première fois est obligatoire, et la deuxième et la troisième sont la sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/41",
+          "url": "https://shamela.ws/book/11811/35"
+        },
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/46",
+          "url": "https://shamela.ws/book/11811/40"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/16",
+          "url": "https://shamela.ws/book/11820/12"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/360",
+          "url": "https://shamela.ws/book/11430/28883"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-5",
-      "description": "Running wet fingers through the beard.",
-      "description_ar": "تخليل اللحية.",
-      "description_fr": "Passer les doigts mouillés dans la barbe.",
+      "description": "Running wet fingers through a thick beard. If the beard is thin enough for the skin to show, water has to reach the skin.",
+      "description_ar": "تخليل اللحية الكثيفة. أما الخفيفة التي تظهر البشرة من تحتها فلا بد من وصول الماء إلى البشرة.",
+      "description_fr": "Passer les doigts mouillés dans une barbe épaisse. Si la barbe est assez fine pour laisser voir la peau, l'eau doit atteindre la peau.",
       "source": "Jami' at-Tirmidhi 31",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11811/39"
+        },
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/47",
+          "url": "https://shamela.ws/book/11811/41"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "11/52",
+          "url": "https://shamela.ws/book/11430/6378"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-10",
@@ -378,50 +766,144 @@
       "description_ar": "تخليل الأصابع في اليدين والرجلين.",
       "description_fr": "Faire passer l'eau entre les doigts et entre les orteils.",
       "source": "Sunan Abu Dawud 142",
+      "note": "Water has to reach the skin there in any case; the sunnah is to rub between them. The Malikis hold the rubbing obligatory between the fingers.",
+      "note_ar": "ووصول الماء إلى ما بين الأصابع لا بد منه، والسنة هي التخليل. ويوجب المالكية التخليل في أصابع اليدين.",
+      "note_fr": "L'eau doit de toute façon y atteindre la peau\u00a0; la sunna est de frotter entre eux. Les malikites tiennent ce geste pour obligatoire entre les doigts des mains.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11811/39"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "11/49",
+          "url": "https://shamela.ws/book/11430/6373"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "11/50",
+          "url": "https://shamela.ws/book/11430/6374"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-6",
       "description": "Beginning with the right side before the left.",
-      "description_ar": "التيامن، أي البدء بالميامن.",
+      "description_ar": "التيامن، أي البدء باليمين قبل الشمال.",
       "description_fr": "Commencer par le côté droit avant le gauche.",
       "source": "Sahih Bukhari 168",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11811/39"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/368",
+          "url": "https://shamela.ws/book/11430/28898"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-7",
       "description": "Washing each part three times rather than once.",
-      "description_ar": "تكرار الغسل ثلاثاً.",
+      "description_ar": "غسل كل عضو ثلاثًا لا مرة واحدة.",
       "description_fr": "Laver chaque partie trois fois plutôt qu'une seule.",
       "source": "Sahih Bukhari 159",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11811/39"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/367",
+          "url": "https://shamela.ws/book/11430/28896"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-8",
-      "description": "Wiping the ears with the same water used for the head.",
-      "description_ar": "مسح الأذنين بماء الرأس.",
-      "description_fr": "Essuyer les oreilles avec l'eau utilisée pour la tête.",
+      "description": "Wiping the ears, inside and out.",
+      "description_ar": "مسح الأذنين ظاهرهما وباطنهما.",
+      "description_fr": "Essuyer les oreilles, à l'intérieur et à l'extérieur.",
       "source": "Sunan an-Nasa'i 102",
+      "note": "The Hanafis wipe them with the water left on the hands from the head. The Malikis, Shafi'is and Hanbalis recommend wetting the fingers again. For the Hanbalis wiping the ears is obligatory, because they count as part of the head.",
+      "note_ar": "يمسحهما الحنفية بالماء الباقي في اليدين من مسح الرأس، ويستحب المالكية والشافعية والحنابلة أخذ ماء جديد لهما. ومسحهما واجب عند الحنابلة لأنهما من الرأس.",
+      "note_fr": "Les hanafites les essuient avec l'eau restée sur les mains après la tête. Les malikites, les chaféites et les hanbalites recommandent de se mouiller de nouveau les doigts. Pour les hanbalites, cet essuyage est obligatoire, car les oreilles font partie de la tête.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/42",
+          "url": "https://shamela.ws/book/11811/36"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/16",
+          "url": "https://shamela.ws/book/11820/12"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "1/229",
+          "url": "https://shamela.ws/book/622/277"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "43/365",
+          "url": "https://shamela.ws/book/11430/28892"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "wudu-sunnah-9",
       "description": "Saying the supplication after completing the wudu.",
       "description_ar": "الدعاء بعد الفراغ من الوضوء.",
       "description_fr": "Dire l'invocation après avoir terminé les ablutions.",
-      "source": "Sahih Muslim 234",
+      "source": "Sahih Muslim 234b",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/48",
+          "url": "https://shamela.ws/book/11811/42"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "13",
+          "url": "https://shamela.ws/book/12096/9"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "sunan_heading": "What is recommended (sunnah)",
   "sunan_heading_ar": "سنن الوضوء",
   "sunan_heading_fr": "Ce qui est recommandé (sunna)",
-  "madhab_note": "The schools agree that washing the face, washing the arms to the elbows, wiping the head and washing the feet to the ankles are obligatory. They differ on whether the intention, order, continuity and rubbing also count as obligatory (al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya, vol. 43, p. 332). The list below includes the intention, order and continuity, and the notes on those items give each school's position. Your local imam can tell you which school your mosque follows.",
-  "madhab_note_ar": "اتفق الفقهاء على أن غسل الوجه وغسل اليدين إلى المرفقين ومسح الرأس وغسل الرجلين إلى الكعبين من فرائض الوضوء، واختلفوا في عدّ النية والترتيب والموالاة والدلك من فرائضه (الموسوعة الفقهية الكويتية، ج 43، ص 332). وتشمل القائمة أدناه النية والترتيب والموالاة، وفي الملاحظات المرافقة لها موقف كل مذهب. وإمام مسجدك يخبرك بالمذهب الذي يسير عليه المسجد.",
-  "madhab_note_fr": "Les écoles s'accordent pour tenir pour obligatoires le lavage du visage, le lavage des bras jusqu'aux coudes, l'essuyage de la tête et le lavage des pieds jusqu'aux chevilles. Elles divergent sur le fait de compter ou non l'intention, l'ordre, la continuité et le frottement parmi les actes obligatoires (Encyclopédie juridique koweïtienne, vol. 43, p. 332). La liste ci-dessous inclut l'intention, l'ordre et la continuité, et les notes sur ces points donnent la position de chaque école. L'imam de ta mosquée peut te dire quelle école elle suit."
+  "madhab_note": "The schools agree that washing the face, washing the arms to the elbows, wiping the head and washing the feet to the ankles are obligatory. They differ on the intention, the order, not pausing and rubbing the limbs. The list below includes the first three of these, and the notes say who holds what. Your local imam can tell you which school your mosque follows.",
+  "madhab_note_ar": "اتفقت المذاهب على أن غسل الوجه، وغسل اليدين إلى المرفقين، ومسح الرأس، وغسل الرجلين إلى الكعبين من فرائض الوضوء. واختلفت في النية والترتيب والموالاة ودلك الأعضاء. وتشمل القائمة أدناه الثلاثة الأولى منها، وتبيّن الملاحظات قول كل مذهب. ويخبرك إمام مسجدك بالمذهب الذي يسير عليه المسجد.",
+  "madhab_note_fr": "Les écoles s'accordent à tenir pour obligatoires le lavage du visage, le lavage des bras jusqu'aux coudes, l'essuyage de la tête et le lavage des pieds jusqu'aux chevilles. Elles divergent sur l'intention, l'ordre, le fait de ne pas s'interrompre et le frottement des membres. La liste ci-dessous comprend les trois premiers, et les notes disent qui tient quel avis. L'imam de ta mosquée peut te dire quelle école elle suit."
 }
