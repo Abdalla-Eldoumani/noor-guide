@@ -23,6 +23,7 @@ import type {
   ArabicPhrase,
   LearningPathData,
   LearningModule,
+  WorkSource,
 } from "@/types/content";
 import { pickLocalized } from "@/lib/content-i18n";
 
@@ -38,6 +39,7 @@ import duasJson from "@/data/content/duas-daily.json";
 import glossaryJson from "@/data/content/glossary.json";
 import phrasesJson from "@/data/content/arabic-phrases.json";
 import learningPathJson from "@/data/content/learning-path.json";
+import scholarlyWorks from "@/data/scholarly-works.json";
 
 const aqeedah = aqeedahJson as unknown as AqeedahData;
 const pillars = pillarsJson as unknown as PillarsData;
@@ -49,9 +51,21 @@ const glossary = glossaryJson as unknown as GlossaryData;
 const phrases = phrasesJson as unknown as ArabicPhrasesData;
 const learningPath = learningPathJson as unknown as LearningPathData;
 
-// True while a scholar still has to sign off any ruling in these lists.
+// True while any ruling in these lists has only been compared with books. The
+// lesson then says that no scholar has reviewed it.
 export function awaitingReview(...lists: RulingItem[][]): boolean {
-  return lists.some((items) => items.some((item) => item.needs_scholarly_review));
+  return lists.some((items) => items.some((item) => item.compared_with_books));
+}
+
+type Names = Record<string, string>;
+const works: Record<string, { scholar: Names; work: Names }> = scholarlyWorks.works;
+
+// The same sources with the scholar and the work named in the reader's language.
+export function localizedSources(sources: WorkSource[], locale: string): WorkSource[] {
+  return sources.map((source) => {
+    const { scholar, work } = works[source.url.split("/")[4]];
+    return { ...source, scholar: scholar[locale], work: work[locale] };
+  });
 }
 
 const verifiedOnly = <T extends { verified: boolean }>(items: T[]): T[] =>
