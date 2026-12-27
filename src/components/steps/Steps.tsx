@@ -12,6 +12,8 @@ export interface Screen {
   content: ReactNode;
   // Set where the prayer can go round again: the step the next rakah starts at.
   again?: number;
+  // Whether going on from there means getting up as well.
+  sitsUp?: boolean;
 }
 
 // "Tashahhud (Testimony of Faith in Prayer)" is too long for a key.
@@ -30,7 +32,7 @@ export function Steps({ lesson, screens }: { lesson: string; screens: Screen[] }
   const moved = useRef(false);
 
   const index = stepOf(trail);
-  const { title, content, again } = screens[index];
+  const { title, content, again, sitsUp } = screens[index];
   const last = index === screens.length - 1;
   const choice = again !== undefined;
   const close = `/learn/${lesson}`;
@@ -112,10 +114,12 @@ export function Steps({ lesson, screens }: { lesson: string; screens: Screen[] }
         )}
       </section>
 
+      {/* The keys say the takbir too: that's what's in view when someone gets up. */}
       <div className="steps-keys" data-choice={choice || undefined}>
         {choice && (
           <button type="button" className="steps-on" onClick={() => go([...trail, again])}>
             {t("another")}
+            <small>{t("standUp")}</small>
           </button>
         )}
         <button type="button" className="steps-back" onClick={back} disabled={trail.length === 1}>
@@ -123,6 +127,7 @@ export function Steps({ lesson, screens }: { lesson: string; screens: Screen[] }
         </button>
         <button type="button" className="steps-on steps-next" onClick={next}>
           {last ? t("finish") : choice ? t("onTo", { title: nameOf(screens[index + 1].title) }) : t("next")}
+          {sitsUp && <small>{t("sitUp")}</small>}
         </button>
       </div>
     </div>
