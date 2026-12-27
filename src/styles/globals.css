@@ -286,6 +286,16 @@
     fill: var(--ground);
     stroke: none;
   }
+  /* In the drawing's own centimetres. */
+  .figure text {
+    fill: currentColor;
+    stroke: none;
+    font-size: 4.6px;
+    text-anchor: middle;
+  }
+  .figure text:lang(ar) {
+    font-size: 5.8px;
+  }
 
   /* A lesson's wall. On a phone it's over the title. On a wide screen it stands
      down one side for the whole lesson, and the light comes down it as you read,
@@ -663,6 +673,9 @@
   }
   .step-body > .figure {
     position: static;
+  }
+  .figure text {
+    font-size: 6px;
   }
   h2,
   h3 {
