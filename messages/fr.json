@@ -57,12 +57,6 @@
     "markComplete": "Marquer cette partie comme terminée",
     "alreadyComplete": "Tu as terminé cette partie.",
     "pagerLabel": "Autres parties",
-    "stepsLabel": "Étapes",
-    "stepButton": "Étape {number}\u00a0: {title}",
-    "stepIndicator": "Étape {current} sur {total}",
-    "stepPrev": "Étape précédente",
-    "stepNext": "Étape suivante",
-    "stepFinish": "Terminer",
     "memorizationTitle": "S'exercer à mémoriser",
     "memorizationHelper": "Lis d'abord l'arabe, puis affiche la translittération pour te vérifier.",
     "transliteration": "Translittération",
@@ -295,5 +289,20 @@
       "prière",
       "prière musulmane"
     ]
+  },
+  "steps": {
+    "title": "{title}, étape par étape",
+    "count": "Étape {current} sur {total}",
+    "countRakah": "Rak'a {rakah}, étape {current} sur {total}",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Étape suivante",
+    "another": "Une autre rak'a",
+    "onTo": "Passer à {title}",
+    "finish": "Terminer",
+    "startAgain": "Recommencer",
+    "hint": "Touchez n'importe où la moitié basse de l'écran pour continuer.",
+    "awake": "L'écran reste allumé tant que cette page est ouverte.",
+    "notes": "Notes et sources de cette étape"
   }
 }
