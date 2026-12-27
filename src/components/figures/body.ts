@@ -158,7 +158,7 @@ const sittingSleeve: Part = { fill: [[-13.6, 64], [-18, 44], [-16.6, 34], [-6, 2
 
 const sitting: Drawing = {
   scale: 2.5,
-  joints: { ...sittingJoints, elbow: [-12.7, 37], wrist: [9, 25], tips: [27, 16.6] },
+  joints: { ...sittingJoints, elbow: [-12, 39], wrist: [9, 25], tips: [27, 16.6] },
   box: [-34, -3, 50, 106],
   floor: [-32, 48],
   parts: [
@@ -170,7 +170,7 @@ const sitting: Drawing = {
 
 const pointing: Drawing = {
   scale: 2.5,
-  joints: { ...sittingJoints, elbow: [-12.7, 37], wrist: [9, 25], tips: [28, 26] },
+  joints: { ...sittingJoints, elbow: [-12, 39], wrist: [9, 25], tips: [28, 26] },
   box: [-34, -3, 50, 106],
   floor: [-32, 48],
   parts: [
