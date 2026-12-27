@@ -96,20 +96,62 @@ test("every citation in the record links to its collection", () => {
   assert.equal(parseCitation("Scholarly consensus"), null);
 });
 
-test("the build check fails when stored Quran text changes", () => {
+// Runs the build check on a copy of the content after one change to it.
+function checkAfter(file: string, change: (data: ReturnType<typeof JSON.parse>) => void) {
   const copy = mkdtempSync(path.join(tmpdir(), "noor-"));
   try {
     cpSync(path.join(ROOT, "scripts"), path.join(copy, "scripts"), { recursive: true });
     cpSync(path.join(ROOT, "src/data"), path.join(copy, "src/data"), { recursive: true });
-    const verify = () => execFileSync("node", [path.join(copy, "scripts/verify-citations.mjs")], { stdio: "pipe" });
-    verify();
-
-    const file = path.join(copy, "src/data/content/surahs.json");
-    const data = JSON.parse(readFileSync(file, "utf8"));
-    data.surahs[0].verses[0].arabic = data.surahs[0].verses[1].arabic;
-    writeFileSync(file, JSON.stringify(data));
-    assert.throws(verify, /surah 1 no longer matches its hash/);
+    const target = path.join(copy, "src/data", file);
+    const data = JSON.parse(readFileSync(target, "utf8"));
+    change(data);
+    writeFileSync(target, JSON.stringify(data));
+    execFileSync("node", [path.join(copy, "scripts/verify-citations.mjs")], { stdio: "pipe" });
   } finally {
     rmSync(copy, { recursive: true, force: true });
   }
+}
+
+test("the build check passes on the content as it is", () => {
+  checkAfter("content/surahs.json", () => {});
+});
+
+test("the build check fails when stored Quran text changes", () => {
+  const change = () =>
+    checkAfter("content/surahs.json", ({ surahs }) => {
+      surahs[0].verses[0].arabic = surahs[0].verses[1].arabic;
+    });
+  assert.throws(change, /surah 1 no longer matches its hash/);
+});
+
+test("the build check fails when a ruling names no work", () => {
+  const change = () =>
+    checkAfter("content/salah-steps.json", ({ arkan }) => {
+      delete arkan[0].sources;
+    });
+  assert.throws(change, /salah-rukn-1 names no work it was compared with/);
+});
+
+test("the build check fails when a ruling names a page of another book", () => {
+  const change = () =>
+    checkAfter("content/salah-steps.json", ({ arkan }) => {
+      arkan[0].sources[0].url = "https://shamela.ws/book/1/1";
+    });
+  assert.throws(change, /salah-rukn-1: .* is not a page of a work in scholarly-works.json/);
+});
+
+test("the build check fails when a hadith from the Sunan has no grader", () => {
+  const change = () =>
+    checkAfter("hadith-mapping.json", ({ citations }) => {
+      delete citations["Sunan Abu Dawud 101"].gradedBy;
+    });
+  assert.throws(change, /"Sunan Abu Dawud 101" has no grade with the name of who gave it/);
+});
+
+test("the build check fails when a lesson names a hadith the record doesn't have", () => {
+  const change = () =>
+    checkAfter("hadith-mapping.json", ({ citations }) => {
+      delete citations["Sahih Muslim 8a"];
+    });
+  assert.throws(change, /no verification entry for "Sahih Muslim 8a"/);
 });
