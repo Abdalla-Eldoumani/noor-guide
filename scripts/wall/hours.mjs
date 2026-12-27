@@ -40,7 +40,9 @@ export const HOURS = [
   { id: "lamp-off", clock: 18.35, level: 0.02, adapt: 0.4, colour: 1, tall: [1.2, 4.8] },
 ];
 
-// Two ways of looking at the wall, in metres. `wide` never moves, so the light
-// does.
+// Three ways of looking at the wall, in metres. `wide` never moves, so the light
+// does. `long` is the upright picture with more bare wall over it: a lesson shows
+// seven tenths of it and slides it down as you read, and the light comes with it.
 export const WIDE = { x: 0.13, y: 2.02, width: 4.34, height: 2.62 };
 export const TALL = { width: 2.2, height: 3.95 };
+export const LONG = { width: 2.2, height: 5.15, over: 1.55 };
