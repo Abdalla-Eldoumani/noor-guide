@@ -54,9 +54,9 @@ function Times({ location }: { location: GeoPosition }) {
                 t.rich("timezoneNote", {
                   timezone: day.timezone,
                   zone: (chunks) => (
-                    <bdi dir="ltr" lang="en">
+                    <span dir="ltr" lang="en">
                       {chunks}
-                    </bdi>
+                    </span>
                   ),
                 })}
             </p>
