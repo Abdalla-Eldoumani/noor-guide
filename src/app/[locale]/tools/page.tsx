@@ -1,6 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { PageWrapper } from "@/components/layout/PageWrapper";
-import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Page } from "@/components/layout/Page";
 import { ToolRows } from "@/components/tools/ToolRows";
 import { absoluteUrl } from "@/lib/site";
 
@@ -23,13 +22,14 @@ export default async function ToolsPage({ params }: Params) {
   const tCrumb = await getTranslations({ locale, namespace: "breadcrumb" });
 
   return (
-    <PageWrapper>
-      <Breadcrumb items={[{ label: tCrumb("home"), href: "/" }, { label: tCrumb("tools") }]} />
-      <h1 className="mt-6 font-prose text-title-sm font-semibold text-ink sm:text-title">{t("title")}</h1>
-      <p className="mt-3 max-w-prose text-body text-ink-2">{t("subtitle")}</p>
-      <div className="mt-8">
-        <ToolRows />
-      </div>
-    </PageWrapper>
+    <Page
+      hour="noon"
+      wide
+      crumbs={[{ label: tCrumb("tools") }]}
+      title={t("title")}
+      intro={t("subtitle")}
+    >
+      <ToolRows />
+    </Page>
   );
 }
