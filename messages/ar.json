@@ -6,7 +6,8 @@
   },
   "common": {
     "skipToContent": "تخطّي إلى المحتوى الرئيسي",
-    "language": "اللغة"
+    "language": "اللغة",
+    "comma": "، "
   },
   "nav": {
     "home": "الرئيسية",
@@ -19,11 +20,9 @@
     "subline": "مجّاني ومن غير حساب، بالعربية والإنجليزية والفرنسية.",
     "doorsLabel": "من أين تبدأ",
     "shahadaTitle": "نطقتُ بالشهادتين للتوّ",
-    "shahadaBody": "اتبع المسار بالترتيب، من العقيدة إلى الوضوء وأول صلاة تصلّيها.",
-    "shahadaAction": "اعرض المسار",
+    "shahadaBody": "خذ الدروس بالترتيب حتى أول صلاة تصلّيها.",
     "exploringTitle": "أتعرّف إلى الإسلام",
-    "exploringBody": "ابدأ بما يؤمن به المسلمون ولماذا، من غير أن تسجّل في أي شيء.",
-    "exploringAction": "اقرأ الدرس الأول",
+    "exploringBody": "ابدأ بما يؤمن به المسلمون ولماذا.",
     "pathHeading": "المسار",
     "pathIntro": "تسع وحدات، تُبنى كل وحدة منها على التي قبلها.",
     "toolsHeading": "أدوات لكل يوم",
@@ -67,7 +66,11 @@
     "memorizationTitle": "تدرّب على الحفظ",
     "memorizationHelper": "اقرأ النص العربي أولًا، ثم اكشف النطق اللاتيني لتتحقّق من قراءتك.",
     "transliteration": "النطق اللاتيني",
-    "translation": "الترجمة"
+    "translation": "الترجمة",
+    "scholarsDiffer": "اختلف العلماء هنا",
+    "openSteps": "ابدأ خطوة بخطوة",
+    "nextPart": "التالي: الوحدة {number}",
+    "previousPart": "العودة إلى الوحدة {number}: {title}"
   },
   "aqeedah": {
     "keyPoints": "النقاط الأساسية"
@@ -86,10 +89,9 @@
     "prereqHeading": "قبل الصلاة",
     "fivePrayersHeading": "الصلوات الخمس",
     "tableHeaderPrayer": "الصلاة",
-    "tableHeaderTime": "الوقت",
     "tableHeaderFardh": "الفرض",
-    "tableHeaderSunnahBefore": "السنّة قبلها",
-    "tableHeaderSunnahAfter": "السنّة بعدها",
+    "tableHeaderSunnahBefore": "قبلها",
+    "tableHeaderSunnahAfter": "بعدها",
     "rakahHeading": "خطوات الركعة",
     "rakahSubheading": "هذه خطوات الركعة الواحدة، والنية وتكبيرة الإحرام ودعاء الاستفتاح في الركعة الأولى وحدها. ويختلف عدد الركعات من صلاة إلى أخرى، انظر الجدول أعلاه.",
     "positionStanding": "القيام",
@@ -98,7 +100,17 @@
     "positionSitting": "الجلوس",
     "whenLabel": "متى: {when}",
     "whileRising": "أثناء الرفع",
-    "onceStanding": "عند الاعتدال"
+    "onceStanding": "عند الاعتدال",
+    "tableHeaderSunnah": "السنّة",
+    "figures": {
+      "standing": "رسم: الوقوف مستقيمًا والذراعان إلى الجانبين",
+      "hands-raised": "رسم من الخلف: رفع اليدين، الكفان بمحاذاة الكتفين وأطراف الأصابع بمحاذاة الأذنين",
+      "hands-folded": "رسم: الوقوف واليد اليمنى فوق اليسرى أمام الجسم",
+      "bowing": "رسم: الركوع، الظهر مستوٍ واليدان على الركبتين",
+      "prostrating": "رسم: السجود، الجبهة والكفان والركبتان وأصابع القدمين على الأرض والمرفقان مرفوعان عنها",
+      "sitting": "رسم: الجلوس باعتدال على الساقين واليدان على الفخذين",
+      "pointing": "رسم: الجلوس وسبابة اليد اليمنى مرفوعة"
+    }
   },
   "surahs": {
     "surahNumberLabel": "السورة {number}",
@@ -255,13 +267,15 @@
       "tirmidhi": "جامع الترمذي"
     },
     "grades": {
-      "sahih": "صحيح",
-      "hasan sahih": "حسن صحيح",
-      "hasan": "حسن"
+      "sahih": "صححه {grader}",
+      "hasan sahih": "قال {grader}: حسن صحيح",
+      "hasan": "حسّنه {grader}"
     },
     "creditQuran": "الترجمة الإنجليزية: صحيح إنترناشونال",
     "creditProject": "ترجمة الموقع",
-    "creditSunnah": "الترجمة الإنجليزية: sunnah.com"
+    "creditSunnah": "الترجمة الإنجليزية: sunnah.com",
+    "volumePage": "ج {volume}، ص {page}",
+    "page": "ص {page}"
   },
   "landmarks": {
     "breadcrumb": "مسار التنقّل",
