@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { getModuleById } from "@/lib/content";
 import { pickLocalized } from "@/lib/content-i18n";
 import { absoluteUrl } from "@/lib/site";
@@ -19,4 +20,12 @@ export function moduleMetadata(moduleId: string, locale: string): Metadata {
     // to the internal /en path, which redirects.
     alternates: { canonical: absoluteUrl(locale, `/learn/${moduleId}`) },
   };
+}
+
+// The step-by-step screens say what the lesson says, so a search engine is sent
+// to the lesson.
+export async function stepsMetadata(moduleId: string, locale: string): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "steps" });
+  const lesson = moduleMetadata(moduleId, locale);
+  return { ...lesson, title: t("title", { title: String(lesson.title ?? "") }) };
 }
