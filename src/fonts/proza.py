@@ -1,4 +1,4 @@
-"""Builds the three Proza Libre files in this folder from the originals.
+"""Builds the Proza Libre files in this folder from the originals.
 
 Three things are added and no letter is changed.
 
@@ -122,5 +122,7 @@ for style, weight in (("Regular", 580), ("SemiBold", 700), ("Italic", 580)):
     subsetter = Subsetter(Options(hinting=False, layout_features=["*"], legacy_kern=True, name_IDs=["*"]))
     subsetter.populate(unicodes=KEEP)
     subsetter.subset(font)
-    font.flavor = "woff2"
-    font.save(here / f"proza-{style.lower()}.woff2")
+    # The share picture is drawn by something that can't read woff2.
+    for flavor in ("woff2", "woff") if style == "SemiBold" else ("woff2",):
+        font.flavor = flavor
+        font.save(here / f"proza-{style.lower()}.{flavor}")
