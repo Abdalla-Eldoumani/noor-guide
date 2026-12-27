@@ -16,7 +16,7 @@ export default function Footer() {
   const tLandmarks = useTranslations("landmarks");
 
   return (
-    <footer className="mt-auto pt-24 text-small text-soft">
+    <footer className="site-foot mt-auto pt-24 text-small text-soft">
       <div className="frame border-t border-line pb-12 pt-6">
         <nav aria-label={tLandmarks("bottomNav")}>
           <ul className="flex flex-wrap gap-x-6 text-ink">
