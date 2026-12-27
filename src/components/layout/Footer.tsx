@@ -1,37 +1,48 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+
+const LINKS = [
+  { href: "/learn", key: "learn" },
+  { href: "/learn/glossary", key: "glossary" },
+  { href: "/tools/prayer-times", key: "prayerTimes" },
+  { href: "/tools/qibla", key: "qibla" },
+  { href: "/tools/masjid-finder", key: "masjidFinder" },
+  { href: "/progress", key: "progress" },
+] as const;
 
 export default function Footer() {
   const t = useTranslations("footer");
-  const tSite = useTranslations("site");
-  const locale = useLocale();
+  const tCrumb = useTranslations("breadcrumb");
+  const tLandmarks = useTranslations("landmarks");
 
   return (
-    <footer className="mx-auto w-full max-w-book px-5 pb-28 pt-16 sm:px-8 md:pb-12">
-      <div className="space-y-2 border-t border-rule pt-6 font-ui text-caption text-ink-2">
-        <p className="flex items-baseline gap-2 font-prose text-small text-ink">
-          {tSite("name")}
-          {locale !== "ar" && (
-            <span lang="ar" dir="rtl" className="font-quran text-ink-2">
-              نور
-            </span>
-          )}
-        </p>
-        <p>{t("sourcesNote")}</p>
-        <p>{t("copyright", { year: new Date().getFullYear() })}</p>
-        <p>
-          {t.rich("credit", {
-            author: (chunks) => (
-              <a href="https://abdallaeldoumani.com" lang="en" dir="ltr" className="text-link">
-                {chunks}
-              </a>
-            ),
-            source: (chunks) => (
-              <a href="https://github.com/Abdalla-Eldoumani/noor-guide" className="text-link">
-                {chunks}
-              </a>
-            ),
-          })}
-        </p>
+    <footer className="mt-auto pt-24 text-small text-soft">
+      <div className="frame border-t border-line pb-12 pt-6">
+        <nav aria-label={tLandmarks("bottomNav")}>
+          <ul className="flex flex-wrap gap-x-6 text-ink">
+            {LINKS.map(({ href, key }) => (
+              <li key={key}>
+                <Link href={href} className="inline-block py-2">
+                  {tCrumb(key)}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div className="mt-6 max-w-[41rem] space-y-3">
+          <p>{t("sourcesNote")}</p>
+          <p>
+            {t("copyright", { year: new Date().getFullYear() })}{" "}
+            {t.rich("credit", {
+              author: (chunks) => (
+                <a href="https://abdallaeldoumani.com" lang="en" dir="ltr">
+                  {chunks}
+                </a>
+              ),
+              source: (chunks) => <a href="https://github.com/Abdalla-Eldoumani/noor-guide">{chunks}</a>,
+            })}
+          </p>
+        </div>
       </div>
     </footer>
   );
