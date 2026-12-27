@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { useTranslations } from "next-intl";
 import { FIGURES, type Line } from "./body";
 import type { FigureName } from "./names";
@@ -34,7 +35,7 @@ export function Figure({ name }: { name: FigureName }) {
       role="img"
       aria-label={t(name)}
       viewBox={`${left} ${-top} ${right - left} ${top - bottom}`}
-      style={{ width: `${((right - left) * scale) / 16}rem` }}
+      style={{ "--figure": `${((right - left) * scale) / 16}rem` } as CSSProperties}
       className="figure"
     >
       <g transform="scale(1 -1)">
