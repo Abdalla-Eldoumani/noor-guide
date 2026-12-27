@@ -57,10 +57,6 @@
     "markComplete": "Marquer cette partie comme terminée",
     "alreadyComplete": "Tu as terminé cette partie.",
     "pagerLabel": "Autres parties",
-    "memorizationTitle": "S'exercer à mémoriser",
-    "memorizationHelper": "Lis d'abord l'arabe, puis affiche la translittération pour te vérifier.",
-    "transliteration": "Translittération",
-    "translation": "Traduction",
     "scholarsDiffer": "Les savants divergent ici",
     "openSteps": "Suivre étape par étape",
     "nextPart": "Ensuite, la partie {number}",
@@ -107,14 +103,20 @@
     }
   },
   "surahs": {
-    "surahNumberLabel": "Sourate {number}",
     "translationNote": "Les sens en français sur cette page sont ceux de la traduction de Muhammad Hamidullah.",
     "playFullSurah": "Écouter toute la sourate",
     "stopPlayback": "Arrêter",
     "loadingAudio": "Chargement de la récitation",
     "audioError": "Impossible de charger la récitation. Réessaie dans un instant.",
     "playVerseAria": "Écouter le verset {number}",
-    "pauseVerseAria": "Arrêter le verset {number}"
+    "pauseVerseAria": "Arrêter le verset {number}",
+    "play": "Écouter",
+    "showSounds": "Afficher la prononciation",
+    "hideSounds": "Cacher la prononciation",
+    "showMeans": "Afficher le sens",
+    "hideMeans": "Cacher le sens",
+    "practise": "Pour apprendre une sourate par cœur, cache la prononciation et le sens et lis l'arabe. Affiche-les ensuite pour te vérifier.",
+    "reciter": "Récitée par Mishary Alafasy."
   },
   "duas": {
     "bookmarkAdd": "Garder cette invocation",
@@ -301,7 +303,7 @@
     "onTo": "Passer à {title}",
     "finish": "Terminer",
     "startAgain": "Recommencer",
-    "hint": "Touchez n'importe où la moitié basse de l'écran pour continuer.",
+    "hint": "Touche n'importe où la moitié basse de l'écran pour continuer.",
     "awake": "L'écran reste allumé tant que cette page est ouverte.",
     "notes": "Notes et sources de cette étape"
   }
