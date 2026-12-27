@@ -1,0 +1,56 @@
+/* Each page takes its colours from the wall at one hour. `ground` is the wall in
+   the shade, `ink` the words, `soft` the quieter words, `line` a hairline.
+   tests/colours.test.ts measures every pair. A page says which hour it is with
+   data-hour. "now" is the hour it is outside, which data-now holds. */
+:root,
+:root:has([data-hour="noon"]),
+:root[data-now="noon"]:has([data-hour="now"]) { --ground: #f3f6fb; --ink: #1b1f27; --soft: #4a505b; --line: #cbcfd5; }
+:root:has([data-hour="before-dawn"]),
+:root[data-now="before-dawn"]:has([data-hour="now"]) { --ground: #e8eefa; --ink: #191f2d; --soft: #485061; --line: #bec7d9; }
+:root:has([data-hour="sunrise"]),
+:root[data-now="sunrise"]:has([data-hour="now"]) { --ground: #f6ebe8; --ink: #291b18; --soft: #5d4b47; --line: #d3c2be; }
+:root:has([data-hour="morning"]),
+:root[data-now="morning"]:has([data-hour="now"]) { --ground: #eff1f4; --ink: #1b2025; --soft: #495158; --line: #c7cace; }
+:root:has([data-hour="afternoon"]),
+:root[data-now="afternoon"]:has([data-hour="now"]) { --ground: #f1f0f4; --ink: #201e25; --soft: #514e58; --line: #cac9ce; }
+:root:has([data-hour="late"]),
+:root[data-now="late"]:has([data-hour="now"]) { --ground: #efeee7; --ink: #211f16; --soft: #535043; --line: #c9c7bd; }
+:root:has([data-hour="last-light"]),
+:root[data-now="last-light"]:has([data-hour="now"]) { --ground: #f4ebf1; --ink: #261b23; --soft: #594b55; --line: #d0c2cb; }
+:root:has([data-hour="dusk"]),
+:root[data-now="dusk"]:has([data-hour="now"]) { --ground: #edecf9; --ink: #1e1d2b; --soft: #4f4e5f; --line: #c5c4d7; }
+
+/* The same hours for a reader whose device asks for dark. */
+@media (prefers-color-scheme: dark) {
+  :root,
+  :root:has([data-hour="noon"]),
+  :root[data-now="noon"]:has([data-hour="now"]) { --ground: #15171c; --ink: #e4e6ea; --soft: #b1b4ba; --line: #3a3d43; }
+  :root:has([data-hour="before-dawn"]),
+  :root[data-now="before-dawn"]:has([data-hour="now"]) { --ground: #131721; --ink: #e2e6ef; --soft: #afb4c0; --line: #383d49; }
+  :root:has([data-hour="sunrise"]),
+  :root[data-now="sunrise"]:has([data-hour="now"]) { --ground: #1e1512; --ink: #ede4e2; --soft: #bdb1ae; --line: #463a37; }
+  :root:has([data-hour="morning"]),
+  :root[data-now="morning"]:has([data-hour="now"]) { --ground: #15171b; --ink: #e4e6e9; --soft: #b1b5b9; --line: #3a3d41; }
+  :root:has([data-hour="afternoon"]),
+  :root[data-now="afternoon"]:has([data-hour="now"]) { --ground: #18161b; --ink: #e6e5e9; --soft: #b5b3b9; --line: #3e3c41; }
+  :root:has([data-hour="late"]),
+  :root[data-now="late"]:has([data-hour="now"]) { --ground: #191711; --ink: #e7e6e1; --soft: #b6b4ac; --line: #3f3d36; }
+  :root:has([data-hour="last-light"]),
+  :root[data-now="last-light"]:has([data-hour="now"]) { --ground: #1c141a; --ink: #ebe4e8; --soft: #bbb1b7; --line: #433a40; }
+  :root:has([data-hour="dusk"]),
+  :root[data-now="dusk"]:has([data-hour="now"]) { --ground: #171620; --ink: #e5e5ee; --soft: #b3b3bf; --line: #3c3c48; }
+}
+
+/* The last part is night for everybody. */
+:root:has([data-hour="night"]),
+:root[data-now="night"]:has([data-hour="now"]) { --ground: #2d231a; --ink: #f1e8dd; --soft: #cabba9; --line: #584a3d; }
+
+/* Words that stand on the picture itself, dark by day and pale the rest of the
+   time, whatever the device asks for. */
+:root {
+  --on-wall: #f8f2ea;
+}
+:root:not([data-now]):has([data-hour="now"]),
+:root:is([data-now="morning"], [data-now="noon"], [data-now="afternoon"], [data-now="late"]):has([data-hour="now"]) {
+  --on-wall: #15171b;
+}
