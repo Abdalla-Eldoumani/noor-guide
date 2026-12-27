@@ -4,6 +4,9 @@
 // six surahs of the surahs lesson use the simpler imlaei script and are
 // compared with it, never rewritten.
 //
+// Every one of those verses is drawn on the page in the font of the mushaf,
+// which has a spelling of its own. That text goes to src/data/mushaf.json.
+//
 //   node scripts/fetch-scripture.mjs --check    exit 1 if any field differs, write nothing
 //   node scripts/fetch-scripture.mjs            write the files and the manifest
 //
@@ -13,7 +16,7 @@
 // Hadith is not fetched: its Arabic is read from the collection by hand and
 // recorded in src/data/hadith-mapping.json.
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
@@ -22,6 +25,7 @@ const ROOT = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "
 const CONTENT = path.join(ROOT, "src", "data", "content");
 const SURAHS = path.join(CONTENT, "surahs.json");
 const MANIFEST = path.join(ROOT, "src", "data", "scripture-manifest.json");
+const MUSHAF = path.join(ROOT, "src", "data", "mushaf.json");
 const CHECK = process.argv.includes("--check") || process.argv.includes("--dry-run");
 
 const API = "https://api.quran.com/api/v4/quran";
@@ -33,6 +37,7 @@ const editions = (script) => ({
 });
 const EDITIONS = editions("uthmani");
 const SURAH_EDITIONS = editions("imlaei");
+const MUSHAF_EDITION = "quran.com qpc_hafs";
 
 // The field each locale lives in; English has the bare name.
 const FIELDS = { ar: "arabic", en: "translation", fr: "translation_fr" };
@@ -45,6 +50,12 @@ const normalise = (value) => String(value ?? "").normalize("NFC");
 
 export function hashText(verses) {
   const text = verses.flatMap((verse) => Object.values(FIELDS).map((field) => normalise(verse[field])));
+  return createHash("sha256").update(text.join("\n"), "utf8").digest("hex");
+}
+
+// Not normalised: this text is made for one font, down to the order of marks.
+export function hashMushaf(verses) {
+  const text = Object.entries(verses).map(([key, words]) => `${key} ${words}`);
   return createHash("sha256").update(text.join("\n"), "utf8").digest("hex");
 }
 
@@ -121,6 +132,16 @@ export async function fetchQuranRange(reference) {
   };
 }
 
+// The verses of a range in the mushaf's spelling, each with its number at the end.
+async function fetchMushaf(surah, from, to) {
+  const { verses } = await getJson(`${API}/verses/qpc_hafs?chapter_number=${surah}`);
+  const found = verses.slice(from - 1, to).map((verse) => [verse.verse_key, verse.text_qpc_hafs]);
+  if (found.length !== to - from + 1 || found.some(([, words]) => !ARABIC.test(words))) {
+    throw new Error("the mushaf text is incomplete");
+  }
+  return found;
+}
+
 async function fetchSurah(number) {
   return (await fetchChapter(number, "imlaei")).map(({ ar, en, fr }) => ({
     arabic: ar,
@@ -144,7 +165,8 @@ export function eachQuranNode(data, visit) {
 }
 
 async function main() {
-  const manifest = { quran: {}, surahs: {} };
+  const manifest = { quran: {}, surahs: {}, mushaf: {} };
+  const shown = new Map();
   const problems = [];
   const cache = new Map();
   let changed = 0;
@@ -182,6 +204,9 @@ async function main() {
         sha256: hashText([{ arabic: verse.ar, translation: verse.en, translation_fr: verse.fr }]),
         editions: EDITIONS,
       };
+
+      const { surah, from, to } = parseReference(canonical);
+      shown.set(canonical, [surah, from, to]);
 
       for (const [locale, field] of Object.entries(FIELDS)) {
         if (node[field] === verse[locale]) {
@@ -228,12 +253,30 @@ async function main() {
         else problems.push(`surahs.json ${surah.number}:${verse.verse} ${field} differs from the published edition`);
       }
     });
+    shown.set(`surah ${surah.number}`, [surah.number, 1, published.length]);
     manifest.surahs[surah.number] = {
       ayahCount: published.length,
       sha256: hashText(published),
       editions: SURAH_EDITIONS,
     };
   }
+
+  const mushaf = {};
+  for (const [name, range] of shown) {
+    try {
+      Object.assign(mushaf, Object.fromEntries(await fetchMushaf(...range)));
+    } catch (error) {
+      problems.push(`${name}: ${error.message}`);
+    }
+  }
+  const drawn = `${JSON.stringify(mushaf, null, 2)}\n`;
+  if (existsSync(MUSHAF) && readFileSync(MUSHAF, "utf8") === drawn) unchanged += 1;
+  else {
+    changed += 1;
+    if (CHECK) console.log(`mushaf.json differs from ${MUSHAF_EDITION}`);
+    else writeFileSync(MUSHAF, drawn, "utf8");
+  }
+  manifest.mushaf = { ayahCount: Object.keys(mushaf).length, sha256: hashMushaf(mushaf), edition: MUSHAF_EDITION };
 
   if (!CHECK) {
     mkdirSync(path.dirname(MANIFEST), { recursive: true });
