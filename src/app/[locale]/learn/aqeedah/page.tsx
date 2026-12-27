@@ -1,15 +1,14 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ChevronDown } from "lucide-react";
 import { getAqeedahData, getAqeedahPillars, getModuleById, getModuleNav, type ModuleNav } from "@/lib/content";
 import { pickLocalized, useTranslationCredit } from "@/lib/content-i18n";
 import { moduleMetadata } from "@/lib/module-metadata";
-import { PageWrapper } from "@/components/layout/PageWrapper";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { lessonJsonLd } from "@/components/seo/lessonJsonLd";
-import { LessonContent } from "@/components/learn/LessonContent";
+import { Lesson } from "@/components/learn/Lesson";
 import { HadithBlock } from "@/components/learn/HadithBlock";
 import { QuranVerse } from "@/components/learn/QuranVerse";
+import { Books } from "@/components/text/Books";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -25,7 +24,7 @@ export default async function AqeedahPage({ params }: Params) {
   const moduleData = getModuleById("aqeedah");
 
   return (
-    <PageWrapper>
+    <>
       <JsonLd
         data={lessonJsonLd({
           id: "aqeedah",
@@ -36,98 +35,74 @@ export default async function AqeedahPage({ params }: Params) {
         })}
       />
       <AqeedahLesson nav={getModuleNav("aqeedah", locale)} />
-    </PageWrapper>
+    </>
   );
 }
 
 function AqeedahLesson({ nav }: { nav: ModuleNav }) {
   const locale = useLocale();
-  const t = useTranslations("aqeedah");
   const credit = useTranslationCredit();
   const data = getAqeedahData();
   const pillars = getAqeedahPillars();
   const pick = <T = string,>(obj: object | undefined, field: string) => pickLocalized<T>(obj, field, locale);
-  const number = new Intl.NumberFormat(locale);
 
   return (
-    <LessonContent
+    <Lesson
       nav={nav}
       title={pick(data, "title") ?? data.title_en}
-      titleAr={locale === "ar" ? undefined : data.title_ar}
+      titleAr={data.title_ar}
+      contents={pillars.map((pillar) => ({ id: pillar.id, title: pick(pillar, "title") ?? pillar.title_en }))}
     >
-      <section className="space-y-6">
-        <p className="text-body text-ink">{pick(data.introduction, "content")}</p>
+      <section className="space-y-8">
+        <p>{pick(data.introduction, "content")}</p>
         <HadithBlock
           text={pick(data.introduction.source, "text") ?? data.introduction.source.text_en}
           reference={data.introduction.source.reference}
-          grade={data.introduction.source.grade}
           provenance={data.introduction.source.translation_provenance}
         />
       </section>
 
-      <section className="border-t border-rule">
-        {pillars.map((pillar, index) => {
-          const hadithText = pillar.hadith_reference ? pick(pillar.hadith_reference, "text") : undefined;
-          return (
-            <details key={pillar.id} open={index === 0} className="group border-b border-rule">
-              <summary className="flex min-h-14 cursor-pointer list-none items-center gap-4 py-4 [&::-webkit-details-marker]:hidden">
-                <span aria-hidden="true" className="oldstyle w-6 shrink-0 text-body text-ink-2">
-                  {number.format(pillar.order)}
-                </span>
-                <span className="flex-1">
-                  <span className="block font-prose text-subsection font-semibold text-ink">
-                    {pick(pillar, "title") ?? pillar.title_en}
-                  </span>
-                  {locale !== "ar" && (
-                    <span lang="ar" dir="rtl" className="font-quran text-arabic text-ink-2">
-                      {pillar.title_ar}
-                    </span>
-                  )}
-                </span>
-                <ChevronDown
-                  size={20}
-                  strokeWidth={1.5}
-                  aria-hidden="true"
-                  className="shrink-0 text-ink-2 transition-transform duration-150 group-open:rotate-180"
-                />
-              </summary>
+      {pillars.map((pillar) => {
+        const hadith = pillar.hadith_reference && pick(pillar.hadith_reference, "text");
+        return (
+          <section key={pillar.id} id={pillar.id} aria-labelledby={`${pillar.id}-heading`} className="scroll-mt-8 space-y-7">
+            <h2 id={`${pillar.id}-heading`} className="text-head">
+              {pick(pillar, "title") ?? pillar.title_en}
+            </h2>
+            <p>{pick(pillar, "description") ?? pillar.description_en}</p>
 
-              <div className="space-y-6 pb-8 ps-10">
-                <p className="text-body text-ink">{pick(pillar, "description") ?? pillar.description_en}</p>
+            {pillar.quran_references.map((ref) => (
+              <QuranVerse
+                key={ref.reference}
+                reference={ref.reference}
+                arabic={ref.arabic}
+                transliteration={ref.transliteration}
+                translation={pick(ref, "translation") ?? ref.translation}
+                credit={credit(ref.translation_provenance)}
+              />
+            ))}
 
-                <div>
-                  <h3 className="font-ui text-ui font-semibold text-ink">{t("keyPoints")}</h3>
-                  <ul className="mt-2 list-disc space-y-1.5 ps-5 text-body text-ink marker:text-ink-2">
-                    {(pick<string[]>(pillar, "key_points") ?? pillar.key_points).map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                </div>
+            <ul className="list-disc space-y-3 ps-6">
+              {(pick<string[]>(pillar, "key_points") ?? pillar.key_points).map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
 
-                {pillar.quran_references.map((ref) => (
-                  <QuranVerse
-                    key={ref.reference}
-                    reference={ref.reference}
-                    arabic={ref.arabic}
-                    transliteration={ref.transliteration}
-                    translation={pick(ref, "translation") ?? ref.translation}
-                    credit={credit(ref.translation_provenance)}
-                  />
-                ))}
-
-                {pillar.hadith_reference && hadithText && (
-                  <HadithBlock
-                    text={hadithText}
-                    reference={pillar.hadith_reference.reference}
-                    grade={pillar.hadith_reference.grade}
-                    provenance={pillar.hadith_reference.translation_provenance}
-                  />
-                )}
+            {pillar.hadith_reference && hadith && (
+              <HadithBlock
+                text={hadith}
+                reference={pillar.hadith_reference.reference}
+                provenance={pillar.hadith_reference.translation_provenance}
+              />
+            )}
+            {pillar.sources && (
+              <div className="fine text-soft">
+                <Books sources={pillar.sources} />
               </div>
-            </details>
-          );
-        })}
-      </section>
-    </LessonContent>
+            )}
+          </section>
+        );
+      })}
+    </Lesson>
   );
 }
