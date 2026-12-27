@@ -1,47 +1,27 @@
 "use client";
 
-import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { useSettings } from "@/hooks/useSettings";
+import { Place } from "@/components/tools/Place";
+import { QiblaNeedle } from "@/components/tools/QiblaNeedle";
 import { getQiblaDirection } from "@/lib/qibla";
-import { LocationPicker } from "@/components/tools/LocationPicker";
-import { LocationBar, LocationPrivacy } from "@/components/tools/LocationBar";
-import { QiblaCompass } from "@/components/tools/QiblaCompass";
 
 export function QiblaClient() {
   const t = useTranslations("qibla");
-  const { location, setLocation } = useSettings();
-  const [editing, setEditing] = useState(false);
-  const showCompass = location && !editing;
 
   return (
-    <div className="mt-8 space-y-10">
-      <div className="space-y-3">
-        {showCompass ? (
-          <LocationBar location={location} onChange={() => setEditing(true)} />
-        ) : (
-          <LocationPicker
-            onLocationSet={(loc) => {
-              setLocation(loc);
-              setEditing(false);
-            }}
-            onCancel={location ? () => setEditing(false) : undefined}
-          />
+    <>
+      <Place>
+        {({ lat, lng }) => (
+          <>
+            <QiblaNeedle bearing={getQiblaDirection(lat, lng)} />
+            <p className="mt-3">{t("trueNorthNote")}</p>
+          </>
         )}
-        <LocationPrivacy />
-      </div>
-
-      {showCompass && (
-        <section className="space-y-6">
-          <QiblaCompass bearing={getQiblaDirection(location.lat, location.lng)} />
-          <p className="mx-auto max-w-md text-center text-small text-ink-2">{t("trueNorthNote")}</p>
-        </section>
-      )}
-
-      <section>
-        <h2 className="font-prose text-section font-semibold text-ink">{t("aboutHeading")}</h2>
-        <p className="mt-3 text-body text-ink">{t("aboutBody")}</p>
+      </Place>
+      <section className="mt-20">
+        <h2 className="text-head">{t("aboutHeading")}</h2>
+        <p className="mt-4">{t("aboutBody")}</p>
       </section>
-    </div>
+    </>
   );
 }
