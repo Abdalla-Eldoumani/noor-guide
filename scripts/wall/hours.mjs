@@ -36,7 +36,7 @@ export const HOURS = [
   { id: "late", clock: 16.4, level: 0.52, adapt: 0.16, colour: 1.4, tall: [1.24, 4.64] },
   { id: "last-light", clock: 17.1, level: 0.11, adapt: 0.28, colour: 1.35, tall: [1.53, 4.74] },
   { id: "dusk", clock: 17.75, level: 0.095, adapt: 0.4, colour: 1.15, tall: [1.2, 4.8] },
-  { id: "night", lamp: { x: 4.52, y: 3.72, z: 0.62 }, level: 0.045, adapt: 0.42, colour: 1.1, tall: [3.47, 4.8] },
+  { id: "night", lamp: { x: 4.52, y: 3.45, z: 0.62 }, level: 0.045, adapt: 0.42, colour: 1.1, tall: [3.47, 4.8] },
   { id: "lamp-off", clock: 18.35, level: 0.02, adapt: 0.4, colour: 1, tall: [1.2, 4.8] },
 ];
 
