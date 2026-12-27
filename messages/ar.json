@@ -32,21 +32,19 @@
     "sourcesReview": "قورنت الأحكام بكتب أهل العلم المذكورة تحت كل حكم منها، ولم يراجع هذا الموقع أحد من أهل العلم، فاسأل إمام مسجدك أو معلّمك قبل أن تعتمد على تفصيل منها. وإذا اختلفت المذاهب الفقهية ذكرت الدروس ذلك."
   },
   "path": {
-    "lessons": "{count, plural, zero {لا دروس} one {درس واحد} two {درسان} few {# دروس} many {# درسًا} other {# درس}}",
     "minutes": "{minutes} دقيقة",
-    "lessonsDone": "{done} من {total}",
     "statusDone": "مكتملة",
-    "statusCurrent": "قيد التعلّم"
+    "statusCurrent": "قيد التعلّم",
+    "finished": "{done, plural, one {أنهيت وحدة واحدة من أصل {total}.} two {أنهيت وحدتين من أصل {total}.} few {أنهيت {done} وحدات من أصل {total}.} other {أنهيت {done} وحدة من أصل {total}.}}",
+    "allFinished": "أنهيت كل الوحدات.",
+    "noneFinished": "لم تُنهِ أي وحدة بعد. وكل وحدة تُضيء هنا حين تُنهيها."
   },
   "learn": {
     "dashboardTitle": "مسار تعلّمك",
     "dashboardIntro": "خذ الوحدات بالترتيب، فكل وحدة تُبنى على التي قبلها. ويبقى تقدّمك محفوظًا في هذا المتصفّح.",
-    "overallProgress": "التقدّم الإجمالي",
-    "lessonsCompleted": "{completed} من {total} درسًا",
-    "continueTitle": "تابع من حيث توقّفت",
-    "continueButton": "تابع",
     "glossaryLead": "ترد في الدروس مصطلحات شرعية قد تكون جديدة عليك.",
-    "glossaryLink": "يشرح المسرد المصطلحات والعبارات الشائعة."
+    "glossaryLink": "يشرح المسرد المصطلحات والعبارات الشائعة.",
+    "carryOn": "تابع: {title}"
   },
   "lesson": {
     "partOf": "الوحدة {number} من {total}",
@@ -125,8 +123,7 @@
   "glossary": {
     "title": "مصطلحات إسلامية",
     "subtitle": "مصطلحات إسلامية أساسية وعبارات عربية يومية.",
-    "searchLabel": "ابحث في المسرد",
-    "searchPlaceholder": "كلمة بالعربية أو بغيرها",
+    "searchLabel": "ابحث عن كلمة بالعربية أو بغيرها",
     "termsHeading": "المصطلحات ({count})",
     "phrasesHeading": "عبارات يومية ({count})",
     "noTermsMatch": "لا توجد مصطلحات تطابق بحثك.",
@@ -170,7 +167,8 @@
     "nextPrayerLabel": "التالية",
     "staleNote": "تعذّر الوصول إلى خدمة المواقيت، وهذه هي الأوقات المحفوظة ليوم {date}.",
     "timezoneNote": "الأوقات بالتوقيت المحلي لمنطقة <zone>{timezone}</zone>.",
-    "footerNote": "تُحسب أوقات الصلاة من موقعك ومن طريقة الحساب المختارة، وقد تختلف قليلًا عن أوقات مسجدك. فاتّبع جدول مسجدك ما أمكن."
+    "footerNote": "تُحسب أوقات الصلاة من موقعك ومن طريقة الحساب المختارة، وقد تختلف قليلًا عن أوقات مسجدك. فاتّبع جدول مسجدك ما أمكن.",
+    "next": "الصلاة التالية {prayer} عند {time}، بعد {left}."
   },
   "prayerMethods": {
     "isna": "الجمعية الإسلامية لأمريكا الشمالية",
@@ -189,8 +187,7 @@
   "qibla": {
     "title": "اتجاه القبلة",
     "subtitle": "اتجاه الكعبة في مكة المكرمة من موقعك.",
-    "fromNorth": "من الشمال",
-    "directionStatement": "القبلة على {bearing}° من الشمال.",
+    "directionStatement": "القبلة على {bearing}° من الشمال، نحو {direction}.",
     "trueNorthNote": "الزاوية مقيسة من الشمال الجغرافي، أما بوصلة الهاتف فتشير إلى الشمال المغناطيسي، وقد يختلف عنه بعدّة درجات بحسب مكانك.",
     "aboutHeading": "عن القبلة",
     "aboutBody": "القبلة هي الجهة التي يستقبلها المسلمون في صلاتهم، وهي الكعبة المشرّفة في المسجد الحرام بمكة المكرمة."
@@ -199,7 +196,17 @@
     "north": "ش",
     "east": "ق",
     "south": "ج",
-    "west": "غ"
+    "west": "غ",
+    "towards": {
+      "n": "الشمال",
+      "ne": "الشمال الشرقي",
+      "e": "الشرق",
+      "se": "الجنوب الشرقي",
+      "s": "الجنوب",
+      "sw": "الجنوب الغربي",
+      "w": "الغرب",
+      "nw": "الشمال الغربي"
+    }
   },
   "masjidFinder": {
     "title": "ابحث عن مسجد قريب منك",
@@ -217,19 +224,13 @@
   "progress": {
     "title": "تقدّمك",
     "subtitle": "ما أنجزته حتى الآن، ويُحفظ في هذا المتصفّح وحده.",
-    "lessonsCompletedLabel": "الدروس المكتملة",
-    "lessonsCompletedValue": "{done} من {total}",
-    "streakLabel": "أيام متتالية",
-    "streakValue": "{count, plural, zero {لا أيام} one {يوم واحد} two {يومان} few {# أيام} many {# يومًا} other {# يوم}}",
-    "startedLabel": "بدأتَ في",
-    "notStarted": "لم تبدأ بعد",
-    "overallProgress": "إجمالي التقدّم",
-    "overallPercent": "{percent}٪ من المسار",
     "moduleProgressHeading": "حسب الوحدة",
     "resetButton": "امسح كل التقدّم",
     "resetConfirmBody": "سيُمسح كل ما علّمته بأنه مكتمل، ولا يمكن التراجع عن ذلك.",
     "resetConfirmYes": "امسحه",
-    "resetCancel": "أبقِه"
+    "resetCancel": "أبقِه",
+    "since": "بدأت في {date}.",
+    "streak": "زرت الدليل {count, plural, two {يومين متتاليين} few {# أيام متتالية} many {# يومًا متتاليًا} other {# يوم متتالٍ}}."
   },
   "notFound": {
     "title": "هذه الصفحة غير موجودة",
