@@ -10,7 +10,7 @@ import {
   getModuleNav,
   type ModuleNav,
 } from "@/lib/content";
-import { pickLocalized, useTranslationCredit } from "@/lib/content-i18n";
+import { pickLocalized } from "@/lib/content-i18n";
 import { moduleMetadata } from "@/lib/module-metadata";
 import { wuduDua, wuduSteps } from "@/lib/steps";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -19,9 +19,8 @@ import { Before } from "@/components/learn/Before";
 import { HadithBlock } from "@/components/learn/HadithBlock";
 import { Lesson } from "@/components/learn/Lesson";
 import { RulingList } from "@/components/learn/RulingList";
+import { StepBody } from "@/components/learn/StepBody";
 import { StepList } from "@/components/learn/StepList";
-import { Source } from "@/components/text/Source";
-import { Words } from "@/components/text/Words";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -55,13 +54,12 @@ export default async function WuduPage({ params }: Params) {
 function WuduLesson({ nav }: { nav: ModuleNav }) {
   const locale = useLocale();
   const t = useTranslations("wudu");
-  const credit = useTranslationCredit();
   const data = getWuduData();
   const pick = <T = string,>(obj: object | undefined, field: string) => pickLocalized<T>(obj, field, locale);
 
   const obligationsHeading = pick(data, "obligations_heading") ?? data.obligations_heading;
   const sunanHeading = pick(data, "sunan_heading") ?? data.sunan_heading;
-  const dua = wuduDua(locale);
+  const dua = wuduDua(locale, t("duaHeading"));
 
   return (
     <Lesson
@@ -74,7 +72,7 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
       contents={[
         { id: "before", title: t("prereqHeading") },
         { id: "steps", title: t("stepsHeading") },
-        ...(dua.length ? [{ id: "dua", title: t("duaHeading") }] : []),
+        ...dua.map(({ id, title }) => ({ id, title })),
         { id: "obligations", title: obligationsHeading },
         { id: "sunan", title: sunanHeading },
         { id: "breakers", title: t("breakersHeading") },
@@ -98,21 +96,12 @@ function WuduLesson({ nav }: { nav: ModuleNav }) {
         <StepList steps={wuduSteps(locale)} />
       </section>
 
-      {dua.map((words) => (
-        <section key="dua" id="dua" aria-labelledby="dua-heading" className="scroll-mt-8">
+      {dua.map((step) => (
+        <section key={step.id} id={step.id} aria-labelledby="dua-heading" className="scroll-mt-8 space-y-6">
           <h2 id="dua-heading" className="text-head">
-            {t("duaHeading")}
+            {step.title}
           </h2>
-          <blockquote className="mt-6">
-            <Words
-              arabic={words.arabic}
-              sounds={words.sounds}
-              means={words.means}
-              credit={credit(words.provenance)}
-            >
-              <Source reference={data.dua_after_wudu.source.reference} />
-            </Words>
-          </blockquote>
+          <StepBody step={step} />
         </section>
       ))}
 
