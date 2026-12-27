@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Search } from "lucide-react";
+import { Words } from "@/components/text/Words";
 
 interface Term {
   id: string;
@@ -39,79 +39,59 @@ export function GlossaryClient({ terms, phrases }: { terms: Term[]; phrases: Phr
 
   return (
     <>
-      <div className="mt-8">
-        <label htmlFor={searchId} className="block font-ui text-ui text-ink">
-          {t("searchLabel")}
-        </label>
-        <div className="relative mt-2">
-          <Search
-            size={18}
-            strokeWidth={1.5}
-            aria-hidden="true"
-            className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-ink-2"
-          />
-          <input
-            id={searchId}
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={t("searchPlaceholder")}
-            className="min-h-11 w-full rounded-control border border-ink-2 bg-paper py-2 pe-3 ps-10 font-ui text-ui text-ink placeholder:text-ink-2"
-          />
-        </div>
+      <div className="max-w-[41rem]">
+        <label htmlFor={searchId}>{t("searchLabel")}</label>
+        <input
+          id={searchId}
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className="field mt-2"
+        />
       </div>
 
-      <section className="mt-12" aria-labelledby="terms-heading">
-        <h2 id="terms-heading" className="font-prose text-section font-semibold text-ink">
+      <section className="mt-14" aria-labelledby="terms-heading">
+        <h2 id="terms-heading" className="text-head">
           {t("termsHeading", { count: shownTerms.length })}
         </h2>
-        {shownTerms.length === 0 ? (
-          <p className="mt-4 text-body text-ink-2">{t("noTermsMatch")}</p>
-        ) : (
-          <dl className="mt-4 border-t border-rule">
-            {shownTerms.map((term) => (
-              <div key={term.id} className="border-b border-rule py-4">
-                <dt className="flex flex-wrap items-baseline justify-between gap-x-4">
-                  <span className="text-body font-semibold text-ink">{term.term}</span>
-                  {latin && (
-                    <span lang="ar" dir="rtl" className="font-quran text-arabic text-ink-2">
-                      {term.termAr}
-                    </span>
-                  )}
-                </dt>
-                <dd className="mt-1 text-small text-ink">{term.definition}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
-      </section>
-
-      <section className="mt-14" aria-labelledby="phrases-heading">
-        <h2 id="phrases-heading" className="font-prose text-section font-semibold text-ink">
-          {t("phrasesHeading", { count: shownPhrases.length })}
-        </h2>
-        {shownPhrases.length === 0 ? (
-          <p className="mt-4 text-body text-ink-2">{t("noPhrasesMatch")}</p>
-        ) : (
-          <ul className="mt-4 border-t border-rule">
-            {shownPhrases.map((phrase) => (
-              <li key={phrase.id} className="space-y-1 border-b border-rule py-5">
-                <p lang="ar" dir="rtl" className="font-quran text-quran-sm text-ink">
-                  {phrase.arabic}
-                </p>
+        {shownTerms.length === 0 && <p className="mt-5">{t("noTermsMatch")}</p>}
+        <dl className="mt-7 space-y-7">
+          {shownTerms.map((term) => (
+            <div key={term.id} className="gap-x-10 md:grid md:grid-cols-[17rem_1fr]">
+              <dt>
+                <span className="font-semibold">{term.term}</span>
                 {latin && (
                   <>
-                    <p className="translit text-small">
-                      {phrase.transliteration}
-                    </p>
-                    <p className="text-small text-ink">{phrase.translation}</p>
+                    {" "}
+                    <span lang="ar" dir="rtl" className="ml-2 text-[1.3em] leading-none text-soft">
+                      {term.termAr}
+                    </span>
                   </>
                 )}
-                <p className="font-ui text-caption text-ink-2">{phrase.usage}</p>
-              </li>
-            ))}
-          </ul>
-        )}
+              </dt>
+              <dd className="max-w-[41rem]">{term.definition}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section className="mt-20" aria-labelledby="phrases-heading">
+        <h2 id="phrases-heading" className="text-head">
+          {t("phrasesHeading", { count: shownPhrases.length })}
+        </h2>
+        {shownPhrases.length === 0 && <p className="mt-5">{t("noPhrasesMatch")}</p>}
+        <ul className="mt-7 grid gap-x-16 gap-y-12 md:grid-cols-2">
+          {shownPhrases.map((phrase) => (
+            <li key={phrase.id}>
+              <Words
+                arabic={phrase.arabic}
+                sounds={phrase.transliteration}
+                means={phrase.translation}
+              />
+              <p className="mt-2 text-small text-soft">{phrase.usage}</p>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );
