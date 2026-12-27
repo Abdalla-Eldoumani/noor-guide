@@ -19,7 +19,7 @@ export interface WorkSource {
 export interface QuranReference {
   reference: string;
   arabic: string;
-  transliteration: string;
+  transliteration?: string;
   translation: string;
   translation_provenance?: Provenance;
 }
@@ -103,11 +103,7 @@ export interface IslamPillar {
   link_to_module?: string;
   notes?: string;
   notes_ar?: string;
-  quran_reference?: {
-    reference: string;
-    translation: string;
-    translation_ar?: string;
-  };
+  quran_reference?: QuranReference;
   source?: ContentSource;
   sources?: WorkSource[];
   verified: boolean;
