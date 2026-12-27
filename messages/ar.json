@@ -57,12 +57,6 @@
     "markComplete": "علّم هذه الوحدة بأنها مكتملة",
     "alreadyComplete": "أكملتَ هذه الوحدة.",
     "pagerLabel": "وحدات أخرى",
-    "stepsLabel": "الخطوات",
-    "stepButton": "الخطوة {number}: {title}",
-    "stepIndicator": "الخطوة {current} من {total}",
-    "stepPrev": "الخطوة السابقة",
-    "stepNext": "الخطوة التالية",
-    "stepFinish": "إنهاء",
     "memorizationTitle": "تدرّب على الحفظ",
     "memorizationHelper": "اقرأ النص العربي أولًا، ثم اكشف النطق اللاتيني لتتحقّق من قراءتك.",
     "transliteration": "النطق اللاتيني",
@@ -295,5 +289,20 @@
       "الصلاة",
       "الصلاة في الإسلام"
     ]
+  },
+  "steps": {
+    "title": "{title}، خطوة بخطوة",
+    "count": "الخطوة {current} من {total}",
+    "countRakah": "الركعة {rakah}، الخطوة {current} من {total}",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "next": "الخطوة التالية",
+    "another": "ركعة أخرى",
+    "onTo": "إلى {title}",
+    "finish": "إنهاء",
+    "startAgain": "ابدأ من جديد",
+    "hint": "المس أي مكان في النصف الأسفل من الشاشة لتتابع.",
+    "awake": "تبقى الشاشة مضاءة ما دامت هذه الصفحة مفتوحة.",
+    "notes": "ملاحظات هذه الخطوة ومصادرها"
   }
 }
