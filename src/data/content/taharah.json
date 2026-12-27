@@ -1,12 +1,12 @@
 {
   "module_id": "taharah",
   "title_en": "Purity beyond wudu",
-  "title_ar": "الطهارة بعد الوضوء",
+  "title_ar": "أحكام الطهارة سوى الوضوء",
   "title_fr": "La pureté au-delà des ablutions",
   "introduction": {
-    "content_en": "Wudu is not always enough. After certain events a full bath is required before you can pray, and when water is unavailable or would harm you there is a substitute. This module covers the three situations a beginner meets first.",
-    "content_ar": "لا يكفي الوضوء في كل حال، فبعد أمور معيّنة يلزم الغسل قبل الصلاة، وإذا تعذّر الماء أو كان استعماله ضارًّا فثمّ بديل. وهذه الوحدة تتناول الحالات الثلاث التي يواجهها المبتدئ أولاً.",
-    "content_fr": "Les ablutions ne suffisent pas toujours. Après certains événements, un bain complet est requis avant de pouvoir prier, et lorsque l'eau est indisponible ou nuisible, il existe un substitut. Ce module couvre les trois situations qu'un débutant rencontre en premier."
+    "content_en": "Wudu is not always enough. After certain events a full bath is required before you can pray, and when there is no water or it would harm you there is a substitute. This module covers the three situations a beginner meets first.",
+    "content_ar": "لا يكفي الوضوء في كل حال، فبعد أمور معيّنة يلزم الغسل قبل الصلاة، وإذا تعذّر الماء أو كان استعماله ضارًّا فثمّ بديل. وتتناول هذه الوحدة الحالات الثلاث التي يواجهها المبتدئ أولًا.",
+    "content_fr": "Les ablutions ne suffisent pas toujours. Après certains événements, un bain complet est requis avant de pouvoir prier, et quand il n'y a pas d'eau ou qu'elle te nuirait, il existe un substitut. Ce module présente les trois situations qu'un débutant rencontre en premier."
   },
   "sections": [
     {
@@ -18,24 +18,61 @@
       "items": [
         {
           "id": "ghusl-when-1",
-          "description": "After sexual intercourse, whether or not there is discharge.",
+          "description": "After sexual intercourse, even without ejaculation.",
           "description_ar": "بعد الجماع، أنزل أو لم يُنزل.",
-          "description_fr": "Après un rapport sexuel, qu'il y ait eu émission ou non.",
-          "source": "Sahih Muslim 348",
+          "description_fr": "Après un rapport sexuel, même sans éjaculation.",
+          "source": "Sahih Muslim 348a",
+          "note": "The schools agree on this, and it applies to the man and the woman alike.",
+          "note_ar": "وهذا متفق عليه بين المذاهب، ويشمل الرجل والمرأة.",
+          "note_fr": "Les écoles s'accordent là-dessus, et cela vaut pour l'homme comme pour la femme.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/65",
+              "url": "https://shamela.ws/book/11811/59"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/198",
+              "url": "https://shamela.ws/book/11430/19800"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Reported with the wording that bathing is obligatory even without emission. An earlier narration tying it to emission alone is held by the majority to have been abrogated.",
-          "note_ar": "ورد بلفظ وجوب الغسل وإن لم يُنزل. وأما ما ورد من تعليقه بالإنزال فمنسوخ عند الجمهور.",
-          "note_fr": "Rapporté avec la formulation selon laquelle le bain est obligatoire même sans émission. Une narration antérieure le liant à la seule émission est tenue pour abrogée par la majorité."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-when-2",
-          "description": "After the discharge of semen, whether awake or in sleep.",
-          "description_ar": "بعد خروج المني في اليقظة أو النوم.",
-          "description_fr": "Après l'émission de sperme, éveillé ou pendant le sommeil.",
+          "description": "After the release of semen, or of sexual fluid for a woman, awake or asleep. A dream that leaves no trace does not call for a bath.",
+          "description_ar": "بعد خروج المني من الرجل أو المرأة، في اليقظة أو النوم. ومن احتلم ولم يجد أثرًا فلا غسل عليه.",
+          "description_fr": "Après l'émission de sperme, ou de liquide sexuel chez la femme, éveillé ou pendant le sommeil. Un rêve qui ne laisse pas de trace n'exige pas de bain.",
           "source": "Sahih Bukhari 282",
+          "note": "While awake, the Hanafis, Malikis and Hanbalis require that it comes with desire, so a release caused by illness does not count. The Shafi'is require the bath either way.",
+          "note_ar": "وفي اليقظة يشترط الحنفية والمالكية والحنابلة أن يخرج بشهوة، فلا غسل فيما خرج لمرض ونحوه. ويوجب الشافعية الغسل على كل حال.",
+          "note_fr": "À l'état de veille, les hanafites, les malikites et les hanbalites exigent qu'il y ait eu désir\u00a0: une émission due à une maladie ne compte pas. Les chaféites exigent le bain dans tous les cas.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/64",
+              "url": "https://shamela.ws/book/11811/58"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/65",
+              "url": "https://shamela.ws/book/11811/59"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/196",
+              "url": "https://shamela.ws/book/11430/19795"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-when-3",
@@ -43,8 +80,37 @@
           "description_ar": "عند انقطاع دم الحيض.",
           "description_fr": "À la fin des menstrues.",
           "source": "Quran 2:222",
+          "note": "Intercourse is forbidden during the bleeding and, for most scholars, until she has bathed.",
+          "note_ar": "ويحرم الجماع ما دام الدم، ولا يحل عند جمهور العلماء حتى تغتسل.",
+          "note_fr": "Les rapports sexuels sont interdits pendant le saignement et, pour la plupart des savants, jusqu'à ce qu'elle ait fait le ghousl.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/81",
+              "url": "https://shamela.ws/book/11811/75"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/204",
+              "url": "https://shamela.ws/book/11430/19811"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "18/325",
+              "url": "https://shamela.ws/book/11430/11280"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-when-4",
@@ -52,11 +118,31 @@
           "description_ar": "عند انقطاع دم النفاس.",
           "description_fr": "À la fin des lochies.",
           "source": "Sunan Abu Dawud 311",
+          "note": "The schools agree on the bath. This bleeding has no shortest length, so if it stops early she bathes and prays. The longest it can last is forty days for the Hanafis and Hanbalis and sixty for the Malikis and Shafi'is.",
+          "note_ar": "والغسل منه متفق عليه. ولا حدّ لأقل النفاس، فمتى انقطع الدم اغتسلت وصلّت. وأكثره أربعون يومًا عند الحنفية والحنابلة، وستون عند المالكية والشافعية.",
+          "note_fr": "Les écoles s'accordent sur ce bain. Ce saignement n'a pas de durée minimale\u00a0: dès qu'il s'arrête, elle fait le ghousl et prie. Il dure au plus quarante jours pour les hanafites et les hanbalites, et soixante pour les malikites et les chaféites.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/89",
+              "url": "https://shamela.ws/book/11811/83"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/204",
+              "url": "https://shamela.ws/book/11430/19811"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "36/288",
+              "url": "https://shamela.ws/book/11430/23381"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration gives the waiting period of forty days and does not mention the bath. Al-Tirmidhi (Jami' 139) reports that the people of knowledge agreed that a woman in postnatal bleeding leaves prayer for up to forty days, unless she sees purity sooner, in which case she bathes and prays.",
-          "note_ar": "ذكر الحديث مدة جلوس النفساء أربعين يومًا ولا يذكر الغسل. ونقل الترمذي في جامعه (139) إجماع أهل العلم على أن النفساء تدع الصلاة أربعين يومًا إلا أن ترى الطهر قبل ذلك فإنها تغتسل وتصلي.",
-          "note_fr": "Le hadith donne la durée d'attente de quarante jours et ne mentionne pas le bain. Al-Tirmidhî (Jâmi' 139) rapporte que les gens de science s'accordent à dire que la femme en lochies délaisse la prière jusqu'à quarante jours, sauf si elle voit la pureté plus tôt : elle fait alors le ghousl et prie."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-when-5",
@@ -64,18 +150,50 @@
           "description_ar": "عند الدخول في الإسلام.",
           "description_fr": "Au moment d'embrasser l'islam.",
           "source": "Sunan Abu Dawud 355",
+          "note": "The Hanbalis require it of every new Muslim. The Hanafis, Malikis and Shafi'is require it only of someone who already had a reason for a bath, such as intercourse or a wet dream. Ibn Uthaymin says bathing is the safer choice, because the prayer is then valid in every view.",
+          "note_ar": "يوجبه الحنابلة على كل من أسلم. ويوجبه الحنفية والمالكية والشافعية على من سبق منه ما يوجب الغسل، كالجماع والاحتلام. وقال ابن عثيمين إن الأحوط أن يغتسل، لأن صلاته تصح حينئذ على جميع الأقوال.",
+          "note_fr": "Les hanbalites l'exigent de tout nouveau musulman. Les hanafites, les malikites et les chaféites ne l'exigent que de celui qui avait déjà une raison de se laver, comme un rapport sexuel ou un rêve érotique. Ibn 'Outhaymîn dit que se laver est le choix le plus sûr, car la prière est alors valable selon tous les avis.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/65",
+              "url": "https://shamela.ws/book/11811/59"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "1/336",
+              "url": "https://shamela.ws/book/622/383"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/206",
+              "url": "https://shamela.ws/book/11430/19816"
+            },
+            {
+              "scholar": "al-Hattab",
+              "work": "Mawahib al-Jalil",
+              "ref": "1/311",
+              "url": "https://shamela.ws/book/569/310"
+            },
+            {
+              "scholar": "Ibn Uthaymin",
+              "work": "al-Sharh al-Mumti'",
+              "ref": "1/342",
+              "url": "https://shamela.ws/book/10649/338"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration records the command to Qays ibn Asim. On whether the bath is required, Wahbah al-Zuhayli (al-Fiqh al-Islami wa Adillatuhu) reports that the Malikis and Hanbalis hold it obligatory, while the Hanafis and Shafi'is hold it recommended when the convert is not in a state of janabah. The Dorar fiqh encyclopedia, citing Mawahib al-Jalil, gives the well-known Maliki view as recommended.",
-          "note_ar": "ذكر الحديث أمر النبي صلى الله عليه وسلم قيس بن عاصم بالغسل. وفي وجوبه نقل وهبة الزحيلي في الفقه الإسلامي وأدلته أن المالكية والحنابلة أوجبوه، وأن الحنفية والشافعية قالوا بالاستحباب إذا لم يكن جنبًا. وفي الموسوعة الفقهية على موقع الدرر السنية، نقلًا عن مواهب الجليل، أن المشهور عند المالكية الاستحباب.",
-          "note_fr": "Le hadith rapporte l'ordre donné à Qays ibn 'Âsim. Sur le caractère obligatoire du bain, Wahbah al-Zuhaylî (al-Fiqh al-Islâmî wa Adillatuhu) rapporte que les malikites et les hanbalites le tiennent pour obligatoire, alors que les hanafites et les chaféites le tiennent pour recommandé lorsque le converti n'est pas en état de janâba. L'encyclopédie juridique de Dorar, citant Mawâhib al-Jalîl, donne l'avis connu des malikites comme étant la recommandation."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
     {
       "id": "ghusl-how",
       "heading": "How to perform ghusl",
-      "heading_ar": "صفة الغسل",
+      "heading_ar": "كيف تغتسل",
       "heading_fr": "Comment accomplir le ghousl",
       "emphasis": "required",
       "items": [
@@ -85,26 +203,71 @@
           "description_ar": "النية بالقلب.",
           "description_fr": "Forme l'intention dans ton cœur.",
           "source": "Sahih Bukhari 1",
+          "note": "For the Hanafis this is a sunnah. For the other three schools the bath is not valid without it.",
+          "note_ar": "وهي سنة عند الحنفية، ولا يصح الغسل بدونها عند المذاهب الثلاثة الأخرى.",
+          "note_fr": "Pour les hanafites, c'est une sunna. Pour les trois autres écoles, le bain n'est pas valable sans elle.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/207",
+              "url": "https://shamela.ws/book/11430/19817"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-how-2",
           "description": "Wash both hands, then wash the private parts.",
-          "description_ar": "غسل الكفين ثم غسل الفرج.",
+          "description_ar": "غسل الكفين، ثم غسل الفرج.",
           "description_fr": "Lave les deux mains, puis les parties intimes.",
-          "source": "Sahih Bukhari 249",
+          "source": "Sahih Bukhari 257",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/213",
+              "url": "https://shamela.ws/book/11430/19829"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-how-3",
           "description": "Perform a complete wudu.",
-          "description_ar": "الوضوء وضوءًا كاملاً.",
+          "description_ar": "الوضوء وضوءًا كاملًا.",
           "description_fr": "Accomplis des ablutions complètes.",
           "source": "Sahih Bukhari 248",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/214",
+              "url": "https://shamela.ws/book/11430/19831"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-how-4",
@@ -112,8 +275,31 @@
           "description_ar": "إفاضة الماء على الرأس ثلاثًا حتى يبلغ أصول الشعر.",
           "description_fr": "Verse de l'eau sur la tête trois fois, jusqu'aux racines des cheveux.",
           "source": "Sahih Bukhari 248",
+          "note": "A woman can leave her braids in if the water reaches the roots. The Hanbalis ask her to undo them for the bath after menstruation or childbirth.",
+          "note_ar": "ولا يلزم المرأة نقض ضفائرها إذا بلغ الماء أصولها. ويرى الحنابلة نقضها في غسل الحيض والنفاس.",
+          "note_fr": "Une femme peut garder ses tresses si l'eau atteint les racines. Les hanbalites lui demandent de les défaire pour le bain après les menstrues ou les lochies.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/209",
+              "url": "https://shamela.ws/book/11430/19821"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/210",
+              "url": "https://shamela.ws/book/11430/19823"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "ghusl-how-5",
@@ -121,11 +307,43 @@
           "description_ar": "إفاضة الماء على سائر الجسد مبتدئًا بالميامن، بحيث لا يبقى موضع لم يصبه الماء.",
           "description_fr": "Verse de l'eau sur tout le corps en commençant par la droite, sans laisser aucune partie sèche.",
           "source": "Sahih Bukhari 248",
-          "note": "Beginning with the right is the Prophet's general practice rather than a wording in this narration.",
-          "note_ar": "البدء باليمين من هديه العام صلى الله عليه وسلم، وليس لفظا في هذا الحديث.",
-          "note_fr": "Commencer par la droite relève de sa pratique générale et non d'une formulation de ce hadith.",
+          "note": "What every school requires is that water reaches all of the skin and hair. The Hanafis and Hanbalis also require rinsing the mouth and nose, and the Malikis require rubbing the body and not pausing. Washing the hands first, the wudu, pouring three times and starting with the right are sunnah.",
+          "note_ar": "والذي توجبه المذاهب كلها أن يصل الماء إلى جميع البشرة والشعر. ويوجب الحنفية والحنابلة أيضًا المضمضة والاستنشاق، ويوجب المالكية الدلك والموالاة. وأما غسل اليدين أولًا والوضوء والتثليث والبدء باليمين فمن السنن.",
+          "note_fr": "Ce que toutes les écoles exigent, c'est que l'eau atteigne toute la peau et tous les cheveux. Les hanafites et les hanbalites exigent aussi de rincer la bouche et le nez, et les malikites de frotter le corps et de ne pas s'interrompre. Se laver d'abord les mains, faire les ablutions, verser trois fois et commencer par la droite relèvent de la sunna.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/66",
+              "url": "https://shamela.ws/book/11811/60"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/207",
+              "url": "https://shamela.ws/book/11430/19818"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/208",
+              "url": "https://shamela.ws/book/11430/19820"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/211",
+              "url": "https://shamela.ws/book/11430/19825"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/214",
+              "url": "https://shamela.ws/book/11430/19832"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -137,48 +355,163 @@
       "items": [
         {
           "id": "tayammum-1",
-          "description": "It is permitted when no water is available, when the water is needed for drinking, or when using it would cause or worsen illness.",
-          "description_ar": "يُشرع عند عدم وجود الماء، أو الحاجة إليه للشرب، أو خوف الضرر أو زيادة المرض باستعماله.",
-          "description_fr": "Il est permis en l'absence d'eau, lorsque l'eau est nécessaire pour boire, ou lorsque son usage causerait ou aggraverait une maladie.",
+          "description": "It is permitted when there is no water, when the water is needed for drinking, or when using it would cause or worsen an illness.",
+          "description_ar": "يجوز عند فقد الماء، أو الحاجة إليه للشرب، أو الخوف من أن يسبب استعماله مرضًا أو يزيده.",
+          "description_fr": "Il est permis quand il n'y a pas d'eau, quand l'eau est nécessaire pour boire, ou quand l'utiliser causerait ou aggraverait une maladie.",
           "source": "Quran 5:6",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/70",
+              "url": "https://shamela.ws/book/11811/64"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/71",
+              "url": "https://shamela.ws/book/11811/65"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "tayammum-2",
           "description": "Strike both palms once on clean earth or dust.",
           "description_ar": "ضرب الكفين ضربة واحدة على صعيد طاهر.",
           "description_fr": "Frappe les deux paumes une fois sur une terre ou une poussière pure.",
-          "source": "Sahih Bukhari 347",
+          "source": "Sahih Bukhari 338",
+          "note": "The Malikis and Hanbalis require one strike for the face and the hands. The Hanafis and Shafi'is require a second one for the hands.",
+          "note_ar": "يجب عند المالكية والحنابلة ضربة واحدة للوجه والكفين، وعند الحنفية والشافعية ضربتان: إحداهما للوجه والأخرى لليدين.",
+          "note_fr": "Les malikites et les hanbalites exigent une seule frappe pour le visage et les mains. Les hanafites et les chaféites en exigent une seconde pour les mains.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/72",
+              "url": "https://shamela.ws/book/11811/66"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/27",
+              "url": "https://shamela.ws/book/11820/28"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "14/262",
+              "url": "https://shamela.ws/book/11430/8734"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "14/263",
+              "url": "https://shamela.ws/book/11430/8735"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "tayammum-3",
           "description": "Wipe the face with both hands.",
           "description_ar": "مسح الوجه بالكفين.",
           "description_fr": "Essuie le visage avec les deux mains.",
-          "source": "Sahih Bukhari 347",
+          "source": "Sahih Bukhari 338",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/72",
+              "url": "https://shamela.ws/book/11811/66"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "11/50",
+              "url": "https://shamela.ws/book/11430/6375"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "tayammum-4",
-          "description": "Wipe the back of each hand with the other palm.",
-          "description_ar": "مسح ظاهر كل كف بباطن الأخرى.",
-          "description_fr": "Essuie le dos de chaque main avec la paume de l'autre.",
-          "source": "Sahih Bukhari 347",
+          "description": "Wipe both hands, back and palm, up to the wrists.",
+          "description_ar": "مسح الكفين ظاهرهما وباطنهما إلى الرسغين.",
+          "description_fr": "Essuie les deux mains, dos et paume, jusqu'aux poignets.",
+          "source": "Sahih Bukhari 338",
+          "note": "The Hanafis and Shafi'is wipe the arms up to the elbows.",
+          "note_ar": "ويمسح الحنفية والشافعية اليدين إلى المرفقين.",
+          "note_fr": "Les hanafites et les chaféites essuient les bras jusqu'aux coudes.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/72",
+              "url": "https://shamela.ws/book/11811/66"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "1/412",
+              "url": "https://shamela.ws/book/622/456"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/27",
+              "url": "https://shamela.ws/book/11820/28"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "14/262",
+              "url": "https://shamela.ws/book/11430/8734"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "tayammum-5",
-          "description": "It replaces both wudu and ghusl, and ends as soon as water becomes usable again.",
-          "description_ar": "ويقوم مقام الوضوء والغسل، وينتهي حكمه متى قدر على استعمال الماء.",
-          "description_fr": "Il remplace les ablutions et le ghousl, et cesse dès que l'eau redevient utilisable.",
+          "description": "It replaces both wudu and ghusl. It ends when you can use water again, and with anything that breaks wudu.",
+          "description_ar": "يقوم مقام الوضوء والغسل، وينتهي متى قدرت على استعمال الماء، وبكل ما ينقض الوضوء.",
+          "description_fr": "Il remplace les ablutions et le ghousl. Il prend fin dès que tu peux de nouveau utiliser l'eau, et avec tout ce qui annule les ablutions.",
           "source": "Sunan Abu Dawud 332",
+          "note": "With one tayammum the Hanafis pray as many prayers as they like. The Malikis and Shafi'is make a new one for each obligatory prayer. For the Hanbalis it ends when the time of the prayer runs out.",
+          "note_ar": "يصلي الحنفية بالتيمم الواحد ما شاؤوا من الصلوات. ويتيمم المالكية والشافعية لكل فريضة. وينتهي التيمم عند الحنابلة بخروج وقت الصلاة.",
+          "note_fr": "Avec un seul tayammoum, les hanafites accomplissent autant de prières qu'ils veulent. Les malikites et les chaféites en refont un pour chaque prière obligatoire. Pour les hanbalites, il prend fin quand le temps de la prière s'achève.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/72",
+              "url": "https://shamela.ws/book/11811/66"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "1/417",
+              "url": "https://shamela.ws/book/622/461"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "14/265",
+              "url": "https://shamela.ws/book/11430/8739"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "14/270",
+              "url": "https://shamela.ws/book/11430/8750"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -191,32 +524,101 @@
         {
           "id": "hayd-1",
           "description": "Prayer is not performed during this time, and it is not made up afterwards.",
-          "description_ar": "لا تُصلّى الصلاة في هذه المدة ولا تُقضى بعدها.",
-          "description_fr": "La prière n'est pas accomplie durant cette période, et elle n'est pas rattrapée ensuite.",
+          "description_ar": "لا تصلي الحائض ولا النفساء في هذه المدة، ولا تقضي الصلاة بعدها.",
+          "description_fr": "On ne prie pas durant cette période, et ces prières ne se rattrapent pas ensuite.",
           "source": "Sahih Bukhari 321",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/81",
+              "url": "https://shamela.ws/book/11811/75"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Sharh Sahih Muslim",
+              "ref": "4/26",
+              "url": "https://shamela.ws/book/1711/737"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "hayd-2",
-          "description": "Fasting is not performed during this time, but the missed days are made up later.",
-          "description_ar": "ولا يُصام فيها، لكن تُقضى الأيام بعد ذلك.",
-          "description_fr": "Le jeûne n'est pas accompli durant cette période, mais les jours manqués sont rattrapés plus tard.",
-          "source": "Sahih Muslim 335",
-          "note": "The difference between prayer and fasting is reported from Aisha. Al-Nawawi (Sharh Sahih Muslim, 4/26) reports that the Muslims are agreed on it: neither is performed during the bleeding, the prayer is not made up, and the fast is.",
-          "note_ar": "هذا الفرق بين الصلاة والصيام ثابت عن عائشة رضي الله عنها. ونقل النووي في شرح صحيح مسلم (4/26) إجماع المسلمين عليه: لا تجب الصلاة ولا الصوم في زمن الحيض، ولا يجب قضاء الصلاة، ويجب قضاء الصوم.",
-          "note_fr": "Cette différence entre la prière et le jeûne est rapportée d'Aïcha. Al-Nawawî (Charh Sahîh Mouslim, 4/26) rapporte que les musulmans s'accordent là-dessus : ni l'un ni l'autre n'est accompli pendant le saignement, la prière n'est pas rattrapée et le jeûne l'est.",
+          "description": "Fasting is not performed during this time either, but the missed days are made up later.",
+          "description_ar": "ولا تصوم في هذه المدة أيضًا، لكنها تقضي الأيام بعد ذلك.",
+          "description_fr": "On ne jeûne pas non plus durant cette période, mais les jours manqués se rattrapent plus tard.",
+          "source": "Sahih Muslim 335c",
+          "note": "Aisha said that this is what the women were told to do in the time of the Prophet ﷺ, and the scholars agree on it.",
+          "note_ar": "قالت عائشة رضي الله عنها إنهن كنّ يؤمرن بذلك على عهد النبي ﷺ، وأجمع عليه العلماء.",
+          "note_fr": "Aïcha a dit que c'est ce qui était ordonné aux femmes au temps du Prophète ﷺ, et les savants s'accordent là-dessus.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/81",
+              "url": "https://shamela.ws/book/11811/75"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Sharh Sahih Muslim",
+              "ref": "4/26",
+              "url": "https://shamela.ws/book/1711/737"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "hayd-3",
-          "description": "Remembrance of Allah, supplication, and reading translations remain open at all times.",
-          "description_ar": "ويبقى الذكر والدعاء وقراءة الترجمة مباحًا في كل حال.",
-          "description_fr": "Le rappel d'Allah, l'invocation et la lecture des traductions restent permis en tout temps.",
+          "description": "Remembrance of Allah and supplication stay open at all times. For most scholars so does reading a translation of the Qur'an.",
+          "description_ar": "ويُباح ذكر الله والدعاء في كل حال، وكذلك قراءة ترجمة معاني القرآن عند أكثر العلماء.",
+          "description_fr": "Le rappel d'Allah et l'invocation restent permis en tout temps. Pour la plupart des savants, la lecture d'une traduction du Coran l'est aussi.",
           "source": "Sahih Muslim 373",
+          "note": "The schools differ on reciting the Qur'an itself. The Hanafis, Shafi'is and Hanbalis do not allow it during the bleeding, and the Malikis do. Ibn Baz held that she may recite without touching the mushaf directly. Most scholars count a translation as an explanation of the Qur'an, while the sounder Hanafi view treats it here like the Qur'an.",
+          "note_ar": "واختلفوا في قراءة القرآن نفسه: فلا يجيزها الحنفية والشافعية والحنابلة ما دام الدم، ويجيزها المالكية. وقال ابن باز إن لها أن تقرأ من غير أن تمس المصحف مباشرة. والترجمة تفسير للمعاني عند أكثر العلماء، والأصح عند الحنفية المنع من قراءة القرآن ولو بغير العربية.",
+          "note_fr": "Les écoles divergent sur la récitation du Coran lui-même. Les hanafites, les chaféites et les hanbalites ne l'admettent pas pendant le saignement, les malikites l'admettent. Ibn Bâz estimait qu'elle peut réciter sans toucher directement le moushaf. La plupart des savants considèrent une traduction comme une explication du Coran, tandis que l'avis prépondérant des hanafites la traite ici comme le Coran.",
+          "sources": [
+            {
+              "scholar": "al-Nawawi",
+              "work": "Sharh Sahih Muslim",
+              "ref": "4/68",
+              "url": "https://shamela.ws/book/1711/779"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "18/321",
+              "url": "https://shamela.ws/book/11430/11272"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "33/59",
+              "url": "https://shamela.ws/book/11430/20897"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "11/170",
+              "url": "https://shamela.ws/book/11430/6614"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "2/313",
+              "url": "https://shamela.ws/book/622/864"
+            },
+            {
+              "scholar": "Ibn Baz",
+              "work": "Majmu' Fatawa",
+              "ref": "24/344",
+              "url": "https://shamela.ws/book/21537/13072"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "hayd-4",
@@ -224,8 +626,22 @@
           "description_ar": "فإذا انقطع الدم اغتسلت واستأنفت الصلاة.",
           "description_fr": "Lorsque le saignement cesse, accomplis le ghousl et reprends la prière.",
           "source": "Sahih Bukhari 320",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/82",
+              "url": "https://shamela.ws/book/11811/76"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "31/204",
+              "url": "https://shamela.ws/book/11430/19811"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         }
       ]
     }
