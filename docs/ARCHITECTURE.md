@@ -10,9 +10,13 @@ Noor Guide is a static Next.js site with no backend. Every page is prerendered a
 
 All religious content is JSON in `src/data/content/`, twelve files: `learning-path.json` (the nine modules, their order and their lesson ids), one file per module (`aqeedah`, `pillars`, `wudu-steps`, `salah-steps`, `surahs`, `duas-daily`, `taharah`, `prayer-practice`, `janazah`), `glossary.json` and `arabic-phrases.json`. They are the single source of every Quran passage, hadith, du'a and instruction on the site.
 
-`src/lib/content.ts` is the only reader. It drops any list item without `verified: true`. Every item has it today, so it doesn't mean a scholar has looked. 115 rulings carry `needs_scholarly_review: true`, none has been signed off yet, and a lesson that holds one prints a line about it at the top. The file is imported by server code only: pages and server components read from it and hand client components the strings they need as props, which keeps the content JSON out of the browser bundles. `getModuleNav` derives each module's number and its previous and next modules from `learning-path.json`, so a new module is linked in by adding it there.
+`src/lib/content.ts` is the only reader. It drops any list item without `verified: true`. Every item has it today, so it doesn't mean a scholar has looked. The file is imported by server code only: pages and server components read from it and hand client components the strings they need as props, which keeps the content JSON out of the browser bundles. `getModuleNav` derives each module's number and its previous and next modules from `learning-path.json`, so a new module is linked in by adding it there.
 
-`src/data/hadith-mapping.json` records, for every citation, the narrator, the wording confirmed, the grading and the source checked. `src/data/scripture-manifest.json` holds a hash of each cited Quran passage and of each of the six surahs, taken from the published editions by `scripts/fetch-scripture.mjs`. `scripts/verify-citations.mjs` runs before every build and fails when a citation has no entry or the stored text no longer matches its hash.
+There are 115 rulings. Each one lists in `sources` the pages it was compared with, as the scholar, the work, the volume and page, and the address of that page on shamela.ws. `compared_with_books` is the date of that comparison. No scholar has signed any of them off, so every lesson that holds a ruling prints a line saying so. The names in `sources` are the English ones, and `localizedSources` swaps in the Arabic or French names from `src/data/scholarly-works.json`.
+
+`src/data/hadith-mapping.json` has an entry for every verse and hadith the lessons name: the narrator, the wording confirmed, where it was read, and who graded it when it isn't from al-Bukhari or Muslim. An entry stays `pending` until the hadith has been opened on sunnah.com under its number. `src/data/scripture-manifest.json` holds a hash of each cited Quran passage and of each of the six surahs, taken from quran.com by `scripts/fetch-scripture.mjs`.
+
+`scripts/verify-citations.mjs` runs before every build. It fails when a citation has no entry, when a hadith from outside al-Bukhari and Muslim has no grader, when a ruling names no page, or when the stored Quran text no longer matches its hash.
 
 ## Routes and rendering
 
@@ -47,7 +51,7 @@ The hand-drawn glyphs for the modules and tools are in `src/components/ui/Glyphs
 
 ## Adding a module
 
-1. Add the content JSON under `src/data/content/` with `"verified": true` on every item and a source on every ruling.
+1. Add the content JSON under `src/data/content/` with `"verified": true` on every item. A ruling also needs `sources` and the date in `compared_with_books`. A work that isn't in `scholarly-works.json` yet goes there first, and a list of rulings under a new name goes in `RULING_LISTS` in `scripts/verify-citations.mjs`.
 2. Add the module to `learning-path.json` with its lesson ids and minutes.
 3. Add an accessor to `src/lib/content.ts` and a page under `src/app/[locale]/learn/<id>/`; a module made of an introduction and sections can render through `SectionedLesson`.
 4. Add a glyph to `MODULE_GLYPHS` and the route to `src/app/sitemap.ts`.
@@ -57,7 +61,7 @@ The hand-drawn glyphs for the modules and tools are in `src/components/ui/Glyphs
 - `npm run dev` runs the development server.
 - `npm run build` runs `verify:i18n` and `verify:citations`, then prerenders every route in every locale.
 - `npm run lint` and `npm run type-check` run ESLint and `tsc --noEmit`.
-- `npm test` covers the streak, the next prayer, the qibla, the citation links and the hash check, on Node's own test runner.
+- `npm test` covers the streak, the next prayer, the qibla, the citation links and the build check on the content, on Node's own test runner.
 - `node scripts/fetch-scripture.mjs --check` compares the stored Quran text with the published editions and exits 1 on a difference. A weekly workflow runs it.
 - `node --experimental-strip-types scripts/list-citations.mjs` prints every citation with the address it links to.
 - `ANALYZE=true npm run build` adds a bundle analyzer report.
