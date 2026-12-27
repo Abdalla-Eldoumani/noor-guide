@@ -316,6 +316,15 @@
       object-position: 100% 50%;
     }
   }
+  /* Next to a dark page a sunlit wall is too bright to read beside. */
+  @media (prefers-color-scheme: dark) {
+    .lesson-wall {
+      background: #000;
+    }
+    .lesson-wall img {
+      opacity: 0.78;
+    }
+  }
   @media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: scroll()) {
       .lesson-wall img {
