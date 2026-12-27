@@ -4,39 +4,39 @@
   "title_ar": "كيفية الصلاة",
   "title_fr": "Comment accomplir la salât",
   "introduction": {
-    "content_en": "Salah (prayer) is the second pillar of Islam and the most important act of worship after believing in Allah. Muslims pray five times a day at specific times. The Prophet ﷺ said: 'Pray as you have seen me praying.' This guide follows the narrations that describe his prayer and notes where the schools of law differ.",
-    "content_ar": "الصلاة هي الركن الثاني من أركان الإسلام، وأعظم العبادات بعد الإيمان بالله. يصلي المسلم خمس مرات في اليوم في أوقات مخصوصة. قال النبي ﷺ: صلوا كما رأيتموني أصلي. يتبع هذا الدليل الروايات التي وصفت صلاته ﷺ، وينبّه إلى المواضع التي اختلفت فيها المذاهب.",
-    "content_fr": "La salât (la prière) est le deuxième pilier de l'islam et le plus important acte d'adoration après la croyance en Allah. Les musulmans prient cinq fois par jour à des moments déterminés. Le Prophète ﷺ a dit : « Priez comme vous m'avez vu prier. » Ce guide suit les récits qui décrivent sa prière ﷺ et signale les points sur lesquels les écoles divergent.",
+    "content_en": "Salah (prayer) is the second pillar of Islam and the most important act of worship after believing in Allah. Muslims pray five times a day at set times. The Prophet ﷺ said: 'Pray as you have seen me praying.' This guide follows the narrations that describe his prayer and says where the schools of law differ.",
+    "content_ar": "الصلاة هي الركن الثاني من أركان الإسلام، وأعظم العبادات بعد الإيمان بالله. يصلي المسلم خمس صلوات في اليوم والليلة في أوقات محددة. وقد قال النبي ﷺ: «صلوا كما رأيتموني أصلي». ويتبع هذا الدليل الأحاديث التي وصفت صلاته ﷺ، ويبيّن المواضع التي اختلفت فيها المذاهب.",
+    "content_fr": "La salât (la prière) est le deuxième pilier de l'islam et le plus important acte d'adoration après la foi en Allah. Les musulmans prient cinq fois par jour à des moments fixés. Le Prophète ﷺ a dit\u00a0: «\u00a0Priez comme vous m'avez vu prier.\u00a0» Ce guide suit les récits qui décrivent sa prière ﷺ et signale les points sur lesquels les écoles divergent.",
     "source": {
       "type": "hadith",
       "reference": "Sahih Bukhari 631",
       "text_en": "Pray as you have seen me praying and when it is the time for the prayer one of you should pronounce the Adhan and the oldest of you should lead the prayer.",
       "text_ar": "وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي، فَإِذَا حَضَرَتِ الصَّلاَةُ فَلْيُؤَذِّنْ لَكُمْ أَحَدُكُمْ وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ",
-      "text_fr": "Priez comme vous m'avez vu prier.",
+      "text_fr": "Priez comme vous m'avez vu prier. Quand vient l'heure de la prière, que l'un d'entre vous fasse l'appel et que le plus âgé d'entre vous dirige la prière.",
       "grade": "sahih",
       "translation_provenance": "sunnah"
     }
   },
   "prerequisites": [
     "Be in a state of wudu (ablution)",
-    "Wear clean, modest clothing (men: navel to knees minimum; women: entire body except face and hands)",
+    "Wear clean, modest clothing (men: at least from the navel to the knees; women: the whole body except the face and hands)",
     "Pray in a clean place",
     "Face the Qibla (direction of the Kaaba in Makkah)",
     "Pray within the designated time for that prayer"
   ],
   "prerequisites_ar": [
     "أن تكون على وضوء",
-    "أن تلبس ثيابًا طاهرة ساترة للعورة، فعورة الرجل من السرة إلى الركبة، وعورة المرأة جميع بدنها إلا الوجه والكفين",
+    "أن تلبس ثيابًا طاهرة تستر العورة: من السرة إلى الركبة للرجل على الأقل، وجميع البدن إلا الوجه والكفين للمرأة",
     "أن تصلي في مكان طاهر",
     "أن تستقبل القبلة، وهي جهة الكعبة في مكة المكرمة",
-    "أن تصلي الصلاة في وقتها المحدد لها"
+    "أن تصلي كل صلاة في وقتها"
   ],
   "prerequisites_fr": [
-    "Être en état d'ablutions (wudû')",
-    "Porter des vêtements propres et décents (pour les hommes : au minimum du nombril aux genoux ; pour les femmes : tout le corps sauf le visage et les mains)",
+    "Être en état d'ablutions (woudoû')",
+    "Porter des vêtements propres et décents (pour les hommes\u00a0: au moins du nombril aux genoux\u00a0; pour les femmes\u00a0: tout le corps sauf le visage et les mains)",
     "Prier dans un endroit propre",
     "Se tourner vers la qibla (la direction de la Ka'ba à La Mecque)",
-    "Prier dans le temps imparti à cette prière"
+    "Prier chaque prière dans son temps"
   ],
   "five_prayers": [
     {
@@ -54,9 +54,9 @@
       "name_en": "Dhuhr",
       "name_ar": "الظهر",
       "name_fr": "Dhuhr",
-      "time": "After the sun passes its zenith (midday)",
-      "time_ar": "بعد زوال الشمس عن كبد السماء",
-      "time_fr": "Après que le soleil a dépassé son zénith (la mi-journée)",
+      "time": "After the sun passes its highest point (midday)",
+      "time_ar": "بعد زوال الشمس عن وسط السماء",
+      "time_fr": "Après que le soleil a dépassé son point le plus haut (la mi-journée)",
       "fardh_rakaat": 4,
       "sunnah_before": 4,
       "sunnah_after": 2
@@ -65,9 +65,9 @@
       "name_en": "Asr",
       "name_ar": "العصر",
       "name_fr": "'Asr",
-      "time": "Afternoon",
-      "time_ar": "بعد العصر، قبل اصفرار الشمس",
-      "time_fr": "L'après-midi",
+      "time": "Afternoon, before the sun turns yellow",
+      "time_ar": "بعد الظهر، قبل اصفرار الشمس",
+      "time_fr": "L'après-midi, avant que le soleil jaunisse",
       "fardh_rakaat": 4,
       "sunnah_before": 0,
       "sunnah_after": 0
@@ -104,16 +104,30 @@
       "title_fr": "Se tenir debout et formuler l'intention (qiyâm et niyya)",
       "position": "standing",
       "instruction_en": "Stand upright facing the Qibla. Make the intention in your heart for the specific prayer you are about to perform.",
-      "instruction_ar": "قف قائمًا مستقبلًا القبلة. وانوِ في قلبك الصلاة المعينة التي تريد أداءها.",
+      "instruction_ar": "قف مستقبلًا القبلة، وانوِ بقلبك الصلاة التي تريد أداءها.",
       "instruction_fr": "Tiens-toi droit, face à la qibla. Forme dans ton cœur l'intention de la prière que tu vas accomplir.",
-      "notes": "The intention is in the heart. Ibn Taymiyyah (Majmu' al-Fatawa, 22/246) reports that the imams agree it is not prescribed to say it aloud and that the prayer is valid with the intention of the heart alone. On saying it quietly, he reports that a group of Hanafi, Shafi'i and Hanbali scholars recommend it and a group of Maliki and Hanbali scholars do not (22/231, quoted in al-Ba'dani, Fath al-'Allam, 2/250).",
-      "notes_ar": "النية محلها القلب. ونقل ابن تيمية في مجموع الفتاوى (22/246) اتفاق الأئمة على أن الجهر بها غير مشروع، وأن الصلاة تصح بنية القلب وحدها. وفي التلفظ بها سرًّا نقل (22/231، كما أورده البعداني في فتح العلام 2/250) أن طائفة من الحنفية والشافعية والحنابلة استحبته، وأن طائفة من المالكية والحنابلة لم تستحبه.",
-      "notes_fr": "L'intention se fait dans le cœur. Ibn Taymiyya (Majmou' al-Fatâwâ, 22/246) rapporte que les imams s'accordent à dire qu'il n'est pas prescrit de la prononcer à voix haute et que la prière est valable avec la seule intention du cœur. Sur le fait de la prononcer à voix basse, il rapporte qu'un groupe de savants hanafites, chaféites et hanbalites la recommande et qu'un groupe de malikites et de hanbalites ne la recommande pas (22/231, cité par al-Ba'dânî, Fath al-'Allâm, 2/250).",
+      "notes": "The intention is in the heart. Ibn Taymiyya reports that the imams agree it is not said out loud. Some Hanafi, Shafi'i and Hanbali scholars recommend saying it under your breath, and Maliki scholars and others do not.",
+      "notes_ar": "النية محلها القلب. ونقل ابن تيمية اتفاق الأئمة على أن الجهر بها غير مشروع. واستحب بعض الحنفية والشافعية والحنابلة التلفظ بها سرًّا، ولم يستحبه المالكية وغيرهم.",
+      "notes_fr": "L'intention se fait dans le cœur. Ibn Taymiyya rapporte que les imams s'accordent à dire qu'on ne la prononce pas à voix haute. Certains savants hanafites, chaféites et hanbalites recommandent de la dire à voix basse, les savants malikites et d'autres non.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Bukhari 1",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/118",
+          "url": "https://shamela.ws/book/11811/110"
+        },
+        {
+          "scholar": "Ibn Taymiyya",
+          "work": "Majmu' al-Fatawa",
+          "ref": "22/246",
+          "url": "https://shamela.ws/book/7289/11283"
+        }
+      ],
       "verified": true
     },
     {
@@ -125,7 +139,7 @@
       "position": "standing-hands-raised",
       "instruction_en": "Raise both hands level with your shoulders, or with your ears, and say 'Allahu Akbar' (Allah is the Greatest). This begins the prayer.",
       "instruction_ar": "ارفع يديك إلى حذو منكبيك أو إلى حذو أذنيك وقل: الله أكبر. بهذه التكبيرة تبدأ الصلاة.",
-      "instruction_fr": "Lève les deux mains à hauteur des épaules ou des oreilles et dis « Allâhou akbar » (Allah est le plus grand). C'est ce qui ouvre la prière.",
+      "instruction_fr": "Lève les deux mains à hauteur des épaules ou des oreilles et dis «\u00a0Allâhou akbar\u00a0» (Allah est le plus grand). C'est ce qui ouvre la prière.",
       "recitation": {
         "arabic": "اللَّهُ أَكْبَرُ",
         "transliteration": "Allahu Akbar",
@@ -133,14 +147,28 @@
         "translation_fr": "Allah est le plus grand.",
         "translation_provenance": "project"
       },
-      "notes": "Ibn Umar's narration (Sahih Bukhari 735) gives shoulder height. Wa'il ibn Hujr's report (Sahih Muslim 401) gives ear level. Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Malik and al-Shafi'i hold shoulders and Abu Hanifa holds ears, and that each is narrated from the Prophet ﷺ.",
-      "notes_ar": "حديث ابن عمر (البخاري 735) فيه الرفع إلى حذو المنكبين، وحديث وائل بن حجر (مسلم 401) فيه الرفع إلى حذو الأذنين. ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن مالكًا والشافعي قالا بالمنكبين، وأن أبا حنيفة قال بالأذنين، وأن كلًّا منهما مروي عن النبي ﷺ.",
-      "notes_fr": "Le récit d'Ibn Umar (Boukhârî 735) indique la hauteur des épaules. Le récit de Wâ'il ibn Hujr (Mouslim 401) indique la hauteur des oreilles. Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que Mâlik et al-Châfi'î retiennent les épaules et Abou Hanîfa les oreilles, et que chacune de ces façons est rapportée du Prophète ﷺ.",
+      "notes": "The Prophet ﷺ raised his hands to his shoulders (Sahih Bukhari 735) and, in another report, to his ears (Sahih Muslim 401). The Malikis and Shafi'is go by the first and the Hanafis by the second.",
+      "notes_ar": "كان النبي ﷺ يرفع يديه إلى حذو منكبيه (صحيح البخاري 735)، وفي رواية أخرى إلى حذو أذنيه (صحيح مسلم 401). وأخذ المالكية والشافعية بالأول، والحنفية بالثاني.",
+      "notes_fr": "Le Prophète ﷺ levait les mains à hauteur des épaules (al-Boukhârî 735) et, selon un autre récit, des oreilles (Mouslim 401). Les malikites et les chaféites suivent le premier, les hanafites le second.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Bukhari 735",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "Ibn Rushd",
+          "work": "Bidayat al-Mujtahid",
+          "ref": "1/143",
+          "url": "https://shamela.ws/book/21739/135"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/48",
+          "url": "https://shamela.ws/book/11820/59"
+        }
+      ],
       "verified": true
     },
     {
@@ -153,14 +181,46 @@
       "instruction_en": "Place your right hand over your left hand.",
       "instruction_ar": "ضع يدك اليمنى على يدك اليسرى.",
       "instruction_fr": "Pose ta main droite sur ta main gauche.",
-      "notes": "The narration says he placed his right hand over his left and does not say where. The Hanafis, Shafi'is and Hanbalis hold folding the hands a sunnah, while the Malikis prefer letting the arms hang in the obligatory prayer. On the place, the Hanafis say below the navel, the Shafi'is and Malikis say below the chest and above the navel, and the Hanbalis report both (al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya, vol. 38, p. 369).",
-      "notes_ar": "ذكر الحديث أنه وضع يده اليمنى على اليسرى ولم يذكر الموضع. وذكرت الموسوعة الفقهية الكويتية (ج 38، ص 369) أن الحنفية والشافعية والحنابلة يرون القبض سنة، وأن المالكية يستحبون السدل في الفريضة. وفي الموضع: الحنفية تحت السرة، والشافعية والمالكية تحت الصدر وفوق السرة، وعند الحنابلة روايتان.",
-      "notes_fr": "Le hadith dit qu'il a placé sa main droite sur sa main gauche et ne précise pas l'endroit. Les hanafites, les chaféites et les hanbalites tiennent le croisement des mains pour une sunna, alors que les malikites préfèrent laisser les bras le long du corps dans la prière obligatoire. Sur l'endroit, les hanafites disent sous le nombril, les chaféites et les malikites sous la poitrine et au-dessus du nombril, et les hanbalites rapportent les deux avis (Encyclopédie juridique koweïtienne, vol. 38, p. 369).",
+      "notes": "The hadith does not say where the hands rest. The Hanafis and Hanbalis place them below the navel and the Shafi'is between the chest and the navel. You will also see them placed on the chest. In the obligatory prayer the Malikis let their arms hang. This is a sunnah, so the prayer is valid either way.",
+      "notes_ar": "لم يبيّن الحديث موضع اليدين. فالحنفية والحنابلة يضعونهما تحت السرة، والشافعية بين الصدر والسرة، وسترى من يضعهما على الصدر. ويرسل المالكية أيديهم في الفريضة. وهذا كله سنة، فالصلاة صحيحة على كل حال.",
+      "notes_fr": "Le hadith ne dit pas où reposent les mains. Les hanafites et les hanbalites les placent sous le nombril, les chaféites entre la poitrine et le nombril. Tu verras aussi des gens les placer sur la poitrine. Dans la prière obligatoire, les malikites laissent les bras le long du corps. C'est une sunna\u00a0: la prière est valable dans tous les cas.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Muslim 401",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/134",
+          "url": "https://shamela.ws/book/11811/126"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/49",
+          "url": "https://shamela.ws/book/11820/60"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/39"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "30",
+          "url": "https://shamela.ws/book/12096/30"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/457",
+          "url": "https://shamela.ws/book/622/1008"
+        }
+      ],
       "verified": true
     },
     {
@@ -170,49 +230,70 @@
       "title_ar": "دعاء الاستفتاح",
       "title_fr": "L'invocation d'ouverture (dou'â' al-istiftâh)",
       "position": "standing-hands-folded",
-      "instruction_en": "It is recommended (sunnah, not obligatory) to recite an opening supplication silently before Surah Al-Fatiha. One common dua is:",
-      "instruction_ar": "يُستحب (وهو سنة، ليس بواجب) أن تستفتح بدعاء سرًّا قبل قراءة الفاتحة. ومن الأدعية المأثورة:",
-      "instruction_fr": "Il est recommandé (sunna, et non obligatoire) de réciter à voix basse une invocation d'ouverture avant la sourate Al-Fâtiha. En voici une courante :",
+      "instruction_en": "It is recommended (sunnah, not obligatory) to say an opening supplication silently before Surah Al-Fatiha. A common one is:",
+      "instruction_ar": "يُسنّ، ولا يجب، أن تستفتح بدعاء سرًّا قبل قراءة الفاتحة. ومن الأدعية المشهورة:",
+      "instruction_fr": "Il est recommandé (sunna, et non obligatoire) de dire à voix basse une invocation d'ouverture avant la sourate Al-Fâtiha. En voici une courante\u00a0:",
       "recitation": {
-        "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ",
+        "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ",
         "transliteration": "Subhanakal-lahumma wa bihamdika, wa tabarakas-muka, wa ta'ala jadduka, wa la ilaha ghayruk.",
         "translation": "How perfect You are, O Allah, and I praise You. Blessed is Your name, and exalted is Your majesty. There is no god worthy of worship except You.",
         "translation_fr": "Gloire et pureté à Toi, ô Allah, et à Toi la louange. Béni soit Ton nom, et élevée soit Ta majesté. Il n'y a de divinité digne d'adoration que Toi.",
         "translation_provenance": "project"
       },
-      "notes": "This is said only in the first rakah, not in subsequent ones. Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Malik held the opening supplication is neither obligatory nor a sunnah, and that al-Shafi'i and Abu Hanifa each use a different wording.",
-      "notes_ar": "يُقال هذا الدعاء في الركعة الأولى فقط، لا في الركعات التي بعدها. ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن مالكًا لم ير دعاء الاستفتاح واجبًا ولا سنة، وأن الشافعي وأبا حنيفة يختار كل منهما صيغة تختلف عن الأخرى.",
-      "notes_fr": "Elle ne se dit que dans la première rak'a, pas dans les suivantes. Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que Mâlik ne tenait l'invocation d'ouverture ni pour obligatoire ni pour une sunna, et qu'al-Châfi'î et Abou Hanîfa retiennent chacun une formule différente.",
+      "notes": "Say it in the first rakah only. There are other authentic wordings, such as the one in Sahih Bukhari 744, and you may use any of them. The Malikis do not say it in the obligatory prayer.",
+      "notes_ar": "يُقال في الركعة الأولى فقط. وثبتت صيغ أخرى، كالتي في صحيح البخاري (744)، ولك أن تقول أيًّا منها. ولا يقوله المالكية في الفريضة.",
+      "notes_fr": "Dis-la dans la première rak'a seulement. D'autres formules sont authentiques, comme celle d'al-Boukhârî 744, et tu peux choisir n'importe laquelle. Les malikites ne la disent pas dans la prière obligatoire.",
       "source": {
         "type": "hadith",
         "reference": "Sunan Abu Dawud 775",
-        "grade": "sahih"
+        "grade": "sahih",
+        "graded_by": "al-Albani"
       },
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/136",
+          "url": "https://shamela.ws/book/11811/128"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/40"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/88",
+          "url": "https://shamela.ws/book/11430/16782"
+        }
+      ],
       "verified": true
     },
     {
       "id": "salah-step-5",
       "order": 5,
-      "title_en": "Seeking Refuge & Reciting Al-Fatiha",
+      "title_en": "Seeking Refuge and Reciting Al-Fatiha",
       "title_ar": "الاستعاذة وقراءة الفاتحة",
       "title_fr": "Chercher refuge et réciter Al-Fâtiha",
       "position": "standing-hands-folded",
-      "instruction_en": "Say 'A'udhu billahi min ash-Shaytanir-rajim' (I seek refuge in Allah from the accursed Shaytan), then recite Surah Al-Fatiha. The schools differ on whether and how 'Bismillahir-Rahmanir-Rahim' (In the name of Allah, the Most Gracious, the Most Merciful) is said before it, as the note below explains.",
-      "instruction_ar": "قل: أعوذ بالله من الشيطان الرجيم، ثم اقرأ سورة الفاتحة. وقد اختلفت المذاهب في قراءة البسملة قبلها وفي كيفيتها، كما في الملاحظة أدناه.",
-      "instruction_fr": "Dis « A'oûdhou billâhi mina ch-chaytâni r-rajîm » (je cherche refuge auprès d'Allah contre Satan le maudit), puis récite la sourate Al-Fâtiha. Les écoles divergent sur le fait de dire « Bismillâhi r-Rahmâni r-Rahîm » (au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux) avant elle et sur la manière de le faire, comme l'explique la note ci-dessous.",
+      "instruction_en": "Say 'A'udhu billahi minash-shaytanir-rajim' (I seek refuge in Allah from Satan the outcast), then recite Surah Al-Fatiha.",
+      "instruction_ar": "قل: أعوذ بالله من الشيطان الرجيم، ثم اقرأ سورة الفاتحة.",
+      "instruction_fr": "Dis «\u00a0A'oûdhou billâhi mina ch-chaytâni r-rajîm\u00a0» (je cherche refuge auprès d'Allah contre Satan le banni), puis récite la sourate Al-Fâtiha.",
       "recitation": {
         "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
         "transliteration": "Bismillahir-Rahmanir-Rahim. Al-hamdu lillahi Rabbil-'alamin. Ar-Rahmanir-Rahim. Maliki yawmid-Din. Iyyaka na'budu wa iyyaka nasta'in. Ihdinas-siratal-mustaqim. Siratal-ladhina an'amta 'alayhim, ghayril-maghdubi 'alayhim walad-dallin.",
         "translation": "In the name of Allāh, the Entirely Merciful, the Especially Merciful. [All] praise is [due] to Allāh, Lord of the worlds - The Entirely Merciful, the Especially Merciful, Sovereign of the Day of Recompense. It is You we worship and You we ask for help. Guide us to the straight path - The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.",
-        "translation_fr": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur de l'univers. Le Tout Miséricordieux, le Très Miséricordieux, Maître du Jour de la rétribution. C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours. Guide-nous dans le droit chemin, le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés.",
+        "translation_fr": "Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur de l’Univers. Le Tout Miséricordieux, le Très Miséricordieux, Maître du Jour de la Rétribution. C’est Toi [Seul] que nous adorons, et c’est Toi [Seul] dont nous implorons secours. Guide-nous dans le droit chemin, Le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés.",
         "translation_provenance": "fetched"
       },
-      "after_fatiha": "Say 'Ameen' (meaning: O Allah, answer our prayer) after completing Al-Fatiha.",
-      "after_fatiha_ar": "قل: آمين، أي اللهم استجب، بعد فراغك من قراءة الفاتحة.",
-      "after_fatiha_fr": "Dis « Âmîn » (ô Allah, exauce notre invocation) après avoir achevé Al-Fâtiha.",
-      "notes": "The narration says the prayer of one who does not recite Al-Fatiha is invalid. The schools differ on whether it is required in every rakah (Ibn Rushd, Bidayat al-Mujtahid, Book of Prayer): al-Shafi'i and the best-known report from Malik require it in every rakah, while Abu Hanifa requires some verses of the Qur'an in the first two rakahs and recommends tasbih over recitation in the last two. On the basmala, Ibn Rushd reports that Malik disallowed it in the obligatory prayer, aloud or quietly, and allowed it in the voluntary prayer; that Abu Hanifa and Ahmad have it said quietly with Al-Fatiha in every rakah; and that al-Shafi'i has it said aloud in the loud prayers and quietly in the quiet ones, as a verse of Al-Fatiha.",
-      "notes_ar": "ورد في الحديث نفي الصلاة عمّن لم يقرأ بفاتحة الكتاب. واختلف العلماء في وجوبها في كل ركعة (ابن رشد، بداية المجتهد، كتاب الصلاة): فالشافعي وأشهر الروايات عن مالك توجبها في كل ركعة، وأبو حنيفة يوجب قراءة ما تيسر من القرآن في الركعتين الأوليين ويستحب التسبيح دون القراءة في الأخيرتين. وفي البسملة نقل ابن رشد أن مالكًا منع قراءتها في الصلاة المكتوبة جهرًا وسرًّا وأجازها في النافلة، وأن أبا حنيفة وأحمد يقرآنها سرًّا مع الفاتحة في كل ركعة، وأن الشافعي يقرؤها جهرًا في الجهرية وسرًّا في السرية لأنها عنده آية من الفاتحة.",
-      "notes_fr": "Le hadith nie la prière de celui qui ne récite pas Al-Fâtiha. Les écoles divergent sur son caractère obligatoire à chaque rak'a (Ibn Rushd, Bidayat al-Mujtahid, Livre de la prière) : al-Châfi'î et la transmission la plus connue de Mâlik l'exigent à chaque rak'a, alors qu'Abou Hanîfa exige quelques versets du Coran dans les deux premières rak'ât et recommande le tasbîh plutôt que la récitation dans les deux dernières. Pour la basmala, Ibn Rushd rapporte que Mâlik ne l'admettait pas dans la prière obligatoire, ni à voix haute ni à voix basse, et l'admettait dans la prière surérogatoire, qu'Abou Hanîfa et Ahmad la font dire à voix basse avec Al-Fâtiha à chaque rak'a, et qu'al-Châfi'î la fait dire à voix haute dans les prières à voix haute et à voix basse dans les autres, car il la tient pour un verset d'Al-Fâtiha.",
+      "after_fatiha": "Say 'Ameen' (O Allah, answer) when you finish Al-Fatiha.",
+      "after_fatiha_ar": "قل: آمين، أي اللهم استجب، إذا فرغت من الفاتحة.",
+      "after_fatiha_fr": "Dis «\u00a0Âmîn\u00a0» (ô Allah, exauce) en terminant Al-Fâtiha.",
+      "notes": "Al-Fatiha is recited in Arabic. Until you have learned it, say subhanallah, alhamdulillah, la ilaha illallah, Allahu akbar and la hawla wa la quwwata illa billah in its place, as the Prophet ﷺ taught a man who could not recite (Sunan Abu Dawud 832, graded hasan by al-Albani). The Permanent Committee for Fatwa adds that the other words of the prayer can be said in your own language until you learn them. The Malikis, Shafi'is and Hanbalis require recitation in every rakah, and the Hanafis in the first two. Before Al-Fatiha the Shafi'is say Bismillah aloud in the loud prayers, the Hanafis and Hanbalis say it quietly, and the Malikis leave it out in the obligatory prayer.",
+      "notes_ar": "تُقرأ الفاتحة بالعربية. فإن لم تكن تحفظها بعد فقل مكانها: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله، كما علّم النبي ﷺ رجلًا لا يستطيع القراءة (سنن أبي داود 832، وحسّنه الألباني). وأفتت اللجنة الدائمة بأن من لا يعرف العربية يأتي ببقية أذكار الصلاة بلغته حتى يتعلمها. والقراءة واجبة في كل ركعة عند المالكية والشافعية والحنابلة، وفي الركعتين الأوليين عند الحنفية. ويجهر الشافعية بالبسملة قبل الفاتحة في الصلاة الجهرية، ويقولها الحنفية والحنابلة سرًّا، ويتركها المالكية في الفريضة.",
+      "notes_fr": "Al-Fâtiha se récite en arabe. Tant que tu ne la connais pas, dis à sa place soubhânallâh, al-hamdou lillâh, lâ ilâha illa llâh, Allâhou akbar et lâ hawla wa lâ qouwwata illâ billâh, comme le Prophète ﷺ l'a enseigné à un homme qui ne pouvait pas réciter (Abou Dâwoud 832, jugé hasan par al-Albânî). Le Comité permanent de la fatwa ajoute que les autres paroles de la prière peuvent se dire dans ta langue jusqu'à ce que tu les apprennes. Les malikites, les chaféites et les hanbalites exigent la récitation à chaque rak'a, les hanafites dans les deux premières. Avant Al-Fâtiha, les chaféites disent la basmala à voix haute dans les prières à voix haute, les hanafites et les hanbalites la disent à voix basse, et les malikites l'omettent dans la prière obligatoire.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Bukhari 756",
@@ -222,6 +303,38 @@
         "grade": "sahih",
         "translation_provenance": "sunnah"
       },
+      "sources": [
+        {
+          "scholar": "The Permanent Committee for Fatwa",
+          "work": "Fatawa al-Lajna al-Da'ima",
+          "ref": "6/404",
+          "url": "https://shamela.ws/book/8381/4608"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/314",
+          "url": "https://shamela.ws/book/622/865"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/53",
+          "url": "https://shamela.ws/book/11820/64"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "26",
+          "url": "https://shamela.ws/book/12096/26"
+        },
+        {
+          "scholar": "Ibn Rushd",
+          "work": "Bidayat al-Mujtahid",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/21739/124"
+        }
+      ],
       "verified": true
     },
     {
@@ -231,12 +344,37 @@
       "title_ar": "قراءة سورة بعد الفاتحة",
       "title_fr": "Réciter une sourate supplémentaire",
       "position": "standing-hands-folded",
-      "instruction_en": "After Al-Fatiha, recite any other surah or verses from the Quran. This is done in the first two rakaat of the Fardh prayer. Start with short surahs like Al-Ikhlas (112), Al-Falaq (113), or An-Nas (114).",
-      "instruction_ar": "اقرأ بعد الفاتحة سورة أخرى أو ما تيسر من القرآن. ويكون ذلك في الركعتين الأوليين من صلاة الفريضة. ابدأ بالسور القصار كالإخلاص والفلق والناس.",
-      "instruction_fr": "Après Al-Fâtiha, récite une autre sourate ou des versets du Coran. Cela se fait dans les deux premières rak'ât de la prière obligatoire. Commence par des sourates brèves comme Al-Ikhlâs (112), Al-Falaq (113) ou An-Nâs (114).",
-      "notes": "In the third and fourth rakahs of the obligatory prayers the schools differ (Ibn Rushd, Bidayat al-Mujtahid, Book of Prayer). Malik chose Al-Fatiha alone, relying on the report of Abu Qatada. Al-Shafi'i chose Al-Fatiha with a surah in all four rakahs of Dhuhr, the surah being longer in the first two. Abu Hanifa recommends tasbih in place of recitation.",
-      "notes_ar": "اختلف العلماء في الركعتين الثالثة والرابعة من صلاة الفريضة (ابن رشد، بداية المجتهد، كتاب الصلاة). فاختار مالك الفاتحة وحدها اعتمادًا على حديث أبي قتادة، واختار الشافعي الفاتحة وسورة في الركعات الأربع من الظهر مع جعل السورة في الأوليين أطول، وأبو حنيفة يستحب التسبيح بدل القراءة.",
-      "notes_fr": "Dans les troisième et quatrième rak'ât des prières obligatoires, les écoles divergent (Ibn Rushd, Bidayat al-Mujtahid, Livre de la prière). Mâlik a retenu Al-Fâtiha seule, en s'appuyant sur le récit d'Abou Qatâda. Al-Châfi'î a retenu Al-Fâtiha avec une sourate aux quatre rak'ât du Dhouhr, la sourate étant plus longue dans les deux premières. Abou Hanîfa recommande le tasbîh à la place de la récitation.",
+      "instruction_en": "After Al-Fatiha, recite another surah or some verses of the Qur'an. This is done in the first two rakaat of an obligatory prayer. Start with short surahs like Al-Ikhlas (112), Al-Falaq (113) or An-Nas (114).",
+      "instruction_ar": "اقرأ بعد الفاتحة سورة أخرى أو ما تيسر من القرآن، وذلك في الركعتين الأوليين من الفريضة. وابدأ بالسور القصار كالإخلاص (112) والفلق (113) والناس (114).",
+      "instruction_fr": "Après Al-Fâtiha, récite une autre sourate ou quelques versets du Coran. Cela se fait dans les deux premières rak'ât d'une prière obligatoire. Commence par des sourates brèves comme Al-Ikhlâs (112), Al-Falaq (113) ou An-Nâs (114).",
+      "notes": "In the third and fourth rakah of an obligatory prayer, recite Al-Fatiha alone.",
+      "notes_ar": "وفي الركعتين الثالثة والرابعة من الفريضة تُقرأ الفاتحة وحدها.",
+      "notes_fr": "Dans la troisième et la quatrième rak'a d'une prière obligatoire, récite Al-Fâtiha seule.",
+      "source": {
+        "type": "hadith",
+        "reference": "Sahih Bukhari 776",
+        "grade": "sahih"
+      },
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/138",
+          "url": "https://shamela.ws/book/11811/130"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/53",
+          "url": "https://shamela.ws/book/11820/64"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/90",
+          "url": "https://shamela.ws/book/11430/16786"
+        }
+      ],
       "verified": true
     },
     {
@@ -247,23 +385,49 @@
       "title_fr": "L'inclinaison (roukoû')",
       "position": "bowing",
       "instruction_en": "Say 'Allahu Akbar' and bow down. Place your hands firmly on your knees with fingers spread. Keep your back straight and level with your head. In this position, say the tasbeeh.",
-      "instruction_ar": "قل: الله أكبر، واركع. ضع يديك على ركبتيك ممسكًا بهما، وفرّج بين أصابعك. واجعل ظهرك مستويًا مع رأسك. وقل التسبيح في هذا الموضع.",
-      "instruction_fr": "Dis « Allâhou akbar » et incline-toi. Pose fermement les mains sur les genoux, doigts écartés. Garde le dos droit, à niveau avec la tête. Dans cette position, dis le tasbîh.",
+      "instruction_ar": "قل: الله أكبر، واركع. ضع يديك على ركبتيك ممسكًا بهما، وفرّج بين أصابعك، واجعل ظهرك مستويًا مع رأسك. ثم قل التسبيح وأنت راكع.",
+      "instruction_fr": "Dis «\u00a0Allâhou akbar\u00a0» et incline-toi. Pose fermement les mains sur les genoux, doigts écartés. Garde le dos droit, à niveau avec la tête. Dans cette position, dis le tasbîh.",
       "recitation": {
-        "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
-        "transliteration": "Subhana Rabbiyal-'Adhim",
-        "translation": "How perfect is my Lord, the Supreme",
+        "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+        "transliteration": "Subhana Rabbiyal-'Azim",
+        "translation": "How perfect is my Lord, the Most Great",
         "translation_fr": "Gloire à mon Seigneur, le Très Grand.",
         "translation_provenance": "project"
       },
-      "notes": "Sahih Muslim 772 gives the words and no count. Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Malik held there is no fixed saying in bowing and prostration, while al-Shafi'i, Abu Hanifa, Ahmad and others say it three times, following the report of Uqba ibn Amir.",
-      "notes_ar": "ذكر حديث مسلم (772) الألفاظ ولم يذكر العدد. ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن مالكًا قال ليس في الركوع والسجود قول محدود، وأن الشافعي وأبا حنيفة وأحمد وغيرهم قالوا بالتسبيح ثلاثًا اتباعًا لحديث عقبة بن عامر.",
-      "notes_fr": "Le hadith de Mouslim 772 donne les paroles et n'indique pas de nombre. Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que Mâlik n'y voyait pas de formule fixe dans l'inclinaison et la prosternation, alors qu'al-Châfi'î, Abou Hanîfa, Ahmad et d'autres la disent trois fois, suivant le récit de 'Oqba ibn 'Âmir.",
+      "notes": "Saying it once is enough and three times is better. For the Hanbalis once is a required duty (wajib), and for the other schools it is a sunnah.",
+      "notes_ar": "تكفي المرة الواحدة، والثلاث أفضل. والمرة واجبة عند الحنابلة، وسنة عند بقية المذاهب.",
+      "notes_fr": "Une fois suffit, trois fois est mieux. Pour les hanbalites, une fois est un devoir (wâjib)\u00a0; pour les autres écoles, c'est une sunna.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Muslim 772",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/52",
+          "url": "https://shamela.ws/book/11820/63"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/39"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "27",
+          "url": "https://shamela.ws/book/12096/27"
+        }
+      ],
       "verified": true
     },
     {
@@ -273,28 +437,51 @@
       "title_ar": "الاعتدال من الركوع",
       "title_fr": "Se relever de l'inclinaison (i'tidâl)",
       "position": "standing",
-      "instruction_en": "Rise from bowing back to the standing position while saying 'Sami' Allahu liman hamidah' (Allah hears those who praise Him), then once standing say 'Rabbana wa lakal-hamd' (Our Lord, to You belongs all praise).",
-      "instruction_ar": "قُم من الركوع إلى القيام قائلًا: سمع الله لمن حمده، ثم بعد الاستواء قائمًا قل: ربنا ولك الحمد.",
-      "instruction_fr": "Relève-toi de l'inclinaison jusqu'à la position debout en disant « Sami'a Allâhou liman hamidah » (Allah entend celui qui Le loue), puis, une fois debout, dis « Rabbanâ wa laka l-hamd » (notre Seigneur, à Toi la louange).",
+      "instruction_en": "Rise from bowing until you stand upright, saying 'Sami'a Allahu liman hamidah' (Allah hears those who praise Him). Once standing, say 'Rabbana wa lakal-hamd' (Our Lord, to You belongs all praise).",
+      "instruction_ar": "ارفع من الركوع حتى تستوي قائمًا، قائلًا: سمع الله لمن حمده. فإذا استويت قائمًا فقل: ربنا ولك الحمد.",
+      "instruction_fr": "Relève-toi de l'inclinaison jusqu'à la position debout en disant «\u00a0Sami'a Allâhou liman hamidah\u00a0» (Allah entend celui qui Le loue). Une fois debout, dis «\u00a0Rabbanâ wa laka l-hamd\u00a0» (notre Seigneur, à Toi la louange).",
       "recitation_rising": {
-        "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
-        "transliteration": "Sami'Allahu liman hamidah",
+        "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+        "transliteration": "Sami'a Allahu liman hamidah",
         "translation": "Allah hears those who praise Him",
         "translation_fr": "Allah entend celui qui Le loue",
         "translation_provenance": "project"
       },
       "recitation_standing": {
-        "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ",
+        "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ",
         "transliteration": "Rabbana wa lakal-hamd",
         "translation": "Our Lord, to You belongs all praise",
         "translation_fr": "Notre Seigneur, à Toi la louange",
         "translation_provenance": "project"
       },
+      "notes": "Behind an imam, say only 'Rabbana wa lakal-hamd'. The Shafi'is say both. The wording 'Rabbana lakal-hamd' is authentic too (Sahih Bukhari 789).",
+      "notes_ar": "إذا كنت خلف إمام فقل «ربنا ولك الحمد» فقط، ويجمع الشافعية بينهما. وثبتت أيضًا صيغة «ربنا لك الحمد» (صحيح البخاري 789).",
+      "notes_fr": "Derrière un imam, dis seulement «\u00a0Rabbanâ wa laka l-hamd\u00a0». Les chaféites disent les deux. La formule «\u00a0Rabbanâ laka l-hamd\u00a0» est authentique elle aussi (al-Boukhârî 789).",
       "source": {
         "type": "hadith",
-        "reference": "Sahih Bukhari 795",
+        "reference": "Sahih Bukhari 735",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/92",
+          "url": "https://shamela.ws/book/11430/16790"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/93",
+          "url": "https://shamela.ws/book/11430/16791"
+        }
+      ],
       "verified": true
     },
     {
@@ -304,24 +491,44 @@
       "title_ar": "السجود الأول",
       "title_fr": "La première prosternation (soujoûd)",
       "position": "prostrating",
-      "instruction_en": "Say 'Allahu Akbar' and go down into prostration. Your forehead, nose, both palms, both knees, and toes of both feet should touch the ground. In this position, say the tasbeeh. This is the closest a servant is to Allah.",
-      "instruction_ar": "قل: الله أكبر، واسجد. ويلتقي بالأرض جبهتك وأنفك وكفّاك وركبتاك وأطراف قدميك. وقل التسبيح في هذا الموضع. وأقرب ما يكون العبد من ربه وهو ساجد.",
-      "instruction_fr": "Dis « Allâhou akbar » et descends en prosternation. Le front, le nez, les deux paumes, les deux genoux et les orteils des deux pieds doivent toucher le sol. Dans cette position, dis le tasbîh. C'est le moment où le serviteur est le plus proche d'Allah.",
+      "instruction_en": "Say 'Allahu Akbar' and go down into prostration. Your forehead, nose, both palms, both knees and the toes of both feet should touch the ground. In this position, say the tasbeeh.",
+      "instruction_ar": "قل: الله أكبر، واسجد، ولتلمس الأرضَ جبهتُك وأنفُك وكفّاك وركبتاك وأطرافُ قدميك. ثم قل التسبيح وأنت ساجد.",
+      "instruction_fr": "Dis «\u00a0Allâhou akbar\u00a0» et descends en prosternation. Le front, le nez, les deux paumes, les deux genoux et les orteils des deux pieds doivent toucher le sol. Dans cette position, dis le tasbîh.",
       "recitation": {
-        "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+        "arabic": "سُبْحَانَ رَبِّيَ الأَعْلَى",
         "transliteration": "Subhana Rabbiyal-A'la",
         "translation": "How perfect is my Lord, the Most High",
         "translation_fr": "Gloire à mon Seigneur, le Très Haut.",
         "translation_provenance": "project"
       },
-      "notes": "You may make personal dua (supplication) during sujud. The Prophet ﷺ said this is the closest position to Allah. Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Abu Hanifa does not allow supplication in the prayer in words other than the Qur'an's, while Malik and al-Shafi'i allow it.",
-      "notes_ar": "يجوز لك أن تدعو ربك بحاجاتك الخاصة في السجود. وقد قال النبي ﷺ إن أقرب ما يكون العبد من ربه وهو ساجد. ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن أبا حنيفة لا يجيز الدعاء في الصلاة بغير ألفاظ القرآن، وأن مالكًا والشافعي يجيزانه.",
-      "notes_fr": "Tu peux formuler des invocations personnelles pendant la prosternation. Le Prophète ﷺ a dit que c'est la position la plus proche d'Allah. Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte qu'Abou Hanîfa n'admet pas l'invocation dans la prière avec d'autres mots que ceux du Coran, alors que Mâlik et al-Châfi'î l'admettent.",
+      "notes": "You may make your own dua here. The Prophet ﷺ said that a servant is closest to his Lord while prostrating, so make plenty of dua then (Sahih Muslim 482). The Hanafis keep to supplications from the Qur'an and the Sunnah and do not use everyday speech in the prayer.",
+      "notes_ar": "ولك أن تدعو هنا بما شئت، فقد أخبر النبي ﷺ أن أقرب ما يكون العبد من ربه وهو ساجد، وأمر بالإكثار من الدعاء (صحيح مسلم 482). ويقتصر الحنفية على أدعية القرآن والسنة، ولا يدعون في الصلاة بما يشبه كلام الناس.",
+      "notes_fr": "Tu peux faire ici tes propres invocations. Le Prophète ﷺ a dit que le serviteur est au plus près de son Seigneur lorsqu'il est prosterné, et a demandé d'y invoquer beaucoup (Mouslim 482). Les hanafites s'en tiennent aux invocations du Coran et de la Sunna et n'emploient pas le langage courant dans la prière.",
       "source": {
         "type": "hadith",
         "reference": "Sahih Muslim 772",
         "grade": "sahih"
       },
+      "sources": [
+        {
+          "scholar": "al-Nawawi",
+          "work": "Sharh Sahih Muslim",
+          "ref": "4/200",
+          "url": "https://shamela.ws/book/1711/910"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "30",
+          "url": "https://shamela.ws/book/12096/30"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/53",
+          "url": "https://shamela.ws/book/11820/64"
+        }
+      ],
       "verified": true
     },
     {
@@ -331,21 +538,45 @@
       "title_ar": "الجلوس بين السجدتين",
       "title_fr": "S'asseoir entre les deux prosternations (jalsa)",
       "position": "sitting",
-      "instruction_en": "Rise from prostration saying 'Allahu Akbar' and sit upright briefly. You may say 'Rabbi ighfir li' (My Lord, forgive me) in this sitting.",
-      "instruction_ar": "ارفع رأسك من السجود قائلًا: الله أكبر، واجلس مستويًا قليلًا. ويجوز لك أن تقول في هذه الجلسة: ربِّ اغفر لي.",
-      "instruction_fr": "Relève-toi de la prosternation en disant « Allâhou akbar » et assieds-toi brièvement, le dos droit. Tu peux dire « Rabbi ghfir lî » (mon Seigneur, pardonne-moi) dans cette position assise.",
+      "instruction_en": "Rise from prostration saying 'Allahu Akbar' and sit upright until you are still. Say 'Rabbighfir li' (My Lord, forgive me) in this sitting.",
+      "instruction_ar": "ارفع رأسك من السجود قائلًا: الله أكبر، واجلس حتى تطمئن. وقل في هذه الجلسة: ربِّ اغفر لي.",
+      "instruction_fr": "Relève-toi de la prosternation en disant «\u00a0Allâhou akbar\u00a0» et assieds-toi, le dos droit, jusqu'à être immobile. Dis «\u00a0Rabbi ghfir lî\u00a0» (mon Seigneur, pardonne-moi) dans cette position.",
       "recitation": {
-        "arabic": "رَبِّ اغْفِرْ لِي",
+        "arabic": "رَبِّ اغْفِرْ لِي",
         "transliteration": "Rabbighfir li",
         "translation": "My Lord, forgive me",
         "translation_fr": "Mon Seigneur, pardonne-moi.",
         "translation_provenance": "project"
       },
+      "notes": "Saying it once is enough and three times is better. For the Hanbalis once is a required duty (wajib), and for the other schools it is a sunnah.",
+      "notes_ar": "تكفي المرة الواحدة، والثلاث أفضل. والمرة واجبة عند الحنابلة، وسنة عند بقية المذاهب.",
+      "notes_fr": "Une fois suffit, trois fois est mieux. Pour les hanbalites, une fois est un devoir (wâjib)\u00a0; pour les autres écoles, c'est une sunna.",
       "source": {
         "type": "hadith",
         "reference": "Sunan Abu Dawud 874",
-        "grade": "sahih"
+        "grade": "sahih",
+        "graded_by": "al-Albani"
       },
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/11811/124"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "4/39",
+          "url": "https://shamela.ws/book/11430/2075"
+        }
+      ],
       "verified": true
     },
     {
@@ -355,15 +586,20 @@
       "title_ar": "السجود الثاني",
       "title_fr": "La seconde prosternation (soujoûd)",
       "position": "prostrating",
-      "instruction_en": "Say 'Allahu Akbar' and prostrate again exactly as the first time. Say the tasbeeh. This completes one full rakah (unit of prayer).",
-      "instruction_ar": "قل: الله أكبر، واسجد كما سجدت في المرة الأولى. وقل التسبيح. وبهذا تكتمل ركعة واحدة من الصلاة.",
-      "instruction_fr": "Dis « Allâhou akbar » et prosterne-toi de nouveau exactement comme la première fois. Dis le tasbîh. Cela achève une rak'a complète (une unité de prière).",
+      "instruction_en": "Say 'Allahu Akbar' and prostrate again, just as the first time. Say the tasbeeh. This completes one full rakah (unit of prayer).",
+      "instruction_ar": "قل: الله أكبر، واسجد كما سجدت أول مرة، وقل التسبيح. وبهذا تتم ركعة كاملة.",
+      "instruction_fr": "Dis «\u00a0Allâhou akbar\u00a0» et prosterne-toi de nouveau, comme la première fois. Dis le tasbîh. Cela achève une rak'a complète (une unité de prière).",
       "recitation": {
-        "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+        "arabic": "سُبْحَانَ رَبِّيَ الأَعْلَى",
         "transliteration": "Subhana Rabbiyal-A'la",
         "translation": "How perfect is my Lord, the Most High",
         "translation_fr": "Gloire à mon Seigneur, le Très Haut.",
         "translation_provenance": "project"
+      },
+      "source": {
+        "type": "hadith",
+        "reference": "Sahih Bukhari 793",
+        "grade": "sahih"
       },
       "verified": true
     }
@@ -372,11 +608,14 @@
     "title_en": "Tashahhud (Testimony of Faith in Prayer)",
     "title_ar": "التشهد",
     "title_fr": "Le tachahhoud (l'attestation de foi dans la prière)",
-    "when": "Recited while sitting after every 2 rakaat and in the final sitting of the prayer.",
-    "when_ar": "يُقرأ في الجلوس بعد كل ركعتين، وفي الجلسة الأخيرة من الصلاة.",
-    "when_fr": "Se récite en position assise après chaque groupe de deux rak'ât, ainsi que lors de l'assise finale de la prière.",
+    "when": "Said while sitting after every two rakaat and in the last sitting of the prayer.",
+    "when_ar": "يُقال في الجلوس بعد كل ركعتين، وفي الجلسة الأخيرة من الصلاة.",
+    "when_fr": "Se dit en position assise après chaque groupe de deux rak'ât et lors de la dernière assise de la prière.",
+    "instruction_en": "Ibn Mas'ud learned these words from the Prophet ﷺ. There are other authentic wordings, such as the one from Ibn Abbas in Sahih Muslim 403a, so the words at your mosque may differ a little.",
+    "instruction_ar": "تعلّم ابن مسعود رضي الله عنه هذه الألفاظ من النبي ﷺ. وثبتت صيغ أخرى، كالتي رواها ابن عباس رضي الله عنهما في صحيح مسلم (403a)، فقد تختلف الألفاظ قليلًا في مسجدك.",
+    "instruction_fr": "Ibn Mas'oûd a appris ces paroles du Prophète ﷺ. D'autres formules sont authentiques, comme celle d'Ibn 'Abbâs dans Mouslim 403a\u00a0: les paroles peuvent donc différer un peu dans ta mosquée.",
     "recitation": {
-      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
       "transliteration": "At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu 'alayka ayyuhan-Nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadillahis-salihin. Ash-hadu an la ilaha illallahu wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.",
       "translation": "All greetings, prayers, and good things are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and messenger.",
       "translation_fr": "Les salutations, les prières et les bonnes choses appartiennent à Allah. Que la paix soit sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Que la paix soit sur nous et sur les serviteurs vertueux d'Allah. J'atteste qu'il n'y a de divinité qu'Allah, et j'atteste que Mouhammad est Son serviteur et Son messager.",
@@ -384,23 +623,64 @@
     },
     "source": {
       "type": "hadith",
-      "reference": "Sahih Bukhari 831",
+      "reference": "Sahih Bukhari 7381",
       "grade": "sahih"
     },
-    "finger_note": "In the tashahhud sitting, raise the index finger of your right hand. The narration says he raised his right finger, the one next to the thumb, while making supplication. The four imams agree on pointing and differ on moving the finger: the Malikis move it throughout the tashahhud, and the others point without moving it, differing on whether the finger stays raised throughout or only at a particular place (al-Dubayyan, al-Jami' fi Ahkam Sifat al-Salah, vol. 4, p. 562).",
-    "finger_note_ar": "في جلسة التشهد ارفع سبّابة يدك اليمنى. وفي الحديث أنه رفع إصبعه اليمنى التي تلي الإبهام يدعو بها. واتفق الأئمة الأربعة على الإشارة بها واختلفوا في تحريكها: فالمالكية يحركونها في التشهد كله، ويشير الباقون بلا تحريك، ثم اختلفوا هل تبقى مرفوعة طوال التشهد أو عند موضع معين (الدبيان، الجامع في أحكام صفة الصلاة، ج 4، ص 562).",
-    "finger_note_fr": "Pendant l'assise du tachahhoud, lève l'index de la main droite. Le hadith dit qu'il a levé son doigt droit, celui qui est à côté du pouce, en invoquant. Les quatre imams s'accordent sur le fait de pointer le doigt et divergent sur son mouvement : les malikites le remuent pendant tout le tachahhoud, les autres pointent sans le remuer et divergent sur le fait de le garder levé tout du long ou à un endroit précis (al-Dubayyan, al-Jâmi' fî ahkâm sifat as-salât, vol. 4, p. 562).",
+    "finger_note": "In this sitting, raise the index finger of your right hand, as the Prophet ﷺ did. The schools agree on pointing and differ on how. The Malikis keep moving the finger from side to side. The Hanafis raise it at 'la ilaha' and lower it at 'illallah'. The Shafi'is raise it at 'illallah' and keep it raised. The Hanbalis point each time Allah is named.",
+    "finger_note_ar": "ارفع في هذه الجلسة سبّابة يدك اليمنى كما كان النبي ﷺ يفعل. واتفقت المذاهب على الإشارة واختلفت في صفتها: فالمالكية يحركون الإصبع يمينًا وشمالًا، والحنفية يرفعونها عند «لا إله» ويضعونها عند «إلا الله»، والشافعية يرفعونها عند «إلا الله» ويبقونها مرفوعة، والحنابلة يشيرون بها كلما ذُكر اسم الله.",
+    "finger_note_fr": "Dans cette position assise, lève l'index de la main droite, comme le faisait le Prophète ﷺ. Les écoles s'accordent sur le fait de pointer le doigt et divergent sur la manière. Les malikites le remuent de droite à gauche sans s'arrêter. Les hanafites le lèvent à «\u00a0lâ ilâha\u00a0» et l'abaissent à «\u00a0illa llâh\u00a0». Les chaféites le lèvent à «\u00a0illa llâh\u00a0» et le gardent levé. Les hanbalites pointent chaque fois qu'Allah est nommé.",
+    "sources": [
+      {
+        "scholar": "Ibn Rushd",
+        "work": "Bidayat al-Mujtahid",
+        "ref": "1/138",
+        "url": "https://shamela.ws/book/21739/130"
+      },
+      {
+        "scholar": "Ibn Rushd",
+        "work": "Bidayat al-Mujtahid",
+        "ref": "1/139",
+        "url": "https://shamela.ws/book/21739/131"
+      },
+      {
+        "scholar": "Kuwaiti Ministry of Awqaf",
+        "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+        "ref": "27/100",
+        "url": "https://shamela.ws/book/11430/16806"
+      },
+      {
+        "scholar": "Kuwaiti Ministry of Awqaf",
+        "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+        "ref": "27/101",
+        "url": "https://shamela.ws/book/11430/16807"
+      },
+      {
+        "scholar": "al-Dubayyan",
+        "work": "al-Jami' fi Ahkam Sifat al-Salah",
+        "ref": "4/560",
+        "url": "https://shamela.ws/book/17680/2415"
+      },
+      {
+        "scholar": "al-Nawawi",
+        "work": "Minhaj al-Talibin",
+        "ref": "28",
+        "url": "https://shamela.ws/book/12096/28"
+      }
+    ],
     "verified": true
   },
   "salawat_ibrahimiyyah": {
     "title_en": "Salawat (Sending blessings upon the Prophet ﷺ)",
     "title_ar": "الصلاة الإبراهيمية",
     "title_fr": "La salât ibrâhîmiyya (les bénédictions sur le Prophète ﷺ)",
-    "when": "Recited in the final sitting of the prayer, after the Tashahhud.",
-    "when_ar": "تُقرأ في الجلسة الأخيرة من الصلاة، بعد التشهد.",
-    "when_fr": "Se récite lors de l'assise finale de la prière, après le tachahhoud.",
+    "when": "Said in the last sitting of the prayer, after the tashahhud.",
+    "when_ar": "تُقال في الجلسة الأخيرة من الصلاة، بعد التشهد.",
+    "when_fr": "Se dit lors de la dernière assise de la prière, après le tachahhoud.",
+    "instruction_en": "The companions asked the Prophet ﷺ how to send blessings upon him, and he taught them these words. There are other authentic wordings, such as the one in Sahih Bukhari 3369.",
+    "instruction_ar": "سأل الصحابة النبي ﷺ كيف يصلّون عليه، فعلّمهم هذه الألفاظ. وثبتت صيغ أخرى، كالتي في صحيح البخاري (3369).",
+    "instruction_fr": "Les compagnons ont demandé au Prophète ﷺ comment invoquer les bénédictions sur lui, et il leur a enseigné ces paroles. D'autres formules sont authentiques, comme celle d'al-Boukhârî 3369.",
     "recitation": {
-      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
       "transliteration": "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin, kama sallayta 'ala Ibrahima wa 'ala ali Ibrahima, innaka Hamidun Majid. Allahumma barik 'ala Muhammadin wa 'ala ali Muhammadin, kama barakta 'ala Ibrahima wa 'ala ali Ibrahima, innaka Hamidun Majid.",
       "translation": "O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim. You are indeed Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim. You are indeed Praiseworthy, Glorious.",
       "translation_fr": "Ô Allah, prie sur Mouhammad et sur la famille de Mouhammad, comme Tu as prié sur Ibrâhîm et sur la famille d'Ibrâhîm. Tu es certes Digne de louange et Glorieux. Ô Allah, bénis Mouhammad et la famille de Mouhammad, comme Tu as béni Ibrâhîm et la famille d'Ibrâhîm. Tu es certes Digne de louange et Glorieux.",
@@ -417,11 +697,11 @@
     "title_en": "Ending the Prayer (Tasleem)",
     "title_ar": "التسليم",
     "title_fr": "Clore la prière (taslîm)",
-    "instruction_en": "To end the prayer, turn your head to the right and say 'As-salamu alaykum wa rahmatullah', then turn your head to the left and say it again.",
-    "instruction_ar": "للخروج من الصلاة، التفت بوجهك إلى يمينك وقل: السلام عليكم ورحمة الله، ثم التفت إلى يسارك وقلها مرة أخرى.",
-    "instruction_fr": "Pour clore la prière, tourne la tête vers la droite et dis « As-salâmou 'alaykoum wa rahmatoullâh », puis tourne la tête vers la gauche et répète la même formule.",
+    "instruction_en": "To end the prayer, turn your head to the right and say 'As-salamu alaykum wa rahmatullah', then turn your head to the left and say it again. You may hear 'wa barakatuh' (and His blessings) added on the right, which is authentic too (Sunan Abu Dawud 997, graded sahih by al-Albani).",
+    "instruction_ar": "للخروج من الصلاة التفت بوجهك إلى يمينك وقل: السلام عليكم ورحمة الله، ثم التفت إلى يسارك وقلها مرة أخرى. وقد تسمع زيادة «وبركاته» في التسليمة الأولى، وهي ثابتة أيضًا (سنن أبي داود 997، وصححه الألباني).",
+    "instruction_fr": "Pour clore la prière, tourne la tête vers la droite et dis «\u00a0As-salâmou 'alaykoum wa rahmatoullâh\u00a0», puis tourne la tête vers la gauche et répète la même formule. Tu entendras peut-être ajouter «\u00a0wa barakâtouh\u00a0» (et Ses bénédictions) à droite\u00a0: c'est authentique aussi (Abou Dâwoud 997, jugé sahîh par al-Albânî).",
     "recitation": {
-      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "arabic": "السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
       "transliteration": "As-salamu 'alaykum wa rahmatullah",
       "translation": "Peace be upon you and the mercy of Allah",
       "translation_fr": "Que la paix et la miséricorde d'Allah soient sur vous.",
@@ -430,7 +710,8 @@
     "source": {
       "type": "hadith",
       "reference": "Sunan Abu Dawud 996",
-      "grade": "sahih"
+      "grade": "sahih",
+      "graded_by": "al-Albani"
     },
     "verified": true
   },
@@ -439,19 +720,41 @@
       "id": "salah-shart-1",
       "description": "The time for that prayer has entered.",
       "description_ar": "دخول وقت الصلاة.",
-      "description_fr": "Le temps de cette prière est entré.",
+      "description_fr": "L'heure de cette prière est arrivée.",
       "source": "Quran 4:103",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/102",
+          "url": "https://shamela.ws/book/11811/94"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-shart-2",
-      "description": "Being in a state of purity, with wudu or ghusl as required.",
+      "description": "Being in a state of purity, with wudu or ghusl as needed.",
       "description_ar": "الطهارة من الحدث الأصغر والأكبر.",
       "description_fr": "Être en état de pureté, par les ablutions ou le bain rituel selon le cas.",
       "source": "Quran 5:6",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/16",
+          "url": "https://shamela.ws/book/11811/10"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11820/55"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-shart-3",
@@ -459,17 +762,66 @@
       "description_ar": "طهارة البدن والثوب والمكان من النجاسة.",
       "description_fr": "Le corps, les vêtements et le lieu de prière exempts d'impureté.",
       "source": "Quran 74:4",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/111",
+          "url": "https://shamela.ws/book/11811/103"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/59",
+          "url": "https://shamela.ws/book/11430/16723"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-shart-4",
-      "description": "Covering the awrah: for men at least from the navel to the knees, for women the whole body except the face and hands.",
-      "description_ar": "ستر العورة: للرجل من السرة إلى الركبة على الأقل، وللمرأة جميع بدنها إلا الوجه والكفين.",
-      "description_fr": "Couvrir la 'awra : pour l'homme au minimum du nombril aux genoux, pour la femme tout le corps sauf le visage et les mains.",
+      "description": "Covering the awrah during the prayer: for men at least from the navel to the knees, for women the whole body except the face and hands.",
+      "description_ar": "ستر العورة في الصلاة: للرجل من السرة إلى الركبة على الأقل، وللمرأة جميع بدنها إلا الوجه والكفين.",
+      "description_fr": "Couvrir la 'awra pendant la prière\u00a0: pour l'homme au minimum du nombril aux genoux, pour la femme tout le corps sauf le visage et les mains.",
       "source": "Quran 7:31",
+      "note": "The Hanbalis leave out only the face, and the sounder Hanafi view leaves out the feet as well.",
+      "note_ar": "ويستثني الحنابلة الوجه وحده، والأصح عند الحنفية استثناء القدمين أيضًا.",
+      "note_fr": "Les hanbalites n'exceptent que le visage, et l'avis prépondérant des hanafites excepte aussi les pieds.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/110",
+          "url": "https://shamela.ws/book/11811/102"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/45",
+          "url": "https://shamela.ws/book/11820/55"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "30",
+          "url": "https://shamela.ws/book/11355/32"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "30",
+          "url": "https://shamela.ws/book/12096/31"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/129",
+          "url": "https://shamela.ws/book/622/682"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-shart-5",
@@ -477,8 +829,25 @@
       "description_ar": "استقبال القبلة.",
       "description_fr": "Se tourner vers la qibla.",
       "source": "Quran 2:144",
+      "note": "It falls away from someone who cannot do it, such as a patient who cannot turn or a person in danger.",
+      "note_ar": "ويسقط عمّن عجز عنه، كمريض لا يستطيع الاستدارة أو من اشتد خوفه.",
+      "note_fr": "Celui qui ne le peut pas en est dispensé, comme un malade incapable de se tourner ou une personne en danger.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/117",
+          "url": "https://shamela.ws/book/11811/109"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "24",
+          "url": "https://shamela.ws/book/12096/24"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-shart-6",
@@ -486,8 +855,37 @@
       "description_ar": "النية بالقلب.",
       "description_fr": "L'intention, formée dans le cœur.",
       "source": "Sahih Bukhari 1",
+      "note": "The Malikis and Shafi'is count it a pillar and not a condition. All agree that there is no prayer without it.",
+      "note_ar": "ويعدّها المالكية والشافعية ركنًا لا شرطًا، ولا صلاة بدونها عند الجميع.",
+      "note_fr": "Les malikites et les chaféites la comptent comme un pilier et non comme une condition. Tous s'accordent à dire qu'il n'y a pas de prière sans elle.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/118",
+          "url": "https://shamela.ws/book/11811/110"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "31",
+          "url": "https://shamela.ws/book/11355/35"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "25",
+          "url": "https://shamela.ws/book/12096/25"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/75",
+          "url": "https://shamela.ws/book/11430/16756"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "shurut_heading": "The conditions (shurut)",
@@ -500,8 +898,16 @@
       "description_ar": "القيام في الفريضة مع القدرة.",
       "description_fr": "Se tenir debout pour la prière obligatoire, si on en est capable.",
       "source": "Quran 2:238",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/126",
+          "url": "https://shamela.ws/book/11811/118"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-2",
@@ -509,8 +915,16 @@
       "description_ar": "تكبيرة الإحرام.",
       "description_fr": "Le takbîr d'ouverture, dire Allâhou akbar.",
       "source": "Sahih Bukhari 6251",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/127",
+          "url": "https://shamela.ws/book/11811/119"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-3",
@@ -518,11 +932,49 @@
       "description_ar": "قراءة الفاتحة في كل ركعة.",
       "description_fr": "Réciter la sourate Al-Fâtiha à chaque rak'a.",
       "source": "Sahih Bukhari 756",
+      "note": "For the Hanafis the pillar is to recite some of the Qur'an, and Al-Fatiha is a required duty (wajib). Behind an imam the schools differ. The Hanafis listen and do not recite, the Malikis recite only in the quiet prayers, the Shafi'is recite in every prayer, and for the Hanbalis the imam's recitation counts for those behind him.",
+      "note_ar": "الركن عند الحنفية قراءة شيء من القرآن، والفاتحة عندهم واجبة. واختلفوا في المأموم: فالحنفية ينصتون ولا يقرؤون، والمالكية يقرؤون في السرية دون الجهرية، والشافعية يقرؤونها في كل صلاة، والحنابلة يرون أن الإمام يتحملها عن المأموم.",
+      "note_fr": "Pour les hanafites, le pilier est de réciter une partie du Coran, et Al-Fâtiha est un devoir (wâjib). Derrière un imam, les écoles divergent. Les hanafites écoutent sans réciter, les malikites ne récitent que dans les prières à voix basse, les chaféites récitent dans chaque prière, et pour les hanbalites la récitation de l'imam suffit à ceux qui le suivent.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/128",
+          "url": "https://shamela.ws/book/11811/120"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/47",
+          "url": "https://shamela.ws/book/11820/58"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/56",
+          "url": "https://shamela.ws/book/11820/68"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "32",
+          "url": "https://shamela.ws/book/11355/38"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "26",
+          "url": "https://shamela.ws/book/12096/26"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/447",
+          "url": "https://shamela.ws/book/622/998"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "The schools differ on whether it is required in every rakah: al-Shafi'i and the best-known report from Malik require it, while Abu Hanifa requires some verses of the Qur'an in the first two rakahs (Ibn Rushd, Bidayat al-Mujtahid, Book of Prayer). Whether a person praying behind an imam recites it is a point the schools differ on. Ibn Rushd (Bidayat al-Mujtahid, the chapter on what the imam carries for the followers) reports that Malik has the follower recite in the quiet prayers and not the loud ones, Abu Hanifa not at all, al-Shafi'i in both (Al-Fatiha alone in the loud prayers), and Ahmad when the imam cannot be heard.",
-      "note_ar": "واختلفت المذاهب في وجوبها في كل ركعة: فالشافعي وأشهر الروايات عن مالك توجبها، وأبو حنيفة يوجب قراءة ما تيسر من القرآن في الركعتين الأوليين (ابن رشد، بداية المجتهد، كتاب الصلاة). في قراءة المأموم لها خلاف بين المذاهب. ونقل ابن رشد في بداية المجتهد (الفصل فيما يحمله الإمام عن المأمومين) أن مالكًا يرى أن المأموم يقرأ فيما أسرّ فيه الإمام ولا يقرأ فيما جهر، وأن أبا حنيفة يرى ألا يقرأ أصلًا، وأن الشافعي يرى أن يقرأ في الحالين لكنه في الجهرية يقرأ الفاتحة فقط، وأن أحمد يرى أن يقرأ إذا لم يسمع الإمام.",
-      "note_fr": "Les écoles divergent sur son caractère obligatoire à chaque rak'a : al-Châfi'î et la transmission la plus connue de Mâlik l'exigent, alors qu'Abou Hanîfa exige quelques versets du Coran dans les deux premières rak'ât (Ibn Rushd, Bidayat al-Mujtahid, Livre de la prière). Savoir si celui qui prie derrière l'imam la récite est un point sur lequel les écoles divergent. Ibn Rushd (Bidayat al-Mujtahid, chapitre sur ce que l'imam porte pour les suiveurs) rapporte que Mâlik fait réciter le suiveur dans les prières silencieuses et non dans les prières à voix haute, qu'Abou Hanîfa ne le fait pas réciter du tout, qu'al-Châfi'î le fait réciter dans les deux (Al-Fâtiha seule dans les prières à voix haute) et qu'Ahmad le fait réciter lorsqu'il n'entend pas l'imam."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-4",
@@ -530,20 +982,54 @@
       "description_ar": "الركوع.",
       "description_fr": "L'inclinaison (roukoû').",
       "source": "Quran 22:77",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/128",
+          "url": "https://shamela.ws/book/11811/120"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-5",
       "description": "Rising from bowing and standing upright.",
-      "description_ar": "الرفع من الركوع والاعتدال قائماً.",
+      "description_ar": "الرفع من الركوع والاعتدال قائمًا.",
       "description_fr": "Se relever de l'inclinaison et se tenir droit.",
       "source": "Sahih Bukhari 793",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Abu Hanifa does not hold standing upright after bowing obligatory, that al-Shafi'i does, and that Malik's companions differ on whether his school counts it a sunnah or an obligation.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن أبا حنيفة لا يرى الاعتدال من الركوع واجبًا، وأن الشافعي يراه واجبًا، وأن أصحاب مالك اختلفوا هل ظاهر مذهبه أنه سنة أو واجب.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte qu'Abou Hanîfa ne tient pas pour obligatoire le fait de se redresser après l'inclinaison, qu'al-Châfi'î le tient pour obligatoire et que les compagnons de Mâlik divergent pour savoir si son école y voit une sunna ou une obligation.",
+      "note": "Abu Hanifa did not count this among the pillars, nor sitting between the two prostrations, nor stillness in bowing and prostrating. In his school each of these is a sunnah or a required duty (wajib). The Malikis require rising and differ on standing fully straight.",
+      "note_ar": "لم يعدّ أبو حنيفة هذا من الأركان، ولا الجلوس بين السجدتين، ولا الطمأنينة في الركوع والسجود، وهي في مذهبه سنة أو واجبة. والرفع ركن عند المالكية، واختلفوا في الاعتدال.",
+      "note_fr": "Abou Hanîfa ne comptait pas cet acte parmi les piliers, ni l'assise entre les deux prosternations, ni l'immobilité dans l'inclinaison et la prosternation. Dans son école, chacun d'eux est une sunna ou un devoir (wâjib). Les malikites exigent de se relever et divergent sur le fait de se redresser complètement.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/128",
+          "url": "https://shamela.ws/book/11811/120"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/51",
+          "url": "https://shamela.ws/book/11820/62"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "32",
+          "url": "https://shamela.ws/book/11355/36"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/79",
+          "url": "https://shamela.ws/book/11430/16763"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-6",
@@ -551,11 +1037,43 @@
       "description_ar": "السجود على الأعضاء السبعة.",
       "description_fr": "Se prosterner sur les sept membres.",
       "source": "Sahih Bukhari 812",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports agreement that prostration is on seven limbs and a difference over whether the prayer is invalid if one is missed: one group says it is not, because the word prostration names the face only, and another says it is. On the face, Malik accepts the forehead without the nose but not the nose without the forehead, Abu Hanifa accepts either, and al-Shafi'i requires both.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) اتفاق العلماء على أن السجود يكون على سبعة أعضاء، واختلافهم فيمن نقص عضوًا منها: فقال قوم لا تبطل صلاته لأن اسم السجود إنما يتناول الوجه فقط، وقال قوم تبطل. وفي الوجه قال مالك: يجوز السجود على الجبهة دون الأنف ولا يجوز على الأنف دون الجبهة، وقال أبو حنيفة: يجوز على أيهما، وقال الشافعي: لا يجوز إلا عليهما معًا.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte l'accord des savants sur le fait que la prosternation se fait sur sept membres, et une divergence sur la validité de la prière si l'un d'eux manque : un groupe dit qu'elle reste valable parce que le mot prosternation ne désigne que le visage, un autre dit qu'elle est nulle. Pour le visage, Mâlik admet le front sans le nez mais non le nez sans le front, Abou Hanîfa admet l'un ou l'autre et al-Châfi'î exige les deux.",
+      "note": "The schools prostrate on all of these and differ on what the prayer cannot do without. The Hanbalis say every one of them, the nose included. The Shafi'is say part of each. For the Hanafis and Malikis the pillar is the forehead, and the hands and knees are a sunnah.",
+      "note_ar": "يسجد الجميع على هذه الأعضاء، واختلفوا فيما لا تصح الصلاة بدونه: فالحنابلة يوجبونها كلها ومعها الأنف، والشافعية يوجبون جزءًا من كل منها، والركن عند الحنفية والمالكية الجبهة، ووضع اليدين والركبتين سنة.",
+      "note_fr": "Toutes les écoles se prosternent sur l'ensemble de ces membres et divergent sur ce dont la prière ne peut se passer. Les hanbalites disent tous, le nez compris. Les chaféites disent une partie de chacun. Pour les hanafites et les malikites, le pilier est le front, et les mains et les genoux sont une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/129",
+          "url": "https://shamela.ws/book/11811/121"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/51",
+          "url": "https://shamela.ws/book/11820/62"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "32",
+          "url": "https://shamela.ws/book/11355/36"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "27",
+          "url": "https://shamela.ws/book/12096/27"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/68",
+          "url": "https://shamela.ws/book/11430/16741"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-7",
@@ -563,8 +1081,25 @@
       "description_ar": "الرفع من السجود والجلوس بين السجدتين.",
       "description_fr": "Se relever de la prosternation et s'asseoir entre les deux prosternations.",
       "source": "Sahih Bukhari 793",
+      "note": "For Abu Hanifa this sitting is not a pillar, as with standing straight after bowing.",
+      "note_ar": "وليس هذا الجلوس ركنًا عند أبي حنيفة، كما تقدم في الاعتدال من الركوع.",
+      "note_fr": "Pour Abou Hanîfa, cette assise n'est pas un pilier, comme le redressement après l'inclinaison.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/129",
+          "url": "https://shamela.ws/book/11811/121"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/51",
+          "url": "https://shamela.ws/book/11820/62"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-8",
@@ -572,8 +1107,31 @@
       "description_ar": "الطمأنينة في كل ركن من هذه الأركان.",
       "description_fr": "L'immobilité (touma'nîna) dans chacune de ces positions.",
       "source": "Sahih Bukhari 793",
+      "note": "For Abu Hanifa it is not a pillar. The sounder view in his school makes it a required duty (wajib) in bowing and prostrating.",
+      "note_ar": "وليست ركنًا عند أبي حنيفة، والأصح في مذهبه أنها واجبة في الركوع والسجود.",
+      "note_fr": "Pour Abou Hanîfa, ce n'est pas un pilier. L'avis prépondérant de son école en fait un devoir (wâjib) dans l'inclinaison et la prosternation.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/130",
+          "url": "https://shamela.ws/book/11811/122"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/51",
+          "url": "https://shamela.ws/book/11820/62"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/79",
+          "url": "https://shamela.ws/book/11430/16763"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-9",
@@ -581,23 +1139,69 @@
       "description_ar": "التشهد الأخير والجلوس له.",
       "description_fr": "Le tachahhoud final, et l'assise qu'il requiert.",
       "source": "Sahih Bukhari 831",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that most scholars hold the final sitting obligatory and a minority do not. On the words of the tashahhud, he reports that Malik and a group of scholars do not hold them obligatory, while al-Shafi'i, Ahmad and Dawud do.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن جمهور العلماء على أن الجلوس الأخير فرض وأن قومًا لا يرونه فرضًا. وفي ألفاظ التشهد: ذهب مالك وجماعة إلى أنه ليس بواجب، وقال بوجوبه الشافعي وأحمد وداود.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que la plupart des savants tiennent la dernière position assise pour obligatoire et qu'un groupe ne la tient pas pour telle. Sur les paroles du tachahhoud, Mâlik et un groupe de savants ne les tiennent pas pour obligatoires, alors qu'al-Châfi'î, Ahmad et Dawud les tiennent pour obligatoires.",
+      "note": "For the Hanafis the sitting is a pillar and the words are a required duty (wajib). For the Malikis the words are a sunnah, and only the moment of sitting for the salam is a pillar.",
+      "note_ar": "الجلوس ركن عند الحنفية والتشهد نفسه واجب. والتشهد سنة عند المالكية، والركن عندهم الجلوس بقدر السلام فقط.",
+      "note_fr": "Pour les hanafites, l'assise est un pilier et les paroles sont un devoir (wâjib). Pour les malikites, les paroles sont une sunna, et seul le moment d'assise où l'on dit le salâm est un pilier.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/130",
+          "url": "https://shamela.ws/book/11811/122"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/47",
+          "url": "https://shamela.ws/book/11820/58"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/69",
+          "url": "https://shamela.ws/book/11430/16744"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/70",
+          "url": "https://shamela.ws/book/11430/16745"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-10",
-      "description": "Sending blessings upon the Prophet in the final sitting.",
-      "description_ar": "الصلاة على النبي صلى الله عليه وسلم في التشهد الأخير.",
-      "description_fr": "Invoquer les bénédictions sur le Prophète lors de l'assise finale.",
+      "description": "Sending blessings upon the Prophet ﷺ in the final sitting.",
+      "description_ar": "الصلاة على النبي ﷺ في التشهد الأخير.",
+      "description_fr": "Invoquer les bénédictions sur le Prophète ﷺ lors de l'assise finale.",
       "source": "Sahih Bukhari 3370",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that al-Shafi'i made sending blessings on the Prophet ﷺ obligatory in the tashahhud, citing Qur'an 33:56.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن الشافعي أوجب الصلاة على النبي ﷺ في التشهد، مستدلًّا بآية سورة الأحزاب (33: 56).",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte qu'al-Châfi'î a rendu obligatoire la prière sur le Prophète ﷺ dans le tachahhoud, en invoquant le Coran 33:56.",
+      "note": "A pillar for the Shafi'is and Hanbalis. For the Hanafis and Malikis it is a sunnah.",
+      "note_ar": "وهي ركن عند الشافعية والحنابلة، وسنة عند الحنفية والمالكية.",
+      "note_fr": "Un pilier pour les chaféites et les hanbalites. Pour les hanafites et les malikites, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/130",
+          "url": "https://shamela.ws/book/11811/122"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/70",
+          "url": "https://shamela.ws/book/11430/16745"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/97",
+          "url": "https://shamela.ws/book/11430/16800"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-11",
@@ -605,11 +1209,37 @@
       "description_ar": "التسليم.",
       "description_fr": "Le taslîm final.",
       "source": "Sunan Abu Dawud 61",
+      "note": "For the Hanafis it is a required duty (wajib) and not a pillar. One tasleem is enough for the Malikis and Shafi'is, and for the Hanbalis both are a pillar.",
+      "note_ar": "وهو واجب عند الحنفية لا ركن. وتكفي تسليمة واحدة عند المالكية والشافعية، والتسليمتان ركن عند الحنابلة.",
+      "note_fr": "Pour les hanafites, c'est un devoir (wâjib) et non un pilier. Un seul taslîm suffit pour les malikites et les chaféites\u00a0; pour les hanbalites, les deux sont un pilier.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/131",
+          "url": "https://shamela.ws/book/11811/123"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/54",
+          "url": "https://shamela.ws/book/11820/65"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/453",
+          "url": "https://shamela.ws/book/622/1004"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/101",
+          "url": "https://shamela.ws/book/11430/16808"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that most scholars hold the tasleem obligatory and Abu Hanifa does not. Among those who require it, some say one tasleem and some say two, and Malik chose two for the follower and one for the imam.",
-      "note_ar": "نقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن جمهور العلماء قالوا بوجوب التسليم وأن أبا حنيفة قال ليس بواجب. والذين أوجبوه منهم من قال تسليمة واحدة ومنهم من قال تسليمتان، واختار مالك تسليمتين للمأموم وواحدة للإمام.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que la plupart des savants tiennent le taslîm pour obligatoire et qu'Abou Hanîfa ne le tient pas pour tel. Parmi ceux qui l'exigent, certains disent un seul taslîm et d'autres deux, et Mâlik a retenu deux pour celui qui prie derrière l'imam et un pour l'imam."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-rukn-12",
@@ -617,8 +1247,22 @@
       "description_ar": "ترتيب الأركان.",
       "description_fr": "Accomplir les piliers dans leur ordre.",
       "source": "Sahih Bukhari 793",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/130",
+          "url": "https://shamela.ws/book/11811/122"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "29",
+          "url": "https://shamela.ws/book/12096/29"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "arkan_heading": "The pillars (arkan)",
@@ -631,8 +1275,31 @@
       "description_ar": "التكبيرات غير تكبيرة الإحرام.",
       "description_fr": "Tous les takbîrs autres que le takbîr d'ouverture.",
       "source": "Sahih Bukhari 789",
+      "note": "A sunnah for the Hanafis, Malikis and Shafi'is.",
+      "note_ar": "وهي سنة عند الحنفية والمالكية والشافعية.",
+      "note_fr": "Une sunna pour les hanafites, les malikites et les chaféites.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/11811/124"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/454",
+          "url": "https://shamela.ws/book/622/1005"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/92",
+          "url": "https://shamela.ws/book/11430/16789"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-2",
@@ -640,8 +1307,31 @@
       "description_ar": "قول سمع الله لمن حمده عند الرفع من الركوع.",
       "description_fr": "Dire sami'a Allâhou liman hamidah en se relevant de l'inclinaison.",
       "source": "Sahih Bukhari 789",
+      "note": "A sunnah for the Hanafis, Malikis and Shafi'is. Someone praying behind an imam says only rabbana wa lakal-hamd. The Shafi'is say both.",
+      "note_ar": "وهو سنة عند الحنفية والمالكية والشافعية. ومن صلى خلف إمام قال «ربنا ولك الحمد» فقط، ويجمع الشافعية بينهما.",
+      "note_fr": "Une sunna pour les hanafites, les malikites et les chaféites. Celui qui prie derrière un imam dit seulement rabbanâ wa laka l-hamd. Les chaféites disent les deux.",
+      "sources": [
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/92",
+          "url": "https://shamela.ws/book/11430/16790"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/93",
+          "url": "https://shamela.ws/book/11430/16791"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-3",
@@ -649,41 +1339,139 @@
       "description_ar": "قول ربنا ولك الحمد بعد الاعتدال.",
       "description_fr": "Dire rabbanâ wa laka l-hamd une fois debout.",
       "source": "Sahih Bukhari 789",
+      "note": "A sunnah for the Hanafis, Malikis and Shafi'is.",
+      "note_ar": "وهو سنة عند الحنفية والمالكية والشافعية.",
+      "note_fr": "Une sunna pour les hanafites, les malikites et les chaféites.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/11811/124"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/92",
+          "url": "https://shamela.ws/book/11430/16790"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-4",
       "description": "Saying subhana rabbiyal-azim once in bowing.",
-      "description_ar": "قول سبحان ربي العظيم في الركوع.",
-      "description_fr": "Dire soubhâna rabbiya l-'azîm dans l'inclinaison.",
+      "description_ar": "قول «سبحان ربي العظيم» مرة في الركوع.",
+      "description_fr": "Dire une fois soubhâna rabbiya l-'azîm dans l'inclinaison.",
       "source": "Sahih Muslim 772",
+      "note": "Once is the duty and three times is better. For the other three schools it is a sunnah.",
+      "note_ar": "الواجب مرة، والثلاث أفضل. وهو سنة عند المذاهب الثلاثة الأخرى.",
+      "note_fr": "Une fois est le devoir, trois fois est mieux. Pour les trois autres écoles, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/52",
+          "url": "https://shamela.ws/book/11820/63"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/39"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "27",
+          "url": "https://shamela.ws/book/12096/27"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "Malik held there is no fixed saying in bowing and prostration, while al-Shafi'i, Abu Hanifa, Ahmad and others say it three times, following the report of Uqba ibn Amir (Ibn Rushd, Bidayat al-Mujtahid, Book of Prayer). The narration cited here gives the words and no count.",
-      "note_ar": "قال مالك ليس في الركوع والسجود قول محدود، وقال الشافعي وأبو حنيفة وأحمد وغيرهم بالتسبيح ثلاثًا اتباعًا لحديث عقبة بن عامر (ابن رشد، بداية المجتهد، كتاب الصلاة). والحديث المذكور هنا يذكر الألفاظ ولا يذكر العدد.",
-      "note_fr": "Mâlik n'y voyait pas de formule fixe dans l'inclinaison et la prosternation, alors qu'al-Châfi'î, Abou Hanîfa, Ahmad et d'autres la disent trois fois, suivant le récit de 'Oqba ibn 'Âmir (Ibn Rushd, Bidayat al-Mujtahid, Livre de la prière). Le hadith cité ici donne les paroles et n'indique pas de nombre."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-5",
       "description": "Saying subhana rabbiyal-a'la once in prostration.",
-      "description_ar": "قول سبحان ربي الأعلى في السجود.",
-      "description_fr": "Dire soubhâna rabbiya l-a'lâ dans la prosternation.",
+      "description_ar": "قول «سبحان ربي الأعلى» مرة في السجود.",
+      "description_fr": "Dire une fois soubhâna rabbiya l-a'lâ dans la prosternation.",
       "source": "Sahih Muslim 772",
+      "note": "Once is the duty and three times is better. For the other three schools it is a sunnah.",
+      "note_ar": "الواجب مرة، والثلاث أفضل. وهو سنة عند المذاهب الثلاثة الأخرى.",
+      "note_fr": "Une fois est le devoir, trois fois est mieux. Pour les trois autres écoles, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/11811/124"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/52",
+          "url": "https://shamela.ws/book/11820/63"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/39"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "28",
+          "url": "https://shamela.ws/book/12096/28"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "Malik held there is no fixed saying in bowing and prostration, while al-Shafi'i, Abu Hanifa, Ahmad and others say it three times, following the report of Uqba ibn Amir (Ibn Rushd, Bidayat al-Mujtahid, Book of Prayer). The narration cited here gives the words and no count.",
-      "note_ar": "قال مالك ليس في الركوع والسجود قول محدود، وقال الشافعي وأبو حنيفة وأحمد وغيرهم بالتسبيح ثلاثًا اتباعًا لحديث عقبة بن عامر (ابن رشد، بداية المجتهد، كتاب الصلاة). والحديث المذكور هنا يذكر الألفاظ ولا يذكر العدد.",
-      "note_fr": "Mâlik n'y voyait pas de formule fixe dans l'inclinaison et la prosternation, alors qu'al-Châfi'î, Abou Hanîfa, Ahmad et d'autres la disent trois fois, suivant le récit de 'Oqba ibn 'Âmir (Ibn Rushd, Bidayat al-Mujtahid, Livre de la prière). Le hadith cité ici donne les paroles et n'indique pas de nombre."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-6",
-      "description": "Asking forgiveness between the two prostrations.",
-      "description_ar": "قول رب اغفر لي بين السجدتين.",
-      "description_fr": "Demander pardon entre les deux prosternations.",
+      "description": "Saying rabbighfir li (my Lord, forgive me) once between the two prostrations.",
+      "description_ar": "قول «رب اغفر لي» مرة بين السجدتين.",
+      "description_fr": "Dire une fois rabbi ghfir lî (mon Seigneur, pardonne-moi) entre les deux prosternations.",
       "source": "Sunan Abu Dawud 874",
+      "note": "Once is the duty and three times is better. For the other three schools it is a sunnah.",
+      "note_ar": "الواجب مرة، والثلاث أفضل. وهو سنة عند المذاهب الثلاثة الأخرى.",
+      "note_fr": "Une fois est le devoir, trois fois est mieux. Pour les trois autres écoles, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/132",
+          "url": "https://shamela.ws/book/11811/124"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/455",
+          "url": "https://shamela.ws/book/622/1006"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "4/39",
+          "url": "https://shamela.ws/book/11430/2075"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-wajib-7",
@@ -691,25 +1479,62 @@
       "description_ar": "التشهد الأول والجلوس له.",
       "description_fr": "Le premier tachahhoud, et l'assise qu'il requiert.",
       "source": "Sahih Bukhari 829",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that most scholars hold the middle sitting a sunnah and not an obligation, and that a group holds it obligatory. The Hanafis count the first sitting, for the length of the tashahhud, among the wajib acts (al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya, vol. 27, p. 79).",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن أكثر العلماء على أن الجلسة الوسطى سنة وليست فرضًا، وأن قومًا قالوا إنها فرض. وعند الحنفية يجب القعود الأول بقدر التشهد (الموسوعة الفقهية الكويتية، ج 27، ص 79).",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que la plupart des savants tiennent la position assise intermédiaire pour une sunna et non pour une obligation, et qu'un groupe la tient pour obligatoire. Les hanafites tiennent la première position assise, pour la durée du tachahhoud, pour wâjib (Encyclopédie juridique koweïtienne, vol. 27, p. 79).",
+      "note": "A required duty for the Hanafis as well. For the Malikis and Shafi'is it is a sunnah.",
+      "note_ar": "وهو واجب عند الحنفية أيضًا، وسنة عند المالكية والشافعية.",
+      "note_fr": "Un devoir pour les hanafites aussi. Pour les malikites et les chaféites, c'est une sunna.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/133",
+          "url": "https://shamela.ws/book/11811/125"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/97",
+          "url": "https://shamela.ws/book/11430/16799"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
-  "wajibat_heading": "The required duties (wajibat)",
-  "wajibat_heading_ar": "واجبات الصلاة",
-  "wajibat_heading_fr": "Les devoirs requis (wâjibât)",
+  "wajibat_heading": "The required duties (wajibat) in the Hanbali school",
+  "wajibat_heading_ar": "واجبات الصلاة عند الحنابلة",
+  "wajibat_heading_fr": "Les devoirs requis (wâjibât) chez les hanbalites",
   "sunan": [
     {
       "id": "salah-sunnah-1",
       "description": "The opening supplication after the first takbir.",
-      "description_ar": "دعاء الاستفتاح.",
+      "description_ar": "دعاء الاستفتاح بعد تكبيرة الإحرام.",
       "description_fr": "L'invocation d'ouverture après le premier takbîr.",
       "source": "Sahih Bukhari 744",
+      "note": "The Malikis do not say it in the obligatory prayer.",
+      "note_ar": "ولا يقوله المالكية في الفريضة.",
+      "note_fr": "Les malikites ne la disent pas dans la prière obligatoire.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/133",
+          "url": "https://shamela.ws/book/11811/125"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/40"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/88",
+          "url": "https://shamela.ws/book/11430/16782"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-2",
@@ -717,20 +1542,63 @@
       "description_ar": "الاستعاذة قبل القراءة.",
       "description_fr": "Chercher refuge contre Satan avant la récitation.",
       "source": "Quran 16:98",
+      "note": "The Malikis do not say it in the obligatory prayer.",
+      "note_ar": "ولا يقولها المالكية في الفريضة.",
+      "note_fr": "Les malikites ne le font pas dans la prière obligatoire.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/133",
+          "url": "https://shamela.ws/book/11811/125"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/89",
+          "url": "https://shamela.ws/book/11430/16783"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-3",
       "description": "Reciting an additional surah after Al-Fatiha in the first two rakaat.",
       "description_ar": "قراءة سورة بعد الفاتحة في الركعتين الأوليين.",
-      "description_fr": "Réciter une sourate après Al-Fâtiha dans les deux premières rak'ât.",
+      "description_fr": "Réciter une autre sourate après Al-Fâtiha dans les deux premières rak'ât.",
       "source": "Sahih Bukhari 776",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Malik chooses a surah after Al-Fatiha in the first two rakahs only, while al-Shafi'i chooses one in all four rakahs of the noon prayer, with a longer one in the first two.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن مالكًا اختار قراءة سورة بعد الفاتحة في الركعتين الأوليين فقط، وأن الشافعي اختار قراءتها في الركعات الأربع من الظهر مع تطويل السورة في الأوليين.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que Mâlik retient une sourate après Al-Fâtiha dans les deux premières rak'ât seulement, alors qu'al-Châfi'î en retient une dans les quatre rak'ât de la prière de Dhouhr, plus longue dans les deux premières.",
+      "note": "For the Hanafis it is a required duty (wajib). In the third and fourth rakah Al-Fatiha is recited alone.",
+      "note_ar": "وهي واجبة عند الحنفية. ويُقتصر على الفاتحة في الركعتين الثالثة والرابعة.",
+      "note_fr": "Pour les hanafites, c'est un devoir (wâjib). Dans la troisième et la quatrième rak'a, on récite Al-Fâtiha seule.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/138",
+          "url": "https://shamela.ws/book/11811/130"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/47",
+          "url": "https://shamela.ws/book/11820/58"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/53",
+          "url": "https://shamela.ws/book/11820/64"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/90",
+          "url": "https://shamela.ws/book/11430/16786"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-4",
@@ -738,11 +1606,37 @@
       "description_ar": "رفع اليدين عند تكبيرة الإحرام وعند الركوع وعند الرفع منه.",
       "description_fr": "Lever les mains au takbîr d'ouverture, à l'inclinaison et en se relevant.",
       "source": "Sahih Bukhari 735",
+      "note": "The Shafi'is and Hanbalis raise them in all three places. The Hanafis, and the Malikis in their best-known view, raise them only at the opening takbir. You may see both at the mosque.",
+      "note_ar": "يرفعهما الشافعية والحنابلة في المواضع الثلاثة. ولا يرفعهما الحنفية، وكذا المالكية في المشهور، إلا عند تكبيرة الإحرام. وقد ترى الأمرين في المسجد.",
+      "note_fr": "Les chaféites et les hanbalites les lèvent à ces trois moments. Les hanafites, et les malikites dans leur avis le plus connu, ne les lèvent qu'au takbîr d'ouverture. Tu verras peut-être les deux à la mosquée.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/134",
+          "url": "https://shamela.ws/book/11811/126"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/52",
+          "url": "https://shamela.ws/book/11820/63"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "32",
+          "url": "https://shamela.ws/book/11355/38"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/95",
+          "url": "https://shamela.ws/book/11430/16795"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Abu Hanifa, al-Thawri and one report from Malik (through Ibn al-Qasim) raise the hands only at the opening takbir, while al-Shafi'i, Ahmad and others raise them at the opening, at bowing and on rising. Most hold raising the hands a sunnah, and Dawud holds it required.",
-      "note_ar": "نقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن أبا حنيفة والثوري، وهو رواية ابن القاسم عن مالك، لا يرفعون اليدين إلا عند تكبيرة الإحرام، وأن الشافعي وأحمد وغيرهما يرفعون عند الإحرام وعند الركوع وعند الرفع منه. والجمهور على أن الرفع سنة، وداود يراه فرضًا.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte qu'Abou Hanîfa, al-Thawrî et une transmission de Mâlik (par Ibn al-Qâsim) ne lèvent les mains qu'au takbîr d'ouverture, alors qu'al-Châfi'î, Ahmad et d'autres les lèvent à l'ouverture, à l'inclinaison et au redressement. La plupart y voient une sunna, et Dâwoud l'estime obligatoire."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-5",
@@ -750,11 +1644,43 @@
       "description_ar": "وضع اليد اليمنى على ذراع اليسرى.",
       "description_fr": "Poser la main droite sur l'avant-bras gauche.",
       "source": "Sahih Bukhari 740",
+      "note": "Where the hands rest differs. The Hanafis and Hanbalis place them below the navel and the Shafi'is between the chest and the navel. You will also see them placed on the chest, which Salih al-Fawzan mentions as well. In the obligatory prayer the Malikis let their arms hang.",
+      "note_ar": "واختلفوا في موضعهما: تحت السرة عند الحنفية والحنابلة، وبين الصدر والسرة عند الشافعية. وسترى من يضعهما على الصدر، وقد ذكره صالح الفوزان أيضًا. ويرسل المالكية أيديهم في الفريضة.",
+      "note_fr": "L'endroit où reposent les mains varie. Les hanafites et les hanbalites les placent sous le nombril, les chaféites entre la poitrine et le nombril. Tu verras aussi des gens les placer sur la poitrine, ce que mentionne également Sâlih al-Fawzân. Dans la prière obligatoire, les malikites laissent les bras le long du corps.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/134",
+          "url": "https://shamela.ws/book/11811/126"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/49",
+          "url": "https://shamela.ws/book/11820/60"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "33",
+          "url": "https://shamela.ws/book/11355/39"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "30",
+          "url": "https://shamela.ws/book/12096/30"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/457",
+          "url": "https://shamela.ws/book/622/1008"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "The narration says the forearm and does not mention the chest or the navel. The schools differ on where the hands rest (al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya, vol. 38, p. 369). Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Malik disliked folding the hands in the obligatory prayer and allowed it in the voluntary prayer, while the majority hold it a sunnah.",
-      "note_ar": "ذكر الحديث الذراع ولم يذكر الصدر ولا السرة. واختلفت المذاهب في موضع اليدين (الموسوعة الفقهية الكويتية، ج 38، ص 369). ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن مالكًا كره القبض في الفريضة وأجازه في النافلة، وأن الجمهور يرونه سنة.",
-      "note_fr": "Le hadith parle de l'avant-bras et ne mentionne ni la poitrine ni le nombril. Les écoles divergent sur l'endroit où reposent les mains (Encyclopédie juridique koweïtienne, vol. 38, p. 369). Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que Mâlik désapprouvait de croiser les mains dans la prière obligatoire et l'admettait dans la prière surérogatoire, alors que la majorité y voit une sunna."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-6",
@@ -762,32 +1688,113 @@
       "description_ar": "خفض البصر وترك رفعه إلى السماء.",
       "description_fr": "Baisser le regard et ne pas le lever vers le ciel.",
       "source": "Sunan an-Nasa'i 1194",
+      "note": "Most scholars look at the place of prostration. The Malikis look straight ahead, toward the qibla.",
+      "note_ar": "ينظر أكثر العلماء إلى موضع السجود، وينظر المالكية أمامهم إلى جهة القبلة.",
+      "note_fr": "La plupart des savants regardent l'endroit de la prosternation. Les malikites regardent droit devant eux, vers la qibla.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/134",
+          "url": "https://shamela.ws/book/11811/126"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "36/234",
+          "url": "https://shamela.ws/book/11430/23275"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "36/235",
+          "url": "https://shamela.ws/book/11430/23277"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/105",
+          "url": "https://shamela.ws/book/11430/16816"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-7",
-      "description": "Saying ameen aloud after Al-Fatiha in the audible prayers.",
-      "description_ar": "التأمين بعد الفاتحة في الصلاة الجهرية.",
-      "description_fr": "Dire âmîn à voix haute après Al-Fâtiha dans les prières à voix haute.",
+      "description": "Saying ameen after Al-Fatiha.",
+      "description_ar": "التأمين بعد الفاتحة.",
+      "description_fr": "Dire âmîn après Al-Fâtiha.",
       "source": "Sahih Bukhari 782",
+      "note": "The Shafi'is and Hanbalis say it aloud in the prayers recited aloud. The Hanafis and Malikis say it quietly.",
+      "note_ar": "يجهر به الشافعية والحنابلة في الصلاة الجهرية، ويُسرّ به الحنفية والمالكية.",
+      "note_fr": "Les chaféites et les hanbalites le disent à voix haute dans les prières à voix haute. Les hanafites et les malikites le disent à voix basse.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/133",
+          "url": "https://shamela.ws/book/11811/125"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/50",
+          "url": "https://shamela.ws/book/11820/61"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/91",
+          "url": "https://shamela.ws/book/11430/16788"
+        },
+        {
+          "scholar": "Ibn Rajab",
+          "work": "Fath al-Bari",
+          "ref": "7/96",
+          "url": "https://shamela.ws/book/137/3286"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true,
-      "note": "The narration says to say Ameen when the imam says the last words of Al-Fatiha and does not state the volume. Ibn Rajab (Fath al-Bari, the chapter on the imam saying ameen aloud) reports three views on saying it aloud: the imam and the follower aloud (Ata, al-Awza'i, al-Shafi'i, Ahmad, Ishaq and most hadith scholars), both quietly (al-Hasan, al-Nakha'i, al-Thawri, Malik, Abu Hanifa and his companions), and the imam aloud with the follower quiet, which is a view of al-Shafi'i.",
-      "note_ar": "ذكر الحديث أن يقول المأموم آمين إذا قال الإمام آخر الفاتحة ولم يذكر الجهر ولا الإخفاء. ونقل ابن رجب في فتح الباري (باب جهر الإمام بالتأمين) ثلاثة أقوال في الجهر: يجهر بها الإمام ومن خلفه، وهو قول عطاء والأوزاعي والشافعي وأحمد وإسحاق وعامة أهل الحديث؛ ويخفيها الإمام ومن خلفه، وهو قول الحسن والنخعي والثوري ومالك وأبي حنيفة وأصحابه؛ ويخفيها المأموم ويجهر بها الإمام، وهو قول للشافعي.",
-      "note_fr": "Le hadith dit de dire Âmîn lorsque l'imam prononce la fin d'Al-Fâtiha et ne précise pas le volume. Ibn Rajab (Fath al-Bârî, chapitre sur l'imam qui dit âmîn à voix haute) rapporte trois avis : l'imam et celui qui prie derrière lui à voix haute ('Atâ', al-Awzâ'î, al-Châfi'î, Ahmad, Ishâq et la plupart des gens du hadith), tous deux à voix basse (al-Hasan, al-Nakha'î, al-Thawrî, Mâlik, Abou Hanîfa et ses compagnons), et l'imam à voix haute avec celui qui prie derrière lui à voix basse, un avis d'al-Châfi'î."
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-8",
       "description": "Raising the index finger during the tashahhud.",
       "description_ar": "الإشارة بالسبابة في التشهد.",
       "description_fr": "Lever l'index pendant le tachahhoud.",
-      "source": "Sahih Muslim 580",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports agreement that resting the hands on the knees and pointing with the finger is an approved way of sitting in prayer, and a difference over moving the finger. He adds that the established report says only that the Prophet ﷺ pointed.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) اتفاق العلماء على أن وضع الكفين على الركبتين والإشارة بالإصبع من هيئات الجلوس المستحسنة في الصلاة، واختلافهم في تحريك الأصابع، وقال إن الثابت أنه كان يشير فقط.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte que les savants s'accordent à tenir pour une manière de s'asseoir agréée dans la prière le fait de poser les mains sur les genoux et de désigner du doigt, et qu'ils divergent sur le mouvement du doigt ; il ajoute que le récit établi dit seulement que le Prophète ﷺ désignait.",
+      "source": "Sahih Muslim 580b",
+      "note": "The schools agree on pointing and differ on how. The Malikis keep moving the finger from side to side. The Hanafis raise it at 'la ilaha' and lower it at 'illallah'. The Shafi'is raise it at 'illallah' and keep it raised. The Hanbalis point each time Allah is named.",
+      "note_ar": "اتفقوا على الإشارة واختلفوا في صفتها: فالمالكية يحركون الإصبع يمينًا وشمالًا، والحنفية يرفعونها عند «لا إله» ويضعونها عند «إلا الله»، والشافعية يرفعونها عند «إلا الله» ويبقونها مرفوعة، والحنابلة يشيرون بها كلما ذُكر اسم الله.",
+      "note_fr": "Les écoles s'accordent sur le fait de pointer le doigt et divergent sur la manière. Les malikites le remuent de droite à gauche sans s'arrêter. Les hanafites le lèvent à «\u00a0lâ ilâha\u00a0» et l'abaissent à «\u00a0illa llâh\u00a0». Les chaféites le lèvent à «\u00a0illa llâh\u00a0» et le gardent levé. Les hanbalites pointent chaque fois qu'Allah est nommé.",
+      "sources": [
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/100",
+          "url": "https://shamela.ws/book/11430/16806"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/101",
+          "url": "https://shamela.ws/book/11430/16807"
+        },
+        {
+          "scholar": "al-Dubayyan",
+          "work": "al-Jami' fi Ahkam Sifat al-Salah",
+          "ref": "4/560",
+          "url": "https://shamela.ws/book/17680/2415"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "28",
+          "url": "https://shamela.ws/book/12096/28"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-sunnah-9",
@@ -795,55 +1802,152 @@
       "description_ar": "الإكثار من الدعاء في السجود.",
       "description_fr": "Faire des invocations personnelles pendant la prosternation.",
       "source": "Sahih Muslim 482",
-      "note": "Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) reports that Abu Hanifa does not allow supplication in the prayer in words other than the Qur'an's, while Malik and al-Shafi'i allow it.",
-      "note_ar": "ونقل ابن رشد في بداية المجتهد (كتاب الصلاة) أن أبا حنيفة لا يجيز الدعاء في الصلاة بغير ألفاظ القرآن، وأن مالكًا والشافعي يجيزان ذلك.",
-      "note_fr": "Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) rapporte qu'Abou Hanîfa n'admet pas l'invocation dans la prière avec d'autres mots que ceux du Coran, alors que Mâlik et al-Châfi'î l'admettent.",
+      "note": "The Hanafis keep to supplications from the Qur'an and the Sunnah in the prayer and do not use everyday speech.",
+      "note_ar": "ويقتصر الحنفية في الصلاة على أدعية القرآن والسنة، ولا يدعون بما يشبه كلام الناس.",
+      "note_fr": "Les hanafites s'en tiennent, dans la prière, aux invocations du Coran et de la Sunna et n'emploient pas le langage courant.",
+      "sources": [
+        {
+          "scholar": "al-Nawawi",
+          "work": "Sharh Sahih Muslim",
+          "ref": "4/200",
+          "url": "https://shamela.ws/book/1711/910"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "30",
+          "url": "https://shamela.ws/book/12096/30"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/53",
+          "url": "https://shamela.ws/book/11820/64"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "sunan_heading": "The recommended acts (sunan)",
   "sunan_heading_ar": "سنن الصلاة",
   "sunan_heading_fr": "Les actes recommandés (sounan)",
-  "madhab_note": "The schools sort the acts of prayer into groups differently, so an act listed in one group below can sit in another group, or count as another kind of act, in another school. The Shafi'is and Hanbalis use three groups, the Malikis use pillars and sunan and add the fada'il (recommended acts), and the Hanafis use pillars, wajib acts and sunan and add adab as a fourth (al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya, vol. 27, p. 62; vol. 42, p. 320). Ibn Rushd (Bidayat al-Mujtahid, Book of Prayer) traces many of the differences over what is obligatory to a difference of method: some scholars take the Prophet's ﷺ acts in prayer as obligatory unless evidence shows otherwise, and others take as obligatory only what the texts state outright or the scholars agree on. On the second method, no spoken part of the prayer except the opening takbir and the recitation is obligatory. The notes under individual acts give the positions the sources record. Your local imam can tell you which school your mosque follows.",
-  "madhab_note_ar": "تختلف المذاهب في تقسيم أعمال الصلاة وأقوالها إلى مراتب، فقد يقع الفعل المذكور في مرتبة أدناه ويقع في مرتبة أخرى أو يُعدّ نوعًا آخر عند مذهب آخر. فالشافعية والحنابلة يقسمونها ثلاثة أقسام، والمالكية يقسمونها إلى أركان وسنن ويزيدون الفضائل (المندوبات)، والحنفية يقسمونها إلى أركان وواجبات وسنن ويزيدون الآداب قسمًا رابعًا (الموسوعة الفقهية الكويتية، ج 27، ص 62؛ ج 42، ص 320). ويرجع ابن رشد في بداية المجتهد (كتاب الصلاة) كثيرًا من الخلاف فيما يجب إلى اختلاف في المنهج: فبعض العلماء يحمل أفعال النبي ﷺ في الصلاة على الوجوب ما لم يدل دليل على غيره، وبعضهم لا يوجب إلا ما نُصّ عليه صراحة أو اتُّفق عليه. وعلى المنهج الثاني لا يجب من أقوال الصلاة إلا تكبيرة الإحرام والقراءة. وفي الملاحظات تحت كل عمل ما نقلته المصادر من أقوال. وإمام مسجدك يخبرك بالمذهب الذي يسير عليه المسجد.",
-  "madhab_note_fr": "Les écoles répartissent les actes de la prière en groupes différents : un acte rangé dans un groupe ci-dessous peut donc figurer dans un autre groupe, ou compter comme un autre type d'acte, chez une autre école. Les chaféites et les hanbalites emploient trois groupes, les malikites distinguent les piliers et les sounan et ajoutent les fadâ'il (actes recommandés), et les hanafites distinguent les piliers, les actes wâjib et les sounan et ajoutent les âdâb comme quatrième catégorie (Encyclopédie juridique koweïtienne, vol. 27, p. 62 ; vol. 42, p. 320). Ibn Rushd (Bidayat al-Mujtahid, Livre de la prière) ramène beaucoup de divergences sur ce qui est obligatoire à une différence de méthode : certains savants tiennent les actes du Prophète ﷺ dans la prière pour obligatoires sauf indice contraire, d'autres ne tiennent pour obligatoire que ce que les textes énoncent expressément ou ce qui fait consensus. Selon la seconde méthode, aucune parole de la prière n'est obligatoire hormis le takbîr d'ouverture et la récitation. Les notes sous chaque acte donnent les positions que rapportent les sources. L'imam de ta mosquée peut te dire quelle école elle suit.",
+  "madhab_note": "The schools sort the parts of the prayer differently, so something listed as a pillar here can be a required duty or a sunnah in another school, and the other way round. This list follows Salih al-Fawzan's al-Mulakhkhas al-Fiqhi, a book of the Hanbali school, and the notes say where the others differ. The people around you may pray a little differently from you. Your local imam can tell you which school your mosque follows.",
+  "madhab_note_ar": "تقسّم المذاهب أعمال الصلاة تقسيمًا مختلفًا، فقد يكون المذكور هنا ركنًا واجبًا أو سنة في مذهب آخر، والعكس. وتتبع هذه القائمة كتاب «الملخص الفقهي» لصالح الفوزان، وهو من كتب المذهب الحنبلي، وتبيّن الملاحظات مواضع الخلاف. فقد يصلي من حولك على نحو يختلف قليلًا عن صلاتك. ويخبرك إمام مسجدك بالمذهب الذي يسير عليه المسجد.",
+  "madhab_note_fr": "Les écoles classent différemment les actes de la prière\u00a0: ce qui est ici un pilier peut être un devoir ou une sunna dans une autre école, et inversement. Cette liste suit al-Moulakhkhas al-Fiqhî de Sâlih al-Fawzân, un ouvrage de l'école hanbalite, et les notes signalent où les autres divergent. Les gens autour de toi peuvent prier un peu autrement que toi. L'imam de ta mosquée peut te dire quelle école elle suit.",
   "sujud_as_sahw": [
     {
       "id": "sahw-1",
       "description": "If you add an extra bowing, prostration, standing, or sitting by mistake.",
-      "description_ar": "إذا زاد المصلي ركوعاً أو سجوداً أو قياماً أو قعوداً سهواً.",
+      "description_ar": "إذا زاد المصلي ركوعًا أو سجودًا أو قيامًا أو قعودًا سهوًا.",
       "description_fr": "Si tu ajoutes par erreur une inclinaison, une prosternation, une station debout ou une assise.",
       "source": "Sahih Bukhari 1226",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/150",
+          "url": "https://shamela.ws/book/11811/142"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/74",
+          "url": "https://shamela.ws/book/11820/97"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "sahw-2",
       "description": "If you leave out one of the required duties, such as the first tashahhud.",
-      "description_ar": "إذا ترك واجباً من واجبات الصلاة كالتشهد الأول.",
+      "description_ar": "إذا ترك واجبًا من واجبات الصلاة كالتشهد الأول.",
       "description_fr": "Si tu omets l'un des devoirs requis, comme le premier tachahhoud.",
       "source": "Sahih Bukhari 1224",
+      "note": "A pillar left out is different. It has to be made up first, and then you make the two prostrations.",
+      "note_ar": "وأما الركن المتروك فلا يكفي فيه سجود السهو وحده، بل يأتي به ثم يسجد.",
+      "note_fr": "Un pilier oublié est un autre cas. Il faut d'abord l'accomplir, puis faire les deux prosternations.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/133",
+          "url": "https://shamela.ws/book/11811/125"
+        },
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/151",
+          "url": "https://shamela.ws/book/11811/143"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "sahw-3",
-      "description": "If you are uncertain how many rakaat you have prayed, build on what you are sure of.",
+      "description": "If you are unsure how many rakaat you have prayed, go by the smaller number.",
       "description_ar": "إذا شك في عدد الركعات بنى على اليقين وهو الأقل.",
-      "description_fr": "Si tu doutes du nombre de rak'ât accomplies, retiens le nombre dont tu es certain.",
-      "source": "Sahih Muslim 571",
+      "description_fr": "Si tu doutes du nombre de rak'ât accomplies, retiens le plus petit nombre.",
+      "source": "Sahih Muslim 571a",
+      "note": "The Hanafis start the prayer again the first time this happens to someone. If it happens often, they go by what seems more likely, and by the smaller number if nothing does.",
+      "note_ar": "ويستأنف الحنفية الصلاة إن كان ذلك أول ما عرض للمصلي، فإن كثر عليه عمل بغالب ظنه، فإن لم يكن له ظن بنى على الأقل.",
+      "note_fr": "Les hanafites recommencent la prière la première fois que cela arrive à quelqu'un. Si cela arrive souvent, ils suivent ce qui semble le plus probable et, à défaut, le plus petit nombre.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/152",
+          "url": "https://shamela.ws/book/11811/144"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "34",
+          "url": "https://shamela.ws/book/12096/36"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/76",
+          "url": "https://shamela.ws/book/11820/99"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "sahw-4",
-      "description": "The prostration itself is two prostrations, made before or after the tasleem, then you say the tasleem.",
-      "description_ar": "وسجود السهو سجدتان قبل السلام أو بعده، ثم يسلّم.",
-      "description_fr": "La prosternation consiste en deux prosternations, avant ou après le taslîm, puis tu salues.",
+      "description": "Sujud as-sahw is two prostrations, made before or after the tasleem, and you end with the tasleem.",
+      "description_ar": "سجود السهو سجدتان قبل السلام أو بعده، ثم يسلّم.",
+      "description_fr": "Le soujoûd as-sahw, ce sont deux prosternations, faites avant ou après le taslîm, et tu termines par le taslîm.",
       "source": "Sahih Bukhari 1224",
+      "note": "The Shafi'is make them before the tasleem and the Hanafis after it. The Malikis make them before it for something left out and after it for something added. They differ only on which is better.",
+      "note_ar": "يسجدهما الشافعية قبل السلام والحنفية بعده، ويسجدهما المالكية قبل السلام للنقص وبعده للزيادة. والخلاف في الأفضل فقط.",
+      "note_fr": "Les chaféites les font avant le taslîm, les hanafites après. Les malikites les font avant pour un oubli et après pour un ajout. La divergence porte seulement sur ce qui est préférable.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/152",
+          "url": "https://shamela.ws/book/11811/144"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/74",
+          "url": "https://shamela.ws/book/11820/97"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "35",
+          "url": "https://shamela.ws/book/11355/45"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "sujud_as_sahw_heading": "When you make a mistake (sujud as-sahw)",
@@ -856,44 +1960,138 @@
       "description_ar": "انتقاض الوضوء أثناء الصلاة.",
       "description_fr": "Perdre ses ablutions pendant la prière.",
       "source": "Sahih Bukhari 135",
+      "note": "The Hanafis let someone who loses it unintentionally renew the wudu and go on from where they stopped.",
+      "note_ar": "ويجيز الحنفية لمن سبقه الحدث من غير قصد أن يتوضأ ويبني على صلاته.",
+      "note_fr": "Les hanafites permettent à celui qui les perd sans le vouloir de les refaire et de reprendre là où il s'était arrêté.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/102",
+          "url": "https://shamela.ws/book/11811/94"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/59",
+          "url": "https://shamela.ws/book/11820/73"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-void-2",
       "description": "Speaking deliberately, other than the words of the prayer.",
       "description_ar": "الكلام العمد بغير ذكر الصلاة.",
       "description_fr": "Parler délibérément, en dehors des formules de la prière.",
-      "source": "Sahih Muslim 537",
+      "source": "Sahih Muslim 537a",
+      "note": "The Hanafis and Hanbalis hold that speaking by mistake breaks the prayer too. The Malikis and Shafi'is excuse a few words said by mistake, and the Shafi'is also excuse a new Muslim who did not know the rule.",
+      "note_ar": "وتبطل الصلاة عند الحنفية والحنابلة بكلام الساهي أيضًا. ويعذر المالكية والشافعية في يسير الكلام سهوًا، ويعذر الشافعية كذلك حديث العهد بالإسلام إذا جهل الحكم.",
+      "note_fr": "Pour les hanafites et les hanbalites, parler par erreur annule aussi la prière. Les malikites et les chaféites excusent quelques mots dits par erreur, et les chaféites excusent aussi le nouveau musulman qui ignorait la règle.",
+      "sources": [
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/117",
+          "url": "https://shamela.ws/book/11430/16839"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/118",
+          "url": "https://shamela.ws/book/11430/16841"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/119",
+          "url": "https://shamela.ws/book/11430/16843"
+        },
+        {
+          "scholar": "al-Nawawi",
+          "work": "Minhaj al-Talibin",
+          "ref": "32",
+          "url": "https://shamela.ws/book/12096/33"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-void-3",
-      "description": "Turning away from the qibla without an excuse.",
-      "description_ar": "الانحراف عن القبلة بغير عذر.",
-      "description_fr": "Se détourner de la qibla sans excuse.",
+      "description": "Turning the body away from the qibla without an excuse.",
+      "description_ar": "الانحراف بالبدن عن القبلة بغير عذر.",
+      "description_fr": "Détourner le corps de la qibla sans excuse.",
       "source": "Quran 2:144",
+      "note": "Turning only the head does not break it, though it is disliked without a need.",
+      "note_ar": "وأما الالتفات بالوجه فقط فلا يبطلها، ويُكره لغير حاجة.",
+      "note_fr": "Tourner seulement la tête ne l'annule pas, mais c'est désapprouvé sans besoin.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/140",
+          "url": "https://shamela.ws/book/11811/132"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-void-4",
-      "description": "Eating or drinking during the prayer.",
-      "description_ar": "الأكل أو الشرب في الصلاة.",
-      "description_fr": "Manger ou boire pendant la prière.",
+      "description": "Eating or drinking deliberately during the prayer.",
+      "description_ar": "الأكل أو الشرب عمدًا في الصلاة.",
+      "description_fr": "Manger ou boire délibérément pendant la prière.",
       "source": "Scholarly consensus",
+      "note": "The schools agree on this for the obligatory prayer. If it was by mistake, the Hanafis still count the prayer broken, and the others excuse a small amount.",
+      "note_ar": "وهذا متفق عليه بين المذاهب في الفريضة. فإن كان سهوًا بطلت عند الحنفية أيضًا، ويُعذر في اليسير منه عند غيرهم.",
+      "note_fr": "Les écoles s'accordent là-dessus pour la prière obligatoire. Si c'est par erreur, la prière est annulée aussi pour les hanafites, tandis que les autres excusent une petite quantité.",
+      "sources": [
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/124",
+          "url": "https://shamela.ws/book/11430/16854"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/125",
+          "url": "https://shamela.ws/book/11430/16855"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/473",
+          "url": "https://shamela.ws/book/622/1023"
+        },
+        {
+          "scholar": "al-Buhuti",
+          "work": "Kashshaf al-Qina'",
+          "ref": "2/474",
+          "url": "https://shamela.ws/book/622/1024"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-void-5",
       "description": "Leaving out one of the pillars deliberately.",
-      "description_ar": "ترك ركن من أركان الصلاة عمداً.",
+      "description_ar": "ترك ركن من أركان الصلاة عمدًا.",
       "description_fr": "Omettre délibérément l'un des piliers.",
       "source": "Sahih Bukhari 793",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/131",
+          "url": "https://shamela.ws/book/11811/123"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     },
     {
       "id": "salah-void-6",
@@ -901,8 +2099,25 @@
       "description_ar": "كثرة الحركة التي ليست من الصلاة.",
       "description_fr": "Des mouvements excessifs étrangers à la prière.",
       "source": "Scholarly consensus",
+      "note": "The schools agree that a lot of continuous movement breaks the prayer and a little does not. They differ on where the line is.",
+      "note_ar": "اتفقوا على أن الحركة الكثيرة المتوالية تبطل الصلاة وأن اليسيرة لا تبطلها، واختلفوا في الحد بينهما.",
+      "note_fr": "Les écoles s'accordent à dire que beaucoup de mouvements continus annulent la prière et qu'un peu ne l'annule pas. Elles divergent sur la limite.",
+      "sources": [
+        {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/146",
+          "url": "https://shamela.ws/book/11811/138"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/126",
+          "url": "https://shamela.ws/book/11430/16857"
+        }
+      ],
       "verified": true,
-      "needs_scholarly_review": true
+      "compared_with_books": "2026-12-27"
     }
   ],
   "nullifiers_heading": "What invalidates the prayer",
