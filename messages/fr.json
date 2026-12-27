@@ -6,7 +6,8 @@
   },
   "common": {
     "skipToContent": "Aller au contenu principal",
-    "language": "Langue"
+    "language": "Langue",
+    "comma": ", "
   },
   "nav": {
     "home": "Accueil",
@@ -19,11 +20,9 @@
     "subline": "Gratuit, sans compte, en français, en anglais et en arabe.",
     "doorsLabel": "Par où commencer",
     "shahadaTitle": "Je viens de prononcer la chahâda",
-    "shahadaBody": "Suis le parcours dans l'ordre, de la croyance jusqu'aux ablutions et à ta première prière.",
-    "shahadaAction": "Voir le parcours",
+    "shahadaBody": "Suis les leçons dans l'ordre, jusqu'à ta première prière.",
     "exploringTitle": "Je découvre l'islam",
-    "exploringBody": "Commence par ce que croient les musulmans, et pourquoi, sans t'inscrire à quoi que ce soit.",
-    "exploringAction": "Lire la première leçon",
+    "exploringBody": "Commence par ce que croient les musulmans, et pourquoi.",
     "pathHeading": "Le parcours",
     "pathIntro": "Neuf parties, chacune fondée sur la précédente.",
     "toolsHeading": "Des outils pour chaque jour",
@@ -67,7 +66,11 @@
     "memorizationTitle": "S'exercer à mémoriser",
     "memorizationHelper": "Lis d'abord l'arabe, puis affiche la translittération pour te vérifier.",
     "transliteration": "Translittération",
-    "translation": "Traduction"
+    "translation": "Traduction",
+    "scholarsDiffer": "Les savants divergent ici",
+    "openSteps": "Suivre étape par étape",
+    "nextPart": "Ensuite, la partie {number}",
+    "previousPart": "Retour à la partie {number}, {title}"
   },
   "aqeedah": {
     "keyPoints": "Points essentiels"
@@ -86,10 +89,9 @@
     "prereqHeading": "Avant de prier",
     "fivePrayersHeading": "Les cinq prières quotidiennes",
     "tableHeaderPrayer": "Prière",
-    "tableHeaderTime": "Moment",
     "tableHeaderFardh": "Fard",
-    "tableHeaderSunnahBefore": "Sunna avant",
-    "tableHeaderSunnahAfter": "Sunna après",
+    "tableHeaderSunnahBefore": "avant",
+    "tableHeaderSunnahAfter": "après",
     "rakahHeading": "Les étapes d'une rak'a",
     "rakahSubheading": "Voici les étapes d'une rak'a (unité de prière). L'intention, le takbîr d'ouverture et l'invocation d'ouverture ne se font que dans la première. Le nombre de rak'ât varie selon la prière\u00a0; voir le tableau ci-dessus.",
     "positionStanding": "Debout",
@@ -98,7 +100,17 @@
     "positionSitting": "Assis",
     "whenLabel": "Quand\u00a0: {when}",
     "whileRising": "En se relevant",
-    "onceStanding": "Une fois debout"
+    "onceStanding": "Une fois debout",
+    "tableHeaderSunnah": "Sunna",
+    "figures": {
+      "standing": "Dessin\u00a0: debout, bien droit, les bras le long du corps",
+      "hands-raised": "Dessin, vu de dos\u00a0: les deux mains levées, les paumes à hauteur des épaules et le bout des doigts à hauteur des oreilles",
+      "hands-folded": "Dessin\u00a0: debout, la main droite sur la main gauche devant le corps",
+      "bowing": "Dessin\u00a0: inclinaison, le dos à plat et les mains sur les genoux",
+      "prostrating": "Dessin\u00a0: prosternation, le front, les paumes, les genoux et les orteils au sol, les coudes levés",
+      "sitting": "Dessin\u00a0: assis sur les jambes, le dos droit, les mains sur les cuisses",
+      "pointing": "Dessin\u00a0: assis, l'index de la main droite levé"
+    }
   },
   "surahs": {
     "surahNumberLabel": "Sourate {number}",
@@ -255,13 +267,15 @@
       "tirmidhi": "Jâmi' at-Tirmidhî"
     },
     "grades": {
-      "sahih": "Sahîh",
-      "hasan sahih": "Hasan sahîh",
-      "hasan": "Hasan"
+      "sahih": "jugé sahîh par {grader}",
+      "hasan sahih": "jugé hasan sahîh par {grader}",
+      "hasan": "jugé hasan par {grader}"
     },
     "creditQuran": "Traduction\u00a0: Muhammad Hamidullah",
     "creditProject": "Notre traduction",
-    "creditSunnah": "Traduction anglaise\u00a0: sunnah.com"
+    "creditSunnah": "Traduction anglaise\u00a0: sunnah.com",
+    "volumePage": "vol. {volume}, p. {page}",
+    "page": "p. {page}"
   },
   "landmarks": {
     "breadcrumb": "Fil d'Ariane",
