@@ -1,13 +1,15 @@
 import type { FigureName } from "./names";
 
 // The positions of the prayer, drawn as one person of 170 cm. Everything is in
-// centimetres: x runs forward, y up from the floor. Each pose was built on its
-// joints first, with the usual shares of body height for each limb, and the
-// outline and the clothes were drawn over them. tests/figures.test.ts holds the
-// joints and the outlines to what the lesson says.
+// centimetres: y runs up from the floor, and x forward, or across him where he's
+// seen from the front or from behind. Each pose was built on its joints first,
+// with the usual shares of body height for each limb, and the outline and the
+// clothes were drawn over them. tests/figures.test.ts holds the joints and the
+// outlines to what the lesson says.
 //
-// He faces right, so the arm nearest the reader is the right one. Never mirror a
-// drawing: it would put the left hand on top.
+// From the side he faces right, so the arm nearest the reader is the right one.
+// From the front his right arm is on the left. Never mirror a drawing: it would
+// put the left hand on top.
 
 // A third value marks a corner; the line runs smoothly through the other points.
 export type Point = [number, number, 1?];
@@ -26,6 +28,8 @@ export interface Drawing {
   floor?: [number, number];
   // Pixels to a centimetre when there's room.
   scale: number;
+  // Where the words for his right and his left go, when he faces the reader.
+  sides?: Record<"right" | "left", Point>;
   parts: Part[];
 }
 
@@ -54,11 +58,10 @@ const shirt: Part = {
   lines: [[[-8.4, 144.2, 1], [-13.2, 135.4], [-14.7, 122], [-13.4, 100], [-15.4, 71.4, 1], [0, 68.8], [13.8, 70.8, 1], [12.9, 98], [13.2, 121], [11, 134], [6.4, 141.4, 1], [-1, 141.4], [-8.4, 144.2, 1]]],
 };
 const upright: Part[] = [...legs, neck, ...head([3, 158.5], 0), shirt];
-const standingJoints: Drawing["joints"] = { ankle: [0, 7], knee: [1.5, 48.5], hip: [0, 90], shoulder: [-1, 138], neck: [-1.5, 146], head: [3, 158.5] };
 
 const standing: Drawing = {
   scale: 1.8,
-  joints: { ...standingJoints, elbow: [-3, 106.5], wrist: [1, 82], tips: [4, 64] },
+  joints: { ankle: [0, 7], knee: [1.5, 48.5], hip: [0, 90], shoulder: [-1, 138], neck: [-1.5, 146], head: [3, 158.5], elbow: [-3, 106.5], wrist: [1, 82], tips: [4, 64] },
   box: [-36, -3, 44, 173],
   floor: [-30, 40],
   parts: [
@@ -96,18 +99,26 @@ const handsRaised: Drawing = {
   ],
 };
 
+// From the front: from the side, two hands before the body look like a fist.
 const handsFolded: Drawing = {
-  scale: 2.5,
-  joints: { ...standingJoints, elbow: [-4, 107], wrist: [12, 111.6], tips: [18, 110] },
-  box: [-46, 84, 46, 173],
+  scale: 3.2,
+  joints: {
+    shoulder: [-18.5, 138], elbow: [-24, 107.4], wrist: [-8.4, 110.4], tips: [9.9, 108.8],
+    leftShoulder: [18.5, 138], leftElbow: [24, 107], leftWrist: [6.6, 107.3], leftTips: [-11.8, 106.8],
+  },
+  box: [-36, 89, 36, 173],
+  sides: { right: [-28, 91.6], left: [28, 91.6] },
   parts: [
-    neck,
-    ...head([3, 158.5], 0),
-    { fill: shirt.fill, lines: [[[13, 88], [12.8, 101], [13.2, 121], [11, 134], [6.4, 141.4, 1], [-1, 141.4], [-8.4, 144.2, 1], [-13.2, 135.4], [-14.7, 122], [-13.5, 101], [-14, 87]]] },
-    // the left hand, between the body and the right one
-    { fill: [[11, 108], [16.4, 108], [17.4, 104], [16, 101.4], [12, 101.4]], lines: [[[13, 101.6], [15.4, 101.2], [17.2, 102.6], [17.2, 106]]] },
-    { fill: [[10, 116], [14.6, 116.2], [19.4, 112.6], [20.2, 108.8], [18.4, 105.4], [10, 106]], lines: [[[11, 116], [14.4, 116.4], [17.8, 114.8], [20, 111.6], [20.2, 108.2], [18.6, 105.8], [15.4, 105.6], [11, 106]], [[12.4, 113.4], [15.4, 113.6], [17.2, 112.2]]] },
-    { fill: [[-8.4, 132], [-10.4, 112], [-7, 101.6], [2, 101.4], [11.6, 104.4, 1], [12.4, 117, 1], [4.6, 116], [5.4, 122], [6.4, 132]], lines: [[[-8.4, 131], [-10.4, 114], [-9.4, 104.6], [-4, 100.8], [3, 101.6], [11.8, 104.4, 1], [12.8, 110.8], [12.4, 117.2, 1], [7.4, 116.6], [4, 116, 1], [5, 122], [6, 129]]] },
+    ...both({ lines: [[[7.6, 161.8], [9.2, 161.8], [9.6, 159.4], [8.6, 156.4], [7.2, 155.6]]] }),
+    { fill: [[-5.4, 140], [-5.6, 152], [5.6, 152], [5.4, 140]], lines: [[[-5.5, 151], [-5.5, 147.6], [-7.2, 144.8]], [[5.5, 151], [5.5, 147.6], [7.2, 144.8]]] },
+    { fill: [[0, 170], [5.4, 168], [8, 162], [7.4, 155.4], [4.8, 149.8], [0, 147], [-4.8, 149.8], [-7.4, 155.4], [-8, 162], [-5.4, 168]], lines: [[[-5.5, 151], [-7.3, 155.4], [-8, 161.4], [-6.1, 167.2], [0, 170.1], [6.1, 167.2], [8, 161.4], [7.3, 155.4], [5.5, 151]], [[-5.5, 151], [-3.4, 148.2], [0, 147], [3.4, 148.2], [5.5, 151]]] },
+    { fill: [[-7.2, 144.8, 1], [0, 140], [7.2, 144.8, 1], [18.6, 140.8], [17, 126], [16.4, 108], [17.4, 88, 1], [-17.4, 88, 1], [-16.4, 108], [-17, 126], [-18.6, 140.8]], lines: [[[-7.2, 144.8], [-4.4, 141.4], [0, 140], [4.4, 141.4], [7.2, 144.8]], [[-16.6, 104], [-16.8, 97], [-17.4, 90.6]], [[16.6, 104], [16.8, 97], [17.4, 90.6]]] },
+    // the left hand, of which the wrist and the lowest finger show, and its sleeve
+    { fill: [[12.5, 110.7], [6.5, 110.4], [4.1, 111], [1.4, 112.5], [-3, 113.6], [-5, 113.1], [-4.4, 111.5], [-9.5, 110.6], [-11.6, 108.1], [-10.8, 106.1], [-9.7, 104.7], [-7.9, 104], [-6.9, 103], [-0.2, 102.7], [3.7, 103.2], [6.7, 104.2], [12.7, 104.3]], lines: [[[13.5, 110.7], [9.5, 110.4], [5.1, 110.6]], [[-2.3, 105.3], [-6.7, 105.1], [-12.3, 105]], [[-7.5, 105.1], [-8.6, 104.6], [-8.8, 103.7], [-7.7, 102.9], [-4.2, 102.6], [-0.2, 102.6], [3.7, 103.2], [6.7, 104], [13.7, 104.3]]] },
+    { fill: [[7.2, 144.8, 1], [18.6, 140.8], [23, 134], [26, 122], [28.2, 110], [27, 102.8], [20, 100.8], [12.8, 102.7, 1], [13, 112.2, 1], [17.6, 113.4], [16.2, 126]], lines: [[[7.2, 144.8], [13, 143.2], [18.6, 140.6], [22.8, 134.4], [25.6, 123], [28.2, 111], [27.2, 103.4], [20.6, 100.9], [12.8, 102.7, 1], [13.6, 107.5], [13, 112.2, 1], [15.2, 112.3], [17.4, 113.8], [17.5, 118], [16.5, 123], [16, 128.6]]] },
+    // the right hand over it, thumb first and then the four fingers, and its sleeve
+    { fill: [[-14.1, 114.1], [-8.1, 113.5], [-5.7, 114], [-2.9, 115.3], [1.5, 116.2], [3.5, 115.6], [2.8, 114], [7.9, 112.9], [9.9, 110.2], [8.9, 108.3], [7.8, 107], [5.9, 106.3], [4.8, 105.4], [-1.8, 105.4], [-5.8, 106.2], [-8.7, 107.3], [-14.7, 107.7]], lines: [[[-14.1, 114.1], [-10.1, 113.6], [-6.7, 113.7], [-3.6, 115], [-0.5, 115.9], [1.9, 116.2], [3.4, 115.7], [3.3, 114.7], [1.6, 114.3], [-0.9, 113.8]], [[2.4, 114.1], [5.1, 113.5], [7.9, 112.9], [8.8, 111.9], [7.9, 111.2], [5.3, 111.3], [1.3, 111.7]], [[8.3, 111.2], [9.5, 110.7], [10, 109.8], [9.2, 109.1], [5.5, 109.2], [1.4, 109.5]], [[8.7, 109], [9, 108], [8, 107.2], [4.8, 107.3], [0.8, 107.7]], [[6, 107.2], [6.3, 106.3], [5.2, 105.5], [1.8, 105.3], [-1.8, 105.3], [-5.8, 106.2], [-8.7, 107.2], [-14.7, 107.7]]] },
+    { fill: [[-7.2, 144.8, 1], [-18.6, 140.8], [-23, 134], [-26, 122], [-28.2, 111], [-27.2, 104.4], [-20.6, 102.2], [-11.2, 105, 1], [-10.2, 110.1], [-10.6, 115, 1], [-17.2, 114.6], [-16.2, 126]], lines: [[[-7.2, 144.8], [-13, 143.2], [-18.6, 140.6], [-22.8, 134.4], [-25.6, 123], [-28.2, 111], [-27.2, 104.4], [-20.6, 102.2], [-11.2, 105, 1], [-10.2, 110.1], [-10.6, 115, 1], [-13.6, 114.1], [-17.2, 114.8], [-17.5, 118.6], [-16.5, 123.4], [-16, 128.6]]] },
   ],
 };
 
