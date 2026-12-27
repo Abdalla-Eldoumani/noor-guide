@@ -27,7 +27,7 @@ export function path(points: Line): string {
 
 export function Figure({ name }: { name: FigureName }) {
   const t = useTranslations("salah.figures");
-  const { box, floor, parts, scale } = FIGURES[name];
+  const { box, floor, parts, scale, sides } = FIGURES[name];
   const [left, bottom, right, top] = box;
 
   return (
@@ -47,6 +47,12 @@ export function Figure({ name }: { name: FigureName }) {
         ))}
         {floor && <path d={`M${floor[0]} 0H${floor[1]}`} />}
       </g>
+      {sides &&
+        (["right", "left"] as const).map((side) => (
+          <text key={side} x={sides[side][0]} y={-sides[side][1]}>
+            {t(side)}
+          </text>
+        ))}
     </svg>
   );
 }
