@@ -586,9 +586,9 @@
       "title_ar": "السجود الثاني",
       "title_fr": "La seconde prosternation (soujoûd)",
       "position": "prostrating",
-      "instruction_en": "Say 'Allahu Akbar' and prostrate again, just as the first time. Say the tasbeeh. This completes one full rakah (unit of prayer).",
-      "instruction_ar": "قل: الله أكبر، واسجد كما سجدت أول مرة، وقل التسبيح. وبهذا تتم ركعة كاملة.",
-      "instruction_fr": "Dis «\u00a0Allâhou akbar\u00a0» et prosterne-toi de nouveau, comme la première fois. Dis le tasbîh. Cela achève une rak'a complète (une unité de prière).",
+      "instruction_en": "Say 'Allahu Akbar' and prostrate again, just as the first time. Say the tasbeeh.",
+      "instruction_ar": "قل: الله أكبر، واسجد كما سجدت أول مرة، وقل التسبيح.",
+      "instruction_fr": "Dis «\u00a0Allâhou akbar\u00a0» et prosterne-toi de nouveau, comme la première fois. Dis le tasbîh.",
       "recitation": {
         "arabic": "سُبْحَانَ رَبِّيَ الأَعْلَى",
         "transliteration": "Subhana Rabbiyal-A'la",
@@ -596,9 +596,17 @@
         "translation_fr": "Gloire à mon Seigneur, le Très Haut.",
         "translation_provenance": "project"
       },
+      "before_next_rakah": "Then rise from it saying 'Allahu Akbar', to stand for the next rakah or to sit for the tashahhud. This completes one full rakah (unit of prayer).",
+      "before_next_rakah_ar": "ثم ارفع منه قائلًا: الله أكبر، لتقوم إلى الركعة التالية أو لتجلس للتشهد. وبهذا تتم ركعة كاملة.",
+      "before_next_rakah_fr": "Puis relève-toi en disant «\u00a0Allâhou akbar\u00a0», pour te mettre debout pour la rak'a suivante ou t'asseoir pour le tachahhoud. Cela achève une rak'a complète (une unité de prière).",
       "source": {
         "type": "hadith",
         "reference": "Sahih Bukhari 793",
+        "grade": "sahih"
+      },
+      "takbir_source": {
+        "type": "hadith",
+        "reference": "Sahih Bukhari 789",
         "grade": "sahih"
       },
       "verified": true
@@ -621,9 +629,17 @@
       "translation_fr": "Les salutations, les prières et les bonnes choses appartiennent à Allah. Que la paix soit sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Que la paix soit sur nous et sur les serviteurs vertueux d'Allah. J'atteste qu'il n'y a de divinité qu'Allah, et j'atteste que Mouhammad est Son serviteur et Son messager.",
       "translation_provenance": "project"
     },
+    "before_next_rakah": "If another rakah follows, say 'Allahu Akbar' as you stand up for it.",
+    "before_next_rakah_ar": "وإن بقيت ركعة بعده فقل: الله أكبر، وأنت تقوم إليها.",
+    "before_next_rakah_fr": "S'il reste une rak'a, dis «\u00a0Allâhou akbar\u00a0» en te levant pour l'accomplir.",
     "source": {
       "type": "hadith",
       "reference": "Sahih Bukhari 7381",
+      "grade": "sahih"
+    },
+    "takbir_source": {
+      "type": "hadith",
+      "reference": "Sahih Bukhari 789",
       "grade": "sahih"
     },
     "finger_note": "In this sitting, raise the index finger of your right hand, as the Prophet ﷺ did. The schools agree on pointing and differ on how. The Malikis keep moving the finger from side to side. The Hanafis raise it at 'la ilaha' and lower it at 'illallah'. The Shafi'is raise it at 'illallah' and keep it raised. The Hanbalis point each time Allah is named.",
