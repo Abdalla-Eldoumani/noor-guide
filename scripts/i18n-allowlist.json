@@ -8,11 +8,13 @@
   ],
   "sameAsEnglish": [
     "site.name",
+    "common.comma",
     "path.minutes",
     "compass.north",
     "compass.east",
     "compass.south",
-    "sources.grades.hasan",
+    "sources.volumePage",
+    "sources.page",
     "prayers.fajr",
     "prayers.dhuhr",
     "prayers.maghrib"
