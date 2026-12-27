@@ -57,10 +57,6 @@
     "markComplete": "علّم هذه الوحدة بأنها مكتملة",
     "alreadyComplete": "أكملتَ هذه الوحدة.",
     "pagerLabel": "وحدات أخرى",
-    "memorizationTitle": "تدرّب على الحفظ",
-    "memorizationHelper": "اقرأ النص العربي أولًا، ثم اكشف النطق اللاتيني لتتحقّق من قراءتك.",
-    "transliteration": "النطق اللاتيني",
-    "translation": "الترجمة",
     "scholarsDiffer": "اختلف العلماء هنا",
     "openSteps": "ابدأ خطوة بخطوة",
     "nextPart": "التالي: الوحدة {number}",
@@ -107,14 +103,20 @@
     }
   },
   "surahs": {
-    "surahNumberLabel": "السورة {number}",
     "translationNote": "ترجمة معاني الآيات في هذه الصفحة بالإنجليزية من صحيح إنترناشونال، وبالفرنسية من حميد الله.",
     "playFullSurah": "استمع إلى السورة كاملة",
     "stopPlayback": "إيقاف",
     "loadingAudio": "جارٍ تحميل التلاوة",
     "audioError": "تعذّر تحميل التلاوة. حاول مرة أخرى بعد قليل.",
     "playVerseAria": "استمع إلى الآية {number}",
-    "pauseVerseAria": "أوقف الآية {number}"
+    "pauseVerseAria": "إيقاف الآية {number}",
+    "play": "استمع",
+    "showSounds": "أظهر النطق",
+    "hideSounds": "أخفِ النطق",
+    "showMeans": "أظهر المعنى",
+    "hideMeans": "أخفِ المعنى",
+    "practise": "لتحفظ سورة، أخفِ النطق والمعنى واقرأ النص العربي، ثم أظهرهما لتتحقّق من قراءتك.",
+    "reciter": "بصوت مشاري العفاسي."
   },
   "duas": {
     "bookmarkAdd": "احفظ هذا الدعاء",
