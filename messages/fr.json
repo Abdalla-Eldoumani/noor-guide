@@ -10,7 +10,6 @@
     "comma": ", "
   },
   "nav": {
-    "home": "Accueil",
     "learn": "Apprendre",
     "tools": "Outils",
     "progress": "Progression"
@@ -48,7 +47,6 @@
   },
   "lesson": {
     "partOf": "Partie {number} sur {total}",
-    "partNumber": "Partie {number}",
     "schoolsNote": "Les écoles juridiques de l'islam divergent sur certains détails de cette leçon. Un imam ou un enseignant près de chez toi peut te les expliquer.",
     "reviewNote": "Ces règles ont été comparées aux ouvrages cités sous chacune d'elles. Aucun savant n'a relu cette page\u00a0: avant de t'appuyer sur un détail, demande à un imam ou à un enseignant près de chez toi.",
     "contentsLabel": "Dans cette leçon",
@@ -59,9 +57,6 @@
     "openSteps": "Suivre étape par étape",
     "nextPart": "Ensuite, la partie {number}",
     "previousPart": "Retour à la partie {number}, {title}"
-  },
-  "aqeedah": {
-    "keyPoints": "Points essentiels"
   },
   "pillars": {
     "learnMore": "Aller à la leçon"
@@ -82,11 +77,6 @@
     "tableHeaderSunnahAfter": "après",
     "rakahHeading": "Les étapes d'une rak'a",
     "rakahSubheading": "Voici les étapes d'une rak'a (unité de prière). L'intention, le takbîr d'ouverture et l'invocation d'ouverture ne se font que dans la première. Le nombre de rak'ât varie selon la prière\u00a0; voir le tableau ci-dessus.",
-    "positionStanding": "Debout",
-    "positionBowing": "Inclinaison",
-    "positionProstrating": "Prosternation",
-    "positionSitting": "Assis",
-    "whenLabel": "Quand\u00a0: {when}",
     "whileRising": "En se relevant",
     "onceStanding": "Une fois debout",
     "tableHeaderSunnah": "Sunna",
@@ -275,7 +265,6 @@
     "page": "p. {page}"
   },
   "landmarks": {
-    "breadcrumb": "Fil d'Ariane",
     "mainNav": "Navigation principale",
     "bottomNav": "Navigation du bas"
   },
