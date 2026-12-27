@@ -23,9 +23,9 @@ node scripts/fetch-scripture.mjs --check
 0 unresolved
 ```
 
-The Arabic comes from AlQuran Cloud (Uthmani script, for the passages the lessons cite) and quran.com (the simpler imla'i script, for the six surahs). The meanings are Saheeh International in English and Muhammad Hamidullah in French. GitHub runs the check every Monday.
+The text comes from quran.com. The Arabic is in the Uthmani script for the passages the lessons cite and in the simpler imla'i script for the six surahs. The meanings are Saheeh International in English and Muhammad Hamidullah in French. GitHub runs the check every Monday.
 
-The build doesn't go online. It compares the stored text with a hash saved for each passage, and it also stops if a citation has no entry in `src/data/hadith-mapping.json`, which records who narrated each hadith, the wording that was confirmed and its grading. Every citation on the site is a link, to quran.com for a verse and sunnah.com for a hadith.
+The build doesn't go online. It compares the stored text with a hash saved for each passage. It also stops if a citation has no entry in `src/data/hadith-mapping.json`, which records who narrated each hadith, the wording that was confirmed, and who graded it when it isn't from al-Bukhari or Muslim. Every citation on the site is a link, to quran.com for a verse and sunnah.com for a hadith.
 
 ## How it works
 
@@ -37,7 +37,9 @@ Prayer times come from the AlAdhan API. The qibla is worked out on your device. 
 
 ## What it doesn't have yet
 
-No scholar has reviewed the rulings. The loader drops any list item without `verified: true`, but every item has it today, so it doesn't mean a scholar has looked. 115 rulings carry `needs_scholarly_review: true` and none has been signed off yet. The five lessons that hold them say so at the top, and `npm run verify:citations` prints how many are left.
+No scholar has reviewed the rulings. On December 27, 2026 all 115 were compared with books of fiqh: al-Mulakhkhas al-Fiqhi by Salih al-Fawzan, the Kuwaiti encyclopedia of fiqh, and books of the four schools. Each ruling names the volume and page in its `sources`, with a link to the page, and the build stops if one has none. That's a comparison with books, not a scholar's signature, and the five lessons that hold rulings say so at the top.
+
+Some hadith were read in a data set that mostly follows sunnah.com's numbers, and still have to be opened on sunnah.com itself. `npm run verify:citations` prints how many are left.
 
 Most of the English and French for the hadith, the du'as and the words of the prayer is the project's own translation. The site marks it that way.
 
