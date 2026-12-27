@@ -107,7 +107,7 @@
   }
 
   :root:has([data-measure="wide"]) {
-    --measure: clamp(72rem, 76vw, 96rem);
+    --measure: clamp(72rem, 80vw, 100rem);
   }
 
   html {
@@ -614,6 +614,9 @@
     .first-words {
       width: calc(var(--headline) * 11.4);
       margin-right: auto;
+    }
+    .first-words:lang(ar) {
+      width: calc(var(--headline) * 9.6);
     }
     :is([data-now="noon"], [data-now="afternoon"], [data-now="late"], [data-now="last-light"], [data-now="dusk"])
       .first-words {
