@@ -57,3 +57,17 @@
 :root:is([data-now="morning"], [data-now="noon"], [data-now="afternoon"], [data-now="late"]):has([data-hour="now"]) {
   --on-wall: #15171b;
 }
+
+/* The mean of each picture, to stand in its place until it has come. */
+:root {
+  --wall-before-dawn: #5f6171;
+  --wall-sunrise: #867360;
+  --wall-morning: #c5c2bd;
+  --wall-noon: #c7c5c4;
+  --wall-afternoon: #c5c1be;
+  --wall-late: #bbb1a3;
+  --wall-last-light: #7e6a5d;
+  --wall-dusk: #5c626e;
+  --wall-night: #5b4830;
+  --wall-lamp-off: #20293b;
+}
