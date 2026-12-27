@@ -1,44 +1,61 @@
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { Books } from "@/components/text/Books";
+import { Source } from "@/components/text/Source";
 import { pickLocalized } from "@/lib/content-i18n";
-import { SourceReference } from "@/components/ui/SourceReference";
-import type { RulingItem } from "@/types/content";
+import { reportsDifference } from "@/lib/differences";
+import type { RulingItem, WuduBreaker } from "@/types/content";
 
-// A ruling rests on the Qur'an, on a named narration, or on consensus where no
-// single narration carries it; consensus is labelled as such.
-function sourceType(source: string): "quran" | "hadith" | "scholarly_consensus" {
-  if (source.startsWith("Quran")) return "quran";
-  if (source === "Scholarly consensus") return "scholarly_consensus";
-  return "hadith";
-}
+type Ruling = RulingItem | WuduBreaker;
 
-export function RulingList({ id, heading, items }: { id?: string; heading: string; items: RulingItem[] }) {
+// Each ruling is a sentence in full size. Where scholars differ, that's said
+// under it and set in, so reading down the edge gives the rulings alone.
+export function RulingList({
+  id,
+  heading,
+  intro,
+  items,
+  ordered = false,
+}: {
+  id: string;
+  heading: string;
+  intro?: string;
+  items: Ruling[];
+  ordered?: boolean;
+}) {
   const locale = useLocale();
-  const number = new Intl.NumberFormat(locale);
-
+  const t = useTranslations("lesson");
   if (items.length === 0) return null;
+  const List = ordered ? "ol" : "ul";
 
   return (
-    <section id={id} className="scroll-mt-6">
-      <h2 className="font-prose text-section font-semibold text-ink">{heading}</h2>
-      <ol className="mt-5 space-y-5">
-        {items.map((item, index) => {
-          const note = pickLocalized<string>(item, "note", locale);
+    <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-8">
+      <h2 id={`${id}-heading`} className="text-head">
+        {heading}
+      </h2>
+      {intro && <p className="mt-4 text-small">{intro}</p>}
+      <List className={`mt-6 space-y-9 ${ordered ? "list-decimal ps-7 marker:font-semibold" : ""}`}>
+        {items.map((item) => {
+          const note = pickLocalized(item, "note", locale) ?? pickLocalized(item, "notes", locale);
           return (
-            <li key={item.id} className="grid grid-cols-[2rem_1fr] gap-x-2">
-              <span aria-hidden="true" className="oldstyle text-body text-ink-2">
-                {number.format(index + 1)}
-              </span>
-              <div className="space-y-1.5">
-                <p className="text-body text-ink">{pickLocalized<string>(item, "description", locale)}</p>
-                {note && <p className="text-small text-ink-2">{note}</p>}
-                {item.source && (
-                  <SourceReference type={sourceType(item.source)} reference={item.source} />
-                )}
+            <li key={item.id} id={item.id} className="scroll-mt-8">
+              <p>{pickLocalized(item, "description", locale)}</p>
+              {note &&
+                (reportsDifference(item.id) ? (
+                  <div className="mt-3 ps-6 text-small sm:ps-10">
+                    <p className="font-semibold">{t("scholarsDiffer")}</p>
+                    <p>{note}</p>
+                  </div>
+                ) : (
+                  <p className="mt-2 text-small">{note}</p>
+                ))}
+              <div className="fine mt-3 text-soft">
+                {item.source && <Source reference={item.source} />}
+                {item.sources && <Books sources={item.sources} />}
               </div>
             </li>
           );
         })}
-      </ol>
+      </List>
     </section>
   );
 }
