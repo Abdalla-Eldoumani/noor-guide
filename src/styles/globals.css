@@ -16,7 +16,6 @@
   --font-*: initial;
   --font-text: var(--face);
   --font-arabic: var(--font-scheherazade), serif;
-  --font-quran: var(--font-hafs), serif;
 
   --text-*: initial;
   --text-small: var(--size-small);
@@ -61,7 +60,7 @@
     --lead-step: 1.32;
 
     --size-arabic: 1.9375rem;
-    --size-quran: 2.125rem;
+    --size-quran: 2.375rem;
 
     /* `measure` is the width of the page's column, `wall` the picture that
        stands beside a lesson on a wide screen. */
@@ -90,7 +89,7 @@
       --size-small: 1.0625rem;
       --size-body: 1.25rem;
       --size-arabic: 2.25rem;
-      --size-quran: 2.5rem;
+      --size-quran: 2.875rem;
     }
     :root:lang(ar) {
       --size-small: 1.3125rem;
@@ -102,7 +101,7 @@
   }
 
   :root:has([data-measure="wide"]) {
-    --measure: 72rem;
+    --measure: clamp(72rem, 76vw, 96rem);
   }
 
   html {
@@ -160,8 +159,10 @@
     color: var(--ground);
   }
 
-  /* Arabic inside another language keeps its own face, size and direction. */
-  :lang(ar) {
+  /* Arabic inside another language keeps its own face. Only an element that says
+     it's Arabic: `:lang(ar)` would match everything inside it too, and take the
+     letters of the mushaf away from a verse. */
+  [lang="ar"] {
     font-family: var(--font-arabic);
     letter-spacing: 0;
   }
@@ -188,11 +189,13 @@
     line-height: 1.9;
   }
 
-  /* The Qur'an, in the mushaf's own letters. Every mark needs its room. */
+  /* The Qur'an, in the mushaf's own letters. Every mark needs its room. The font
+     isn't in the theme, so nothing else can be set in it by a utility. */
   .quran {
-    font-family: var(--font-quran);
+    padding-block: 0.1em;
+    font-family: var(--font-hafs), serif;
     font-size: var(--size-quran);
-    line-height: 2.05;
+    line-height: 1.95;
   }
 
   /* Where a line comes from. Small, and still the size of a newspaper's text. */
@@ -390,7 +393,7 @@
     line-height: 1.75;
   }
   .steps .quran {
-    font-size: clamp(2.25rem, 1.85rem + 1.9vw, 3.25rem);
+    font-size: clamp(2.5rem, 2.05rem + 2vw, 3.625rem);
   }
   .steps blockquote p:not(.fine *, .arabic, .quran) {
     font-size: clamp(1.25rem, 1.08rem + 0.8vw, 1.625rem);
@@ -484,6 +487,24 @@
     }
   }
 
+  /* While a surah is recited, the way to stop it is always there. */
+  .playing {
+    position: fixed;
+    inset-block-end: 0;
+    inset-inline: 0 var(--wall);
+    z-index: 1;
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--ink);
+    color: var(--ground);
+  }
+  .playing button {
+    width: 100%;
+    min-height: 4rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
   /* The first screen: the wall fills it and the words stand in the shade. On a
      wide screen the shade is on one side, and which side depends on the hour.
      On a phone it's the lower half. */
@@ -510,12 +531,17 @@
       display: none;
     }
   }
+  .first {
+    --headline: clamp(1.8125rem, 1.35rem + 1.95vw, 3.25rem);
+  }
+  .first:lang(ar) {
+    --headline: clamp(2.125rem, 1.6rem + 2.3vw, 3.75rem);
+  }
   .first h1 {
-    font-size: clamp(1.8125rem, 1.35rem + 1.95vw, 3.25rem);
+    font-size: var(--headline);
     line-height: 1.14;
   }
   .first h1:lang(ar) {
-    font-size: clamp(2.125rem, 1.6rem + 2.3vw, 3.75rem);
     line-height: 1.4;
   }
   .door {
@@ -553,8 +579,16 @@
     object-position: 50% 0;
   }
   @media (min-aspect-ratio: 1/1) {
+    /* The block is as wide as the headline's first line, so that it stays off
+       the light at every width. */
+    .first {
+      --headline: clamp(1.75rem, 0.4rem + 2.8vw, 3.25rem);
+    }
+    .first:lang(ar) {
+      --headline: clamp(2rem, 0.5rem + 2.75vw, 3.75rem);
+    }
     .first-words {
-      width: min(50%, 36rem);
+      width: calc(var(--headline) * 11.4);
       margin-right: auto;
     }
     :is([data-now="noon"], [data-now="afternoon"], [data-now="late"], [data-now="last-light"], [data-now="dusk"])
