@@ -1,7 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getModuleSummaries } from "@/lib/content";
-import { PageWrapper } from "@/components/layout/PageWrapper";
-import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Page } from "@/components/layout/Page";
 import { absoluteUrl } from "@/lib/site";
 import { ProgressClient } from "./ProgressClient";
 
@@ -24,11 +23,8 @@ export default async function ProgressPage({ params }: Params) {
   const tCrumb = await getTranslations({ locale, namespace: "breadcrumb" });
 
   return (
-    <PageWrapper>
-      <Breadcrumb items={[{ label: tCrumb("home"), href: "/" }, { label: tCrumb("progress") }]} />
-      <h1 className="mt-6 font-prose text-title-sm font-semibold text-ink sm:text-title">{t("title")}</h1>
-      <p className="mt-3 max-w-prose text-body text-ink-2">{t("subtitle")}</p>
+    <Page hour="morning" wide crumbs={[{ label: tCrumb("progress") }]} title={t("title")} intro={t("subtitle")}>
       <ProgressClient rows={getModuleSummaries(locale)} />
-    </PageWrapper>
+    </Page>
   );
 }
