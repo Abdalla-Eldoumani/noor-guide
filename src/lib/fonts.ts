@@ -1,50 +1,45 @@
-import { Literata, IBM_Plex_Sans, Amiri, Noto_Naskh_Arabic } from "next/font/google";
+import localFont from "next/font/local";
+import { Scheherazade_New } from "next/font/google";
 
-// Literata sets headings and lesson prose, with its real italic for
-// transliteration. Plex sets labels and controls. Amiri sets the Qur'an and
-// Arabic display text, and Noto Naskh Arabic sets the Arabic interface.
-
-export const literata = Literata({
-  subsets: ["latin"],
-  axes: ["opsz"],
-  variable: "--font-literata",
+// Proza Libre was redrawn wide and open for small text on screens, which suits
+// a phone read from the floor. src/fonts/proza.py says what was added to it. The
+// fallback is written in globals.css, because phones don't have Arial.
+const proza = localFont({
+  src: [
+    { path: "../fonts/proza-regular.woff2", weight: "400" },
+    { path: "../fonts/proza-semibold.woff2", weight: "600" },
+  ],
+  variable: "--font-proza",
   display: "swap",
+  adjustFontFallback: false,
 });
 
-// Only transliteration is italic, and only lessons have it, so the italic is
-// fetched when a page uses it rather than preloaded everywhere.
-export const literataItalic = Literata({
-  subsets: ["latin"],
+// Transliteration is the only italic, and only some lessons have it.
+const prozaItalic = localFont({
+  src: "../fonts/proza-italic.woff2",
   style: "italic",
-  axes: ["opsz"],
-  variable: "--font-literata-italic",
+  variable: "--font-proza-italic",
+  display: "swap",
+  adjustFontFallback: false,
+  preload: false,
+});
+
+// Not preloaded, or every English page would fetch it too.
+const scheherazade = Scheherazade_New({
+  subsets: ["arabic"],
+  weight: ["400", "600"],
+  variable: "--font-scheherazade",
   display: "swap",
   preload: false,
 });
 
-export const plexSans = IBM_Plex_Sans({
-  subsets: ["latin"],
-  variable: "--font-plex",
-  display: "swap",
-});
-
-export const amiri = Amiri({
-  subsets: ["arabic"],
-  weight: ["400"],
-  variable: "--font-amiri",
-  display: "swap",
-});
-
-// Preloading it would make every English and French page download it too.
-export const naskh = Noto_Naskh_Arabic({
-  subsets: ["arabic"],
-  variable: "--font-naskh",
-  display: "swap",
+// The Qur'an only. Another font would misplace its marks, so the text waits.
+const hafs = localFont({
+  src: "../fonts/UthmanicHafs1Ver18.woff2",
+  variable: "--font-hafs",
+  display: "block",
+  adjustFontFallback: false,
   preload: false,
 });
 
-export function fontClassFor(locale: string): string {
-  return locale === "ar"
-    ? `${naskh.variable} ${amiri.variable}`
-    : `${literata.variable} ${literataItalic.variable} ${plexSans.variable} ${amiri.variable}`;
-}
+export const fontVariables = [proza, prozaItalic, scheherazade, hafs].map((font) => font.variable).join(" ");
