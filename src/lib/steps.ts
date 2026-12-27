@@ -7,7 +7,7 @@ import {
 import { pickLocalized } from "@/lib/content-i18n";
 import { drawnVerses } from "@/lib/mushaf";
 import { figureOf, type FigureName } from "@/components/figures/names";
-import type { Provenance, SalahSection, WorkSource } from "@/types/content";
+import type { ContentSource, Provenance, SalahSection, WorkSource } from "@/types/content";
 
 export interface StepWords {
   during?: "rising" | "standing";
@@ -33,10 +33,13 @@ export interface Step {
   // Said straight after the words, before anything else is read.
   after?: string;
   note?: string;
-  source?: string;
+  // Verses and hadith, in the order the step needs them.
+  references: string[];
   sources?: WorkSource[];
   // Where a reader can start another rakah, and the step that it starts at.
   again?: string;
+  // Whether going on from there instead means getting up too, with a takbir.
+  sitsUp?: boolean;
 }
 
 interface Said {
@@ -61,6 +64,9 @@ function said(words: Said | undefined, locale: string, extra: Partial<StepWords>
   ];
 }
 
+const references = (...sources: (ContentSource | undefined)[]): string[] =>
+  sources.flatMap((source) => source?.reference ?? []);
+
 export function wuduSteps(locale: string): Step[] {
   return getWuduSteps().map((step, index) => ({
     id: `step-${index + 1}`,
@@ -70,14 +76,14 @@ export function wuduSteps(locale: string): Step[] {
     times: step.repetitions,
     words: said(step.content, locale),
     note: pickLocalized(step, "notes", locale),
-    source: step.source?.reference,
+    references: references(step.source),
   }));
 }
 
 export function wuduDua(locale: string, title: string): Step[] {
   const { dua_after_wudu: dua } = getWuduData();
   if (!dua.verified) return [];
-  return [{ id: "dua", content: "dua", title, words: said(dua, locale), source: dua.source.reference }];
+  return [{ id: "dua", content: "dua", title, words: said(dua, locale), references: references(dua.source) }];
 }
 
 export function rakahSteps(locale: string): Step[] {
@@ -96,9 +102,9 @@ export function rakahSteps(locale: string): Step[] {
       ...said(step.recitation_rising, locale, { during: "rising" }),
       ...said(step.recitation_standing, locale, { during: "standing" }),
     ],
-    after: pickLocalized(step, "after_fatiha", locale),
+    after: pickLocalized(step, "after_fatiha", locale) ?? pickLocalized(step, "before_next_rakah", locale),
     note: pickLocalized(step, "notes", locale),
-    source: step.source?.reference,
+    references: references(step.source, step.takbir_source),
     sources: step.sources,
   }));
 }
@@ -121,8 +127,9 @@ export function sittingSteps(locale: string): Step[] {
       when: pickLocalized(section, "when", locale),
       figure: figureOf(id),
       words: said(section.recitation, locale),
+      after: pickLocalized(section, "before_next_rakah", locale),
       note: pickLocalized(section, "finger_note", locale),
-      source: section.source.reference,
+      references: references(section.source, section.takbir_source),
       sources: section.sources,
     }));
 }
@@ -131,6 +138,9 @@ export function sittingSteps(locale: string): Step[] {
 // supplication are for the first rakah only, so the next one starts after them.
 // It can start after the second prostration, or after the tashahhud.
 export function prayerSteps(locale: string): Step[] {
-  const again: Record<string, string> = { "salah-step-11": FATIHA.step, tashahhud: FATIHA.step };
-  return [...rakahSteps(locale), ...sittingSteps(locale)].map((step) => ({ ...step, again: again[step.content] }));
+  const choice: Record<string, Partial<Step>> = {
+    "salah-step-11": { again: FATIHA.step, sitsUp: true },
+    tashahhud: { again: FATIHA.step },
+  };
+  return [...rakahSteps(locale), ...sittingSteps(locale)].map((step) => ({ ...step, ...choice[step.content] }));
 }
