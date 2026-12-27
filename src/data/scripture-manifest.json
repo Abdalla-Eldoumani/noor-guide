@@ -128,5 +128,10 @@
         "fr": "quran.com 31 (Muhammad Hamidullah)"
       }
     }
+  },
+  "mushaf": {
+    "ayahCount": 37,
+    "sha256": "250a06a563d8b13e78dbb3964a83cd952a4007d1d9386085003581660c44a506",
+    "edition": "quran.com qpc_hafs"
   }
 }
