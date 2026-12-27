@@ -1,12 +1,12 @@
 {
   "module_id": "prayer-practice",
   "title_en": "Prayer in practice",
-  "title_ar": "الصلاة في الواقع العملي",
+  "title_ar": "الصلاة في الحياة اليومية",
   "title_fr": "La prière en pratique",
   "introduction": {
-    "content_en": "Knowing how to pray is the first step. This module answers what happens next: when each prayer's window opens and closes, what to do about a prayer you missed, how prayer changes when you travel, and what makes Friday different.",
-    "content_ar": "معرفة كيفية الصلاة أول الطريق، وهذه الوحدة تجيب عمّا بعده: متى يبدأ وقت كل صلاة وينتهي، وما العمل فيما فات منها، وكيف تتغير الصلاة في السفر، وما الذي يميز يوم الجمعة.",
-    "content_fr": "Savoir comment prier est la première étape. Ce module répond à la suite : quand s'ouvre et se ferme le temps de chaque prière, que faire d'une prière manquée, comment la prière change en voyage, et ce qui distingue le vendredi."
+    "content_en": "Knowing how to pray is the first step. This module covers what comes next: when each prayer's time begins and ends, what to do about a prayer you missed, how prayer changes when you travel, and what makes Friday different.",
+    "content_ar": "معرفة كيفية الصلاة أول الطريق. وتجيب هذه الوحدة عمّا بعدها: متى يبدأ وقت كل صلاة ومتى ينتهي، وما العمل فيما فات منها، وكيف تتغير الصلاة في السفر، وما الذي يميز يوم الجمعة.",
+    "content_fr": "Savoir prier est la première étape. Ce module présente la suite\u00a0: quand commence et finit le temps de chaque prière, que faire d'une prière manquée, comment la prière change en voyage, et ce qui distingue le vendredi."
   },
   "sections": [
     {
@@ -20,58 +20,182 @@
           "id": "window-fajr",
           "description": "Fajr: from the appearance of dawn until the sun rises.",
           "description_ar": "الفجر: من طلوع الفجر إلى طلوع الشمس.",
-          "description_fr": "Fajr : de l'apparition de l'aube jusqu'au lever du soleil.",
-          "source": "Sahih Muslim 612",
+          "description_fr": "Fajr\u00a0: de l'apparition de l'aube jusqu'au lever du soleil.",
+          "source": "Sahih Muslim 612d",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/106",
+              "url": "https://shamela.ws/book/11811/98"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "7/171",
+              "url": "https://shamela.ws/book/11430/4276"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "window-dhuhr",
           "description": "Dhuhr: from when the sun passes its highest point until the time of Asr comes.",
           "description_ar": "الظهر: من زوال الشمس إلى أن يحضر وقت العصر.",
-          "description_fr": "Dhuhr : du moment où le soleil dépasse son zénith jusqu'à l'arrivée du temps de 'Asr.",
-          "source": "Sahih Muslim 612",
+          "description_fr": "Dhuhr\u00a0: du moment où le soleil dépasse son zénith jusqu'à l'arrivée du temps de 'Asr.",
+          "source": "Sahih Muslim 612d",
+          "note": "Its time ends when an object's shadow is as long as the object, not counting the shadow it has at midday. For Abu Hanifa it ends when the shadow is twice as long, so some mosques and timetables give a later time for Asr.",
+          "note_ar": "ينتهي الوقت إذا صار ظل الشيء مثله سوى ظله عند الزوال. وعند أبي حنيفة إذا صار مثليه، ولذلك تجعل بعض المساجد والتقاويم وقت العصر متأخرًا.",
+          "note_fr": "Ce temps finit quand l'ombre d'un objet est aussi longue que lui, sans compter l'ombre qu'il a à midi. Pour Abou Hanîfa, il finit quand elle est deux fois plus longue\u00a0: certaines mosquées et certains calendriers donnent donc une heure plus tardive pour 'Asr.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/104",
+              "url": "https://shamela.ws/book/11811/96"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/40",
+              "url": "https://shamela.ws/book/11820/46"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "7/172",
+              "url": "https://shamela.ws/book/11430/4279"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration also gives a man's shadow as long as his height. On where Dhuhr ends, Ibn Rushd (Bidayat al-Mujtahid) reports that Malik, al-Shafi'i, Abu Thawr and Dawud say when an object's shadow equals its own length, while Abu Hanifa, in one of two narrations, says when it reaches twice its length.",
-          "note_ar": "يذكر الحديث أيضًا أن ظل الرجل كطوله. واختلفوا في آخر وقت الظهر: نقل ابن رشد في بداية المجتهد أن مالكًا والشافعي وأبا ثور وداود قالوا إذا صار ظل كل شيء مثله، وأن أبا حنيفة قال في إحدى الروايتين عنه إذا صار مثليه.",
-          "note_fr": "Le hadith mentionne aussi l'ombre d'un homme égale à sa taille. Sur la fin du temps de Dhuhr, Ibn Rushd (Bidayat al-Mujtahid) rapporte que Mâlik, al-Châfi'î, Abou Thawr et Dâwoud la placent quand l'ombre d'un objet égale sa longueur, et qu'Abou Hanîfa, dans l'une de ses deux narrations, la place quand elle atteint le double."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "window-asr",
-          "description": "Asr: from the end of Dhuhr until the sun turns yellow.",
-          "description_ar": "العصر: من خروج وقت الظهر إلى أن تصفر الشمس.",
-          "description_fr": "'Asr : de la fin de Dhuhr jusqu'à ce que le soleil jaunisse.",
-          "source": "Sahih Muslim 612",
+          "description": "Asr: from the end of Dhuhr until sunset. Pray it before the sun turns yellow.",
+          "description_ar": "العصر: من خروج وقت الظهر إلى غروب الشمس، وتُصلّى قبل اصفرارها.",
+          "description_fr": "'Asr\u00a0: de la fin de Dhuhr jusqu'au coucher du soleil. Accomplis-la avant que le soleil jaunisse.",
+          "source": "Sahih Muslim 612d",
+          "note": "The hadith gives the time to aim for, which ends when the sun turns yellow. Whoever prays one rakah of it before sunset has still caught it (Sahih Bukhari 579). The Malikis and Hanbalis hold it a sin to leave it that late without a reason.",
+          "note_ar": "يذكر الحديث الوقت المختار، وينتهي باصفرار الشمس. ومن أدرك ركعة منها قبل الغروب فقد أدركها (صحيح البخاري 579). ويأثم عند المالكية والحنابلة من أخّرها إلى ذلك الوقت بغير عذر.",
+          "note_fr": "Le hadith donne le moment à viser, qui finit quand le soleil jaunit. Qui en accomplit une rak'a avant le coucher du soleil l'a encore atteinte (al-Boukhârî 579). Les malikites et les hanbalites tiennent pour un péché de la retarder jusque-là sans excuse.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/104",
+              "url": "https://shamela.ws/book/11811/96"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/40",
+              "url": "https://shamela.ws/book/11820/46"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "27",
+              "url": "https://shamela.ws/book/11355/27"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "21",
+              "url": "https://shamela.ws/book/12096/21"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "2/91",
+              "url": "https://shamela.ws/book/622/644"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration ends Asr when the sun turns yellow. Ibn Rushd (Bidayat al-Mujtahid) reports two narrations from Malik: until an object's shadow is twice its length (also al-Shafi'i's view) or until the sun yellows (also Ahmad's view). The Zahiris extend it to one unit before sunset, on Abu Hurayrah's report, which Ibn Rushd says most jurists read as concerning people with an excuse.",
-          "note_ar": "ينتهي وقت العصر في الحديث باصفرار الشمس. ونقل ابن رشد في بداية المجتهد عن مالك روايتين: إلى أن يصير ظل كل شيء مثليه (وبه قال الشافعي)، وإلى أن تصفر الشمس (وبه قال أحمد). وقال أهل الظاهر: إلى أن تبقى ركعة قبل الغروب، لحديث أبي هريرة، وحمله الجمهور على أصحاب الأعذار.",
-          "note_fr": "Le hadith fait finir 'Asr quand le soleil jaunit. Ibn Rushd (Bidayat al-Mujtahid) rapporte deux narrations de Mâlik : jusqu'à ce que l'ombre d'un objet atteigne le double de sa longueur (avis aussi d'al-Châfi'î), ou jusqu'à ce que le soleil jaunisse (avis aussi d'Ahmad). Les zâhirites l'étendent jusqu'à une unité avant le coucher du soleil, d'après le hadith d'Abou Hourayra, que la plupart des juristes comprennent comme visant les personnes ayant une excuse."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "window-maghrib",
-          "description": "Maghrib: from sunset until the red twilight disappears.",
+          "description": "Maghrib: from sunset until the red glow in the sky is gone.",
           "description_ar": "المغرب: من غروب الشمس إلى مغيب الشفق الأحمر.",
-          "description_fr": "Maghrib : du coucher du soleil jusqu'à la disparition du crépuscule rouge.",
-          "source": "Sahih Muslim 612",
+          "description_fr": "Maghrib\u00a0: du coucher du soleil jusqu'à la disparition de la lueur rouge.",
+          "source": "Sahih Muslim 612d",
+          "note": "For Abu Hanifa the time lasts until the white glow that follows the red has gone too. The best-known Maliki view gives Maghrib one short time right after sunset.",
+          "note_ar": "وعند أبي حنيفة يمتد إلى مغيب البياض الذي يلي الحمرة. والمشهور عند المالكية أن للمغرب وقتًا واحدًا قصيرًا بعد الغروب.",
+          "note_fr": "Pour Abou Hanîfa, ce temps dure jusqu'à la disparition de la lueur blanche qui suit la rouge. L'avis le plus connu des malikites donne à Maghrib un seul temps, court, juste après le coucher du soleil.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/105",
+              "url": "https://shamela.ws/book/11811/97"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/40",
+              "url": "https://shamela.ws/book/11820/46"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "21",
+              "url": "https://shamela.ws/book/12096/21"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "7/174",
+              "url": "https://shamela.ws/book/11430/4283"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Ibn Rushd (Bidayat al-Mujtahid) reports that Abu Hanifa, Ahmad, Abu Thawr and Dawud give Maghrib a window that lasts until the twilight ends, while the best-known narrations from Malik and al-Shafi'i give it one short time just after sunset. They also differ on what the twilight is: Malik and al-Shafi'i say the red glow, Abu Hanifa the whiteness that follows it.",
-          "note_ar": "نقل ابن رشد في بداية المجتهد أن أبا حنيفة وأحمد وأبا ثور وداود قالوا إن للمغرب وقتًا موسعًا إلى غياب الشفق، وأن أشهر الروايات عن مالك والشافعي أن وقتها واحد بعد الغروب. واختلفوا في الشفق: فهو عند مالك والشافعي الحمرة، وعند أبي حنيفة البياض الذي بعدها.",
-          "note_fr": "Ibn Rushd (Bidayat al-Mujtahid) rapporte qu'Abou Hanîfa, Ahmad, Abou Thawr et Dâwoud donnent à Maghrib un temps qui dure jusqu'à la fin du crépuscule, alors que les narrations les mieux connues de Mâlik et d'al-Châfi'î lui donnent un seul temps, juste après le coucher du soleil. Ils divergent aussi sur le crépuscule : la lueur rouge pour Mâlik et al-Châfi'î, la blancheur qui la suit pour Abou Hanîfa."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "window-isha",
-          "description": "Isha: from the end of the twilight until the middle of the night.",
-          "description_ar": "العشاء: من مغيب الشفق إلى منتصف الليل.",
-          "description_fr": "'Ichâ : de la fin du crépuscule jusqu'au milieu de la nuit.",
-          "source": "Sahih Muslim 612",
+          "description": "Isha: from the end of the twilight until dawn. Pray it before the middle of the night.",
+          "description_ar": "العشاء: من مغيب الشفق إلى طلوع الفجر، وتُصلّى قبل منتصف الليل.",
+          "description_fr": "'Ichâ\u00a0: de la fin du crépuscule jusqu'à l'aube. Accomplis-la avant le milieu de la nuit.",
+          "source": "Sahih Muslim 612d",
+          "note": "The hadith gives the middle of the night as the end of the time to aim for, and many scholars give the first third. In the four schools the time itself lasts until dawn, though for the Malikis and Hanbalis the last part is only for someone with an excuse. Ibn Uthaymin held that it ends at the middle of the night.",
+          "note_ar": "يذكر الحديث منتصف الليل آخرًا للوقت المختار، ويجعله كثير من العلماء ثلث الليل. ويمتد وقتها عند المذاهب الأربعة إلى الفجر، لكن آخره عند المالكية والحنابلة لمن له عذر فقط. وذهب ابن عثيمين إلى أن وقتها ينتهي بمنتصف الليل.",
+          "note_fr": "Le hadith donne le milieu de la nuit comme fin du moment à viser, et beaucoup de savants donnent le premier tiers. Dans les quatre écoles, ce temps dure jusqu'à l'aube, mais pour les malikites et les hanbalites la dernière partie est réservée à celui qui a une excuse. Ibn 'Outhaymîn estimait qu'il finit au milieu de la nuit.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/105",
+              "url": "https://shamela.ws/book/11811/97"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/41",
+              "url": "https://shamela.ws/book/11820/47"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "27",
+              "url": "https://shamela.ws/book/11355/27"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "21",
+              "url": "https://shamela.ws/book/12096/21"
+            },
+            {
+              "scholar": "Ibn Uthaymin",
+              "work": "al-Sharh al-Mumti'",
+              "ref": "2/115",
+              "url": "https://shamela.ws/book/10649/628"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Ibn Rushd (Bidayat al-Mujtahid) reports three views on where it ends: a third of the night (al-Shafi'i, Abu Hanifa and the best-known view of Malik), half of the night (also reported from Malik), and the dawn (Dawud).",
-          "note_ar": "نقل ابن رشد في بداية المجتهد ثلاثة أقوال في آخر وقتها: ثلث الليل (وبه قال الشافعي وأبو حنيفة وهو المشهور عن مالك)، ونصف الليل (ورُوي عن مالك أيضًا)، وإلى طلوع الفجر (وهو قول داود).",
-          "note_fr": "Ibn Rushd (Bidayat al-Mujtahid) rapporte trois avis sur la fin de ce temps : le tiers de la nuit (al-Châfi'î, Abou Hanîfa et l'avis le plus connu de Mâlik), la moitié de la nuit (également rapporté de Mâlik) et l'aube (Dâwoud)."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -84,36 +208,101 @@
       "items": [
         {
           "id": "qada-1",
-          "description": "A prayer missed through sleep or forgetfulness is prayed as soon as you remember, and there is no sin in it.",
-          "description_ar": "من نام عن صلاة أو نسيها فليصلها إذا ذكرها ولا إثم عليه.",
-          "description_fr": "Une prière manquée par sommeil ou oubli s'accomplit dès que tu t'en souviens, et il n'y a pas de péché en cela.",
-          "source": "Sahih Bukhari 597",
+          "description": "A prayer missed through sleep or forgetfulness is prayed as soon as you wake up or remember, and there is no sin in it.",
+          "description_ar": "من نام عن صلاة أو نسيها صلّاها إذا استيقظ أو تذكّر، ولا إثم عليه.",
+          "description_fr": "Une prière manquée par sommeil ou par oubli s'accomplit dès que tu te réveilles ou que tu t'en souviens, et il n'y a pas de péché en cela.",
+          "source": "Sahih Muslim 684c",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/107",
+              "url": "https://shamela.ws/book/11811/99"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "34/26",
+              "url": "https://shamela.ws/book/11430/21498"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "qada-2",
-          "description": "Make it up in the order the prayers fall where you can.",
-          "description_ar": "وتُقضى على ترتيب الصلوات ما أمكن.",
-          "description_fr": "Rattrape-les dans l'ordre où elles se succèdent, autant que possible.",
+          "description": "Make missed prayers up in the order they fell due.",
+          "description_ar": "تُقضى الصلوات الفائتة على ترتيبها.",
+          "description_fr": "Rattrape les prières manquées dans l'ordre où elles étaient dues.",
           "source": "Sahih Bukhari 598",
+          "note": "The Hanafis, Malikis and Hanbalis hold the order obligatory, with some exceptions. For the Shafi'is it is recommended.",
+          "note_ar": "والترتيب واجب عند الحنفية والمالكية والحنابلة مع استثناءات، ومستحب عند الشافعية.",
+          "note_fr": "L'ordre est obligatoire pour les hanafites, les malikites et les hanbalites, avec des exceptions. Pour les chaféites, il est recommandé.",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "34/31",
+              "url": "https://shamela.ws/book/11430/21508"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/73",
+              "url": "https://shamela.ws/book/11820/95"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "34",
+              "url": "https://shamela.ws/book/11355/43"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "22",
+              "url": "https://shamela.ws/book/12096/22"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration records the Prophet praying the missed Asr after sunset and then Maghrib. Ibn Rushd (Bidayat al-Mujtahid) reports that Malik makes the order obligatory for five missed prayers or fewer, Abu Hanifa and al-Thawri make it obligatory while the time of the current prayer allows, and al-Shafi'i does not make it obligatory.",
-          "note_ar": "يذكر الحديث أن النبي صلى الله عليه وسلم صلى العصر الفائتة بعد الغروب ثم صلى المغرب. ونقل ابن رشد في بداية المجتهد أن مالكًا أوجب الترتيب في الخمس فما دونها، وأن أبا حنيفة والثوري أوجباه ما اتسع وقت الحاضرة، وأن الشافعي لم يوجبه.",
-          "note_fr": "Le hadith rapporte que le Prophète ﷺ a prié 'Asr, manquée, après le coucher du soleil, puis Maghrib. Ibn Rushd (Bidayat al-Mujtahid) rapporte que Mâlik rend l'ordre obligatoire pour cinq prières manquées ou moins, qu'Abou Hanîfa et ath-Thawrî le rendent obligatoire tant que le temps de la prière présente le permet, et qu'al-Châfi'î ne le rend pas obligatoire."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "qada-3",
-          "description": "If many prayers were missed over a long period, make them up gradually alongside the current prayers rather than abandoning the effort.",
-          "description_ar": "ومن فاتته صلوات كثيرة على مدة طويلة قضاها تدريجيًّا مع صلوات وقته ولا ييأس.",
-          "description_fr": "Si de nombreuses prières ont été manquées sur une longue période, rattrape-les progressivement en parallèle des prières actuelles plutôt que d'abandonner.",
-          "source": "Scholarly consensus",
+          "description": "If you missed many prayers as a Muslim, make them up bit by bit alongside today's prayers. Prayers from before you accepted Islam are not made up.",
+          "description_ar": "من فاتته صلوات كثيرة وهو مسلم قضاها شيئًا فشيئًا مع صلوات يومه. أما ما كان قبل إسلامه فلا يقضيه.",
+          "description_fr": "Si tu as manqué beaucoup de prières depuis que tu es musulman, rattrape-les peu à peu à côté des prières du jour. Les prières d'avant ton entrée dans l'islam ne se rattrapent pas.",
+          "note": "The schools agree that a person who accepts Islam does not make up earlier prayers. For prayers a Muslim left on purpose, the four schools require making them up. Some scholars, Ibn Uthaymin among them, say they are not made up and call for repentance and many good deeds instead. Ask a scholar about your own case.",
+          "note_ar": "اتفقت المذاهب على أن من أسلم لا يقضي ما فاته قبل إسلامه. وأما ما تركه المسلم عمدًا فالمذاهب الأربعة على وجوب قضائه، ويرى بعض العلماء، ومنهم ابن عثيمين، أنه لا يُقضى، وعليه التوبة والإكثار من الأعمال الصالحة. فاسأل أحد أهل العلم عن حالك.",
+          "note_fr": "Les écoles s'accordent à dire que celui qui entre en islam ne rattrape pas les prières d'avant. Pour les prières qu'un musulman a délaissées volontairement, les quatre écoles exigent de les rattraper. Certains savants, dont Ibn 'Outhaymîn, disent qu'elles ne se rattrapent pas et appellent au repentir et à de nombreuses bonnes œuvres. Interroge un savant sur ton propre cas.",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "34/26",
+              "url": "https://shamela.ws/book/11430/21499"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "22",
+              "url": "https://shamela.ws/book/12096/22"
+            },
+            {
+              "scholar": "Ibn Uthaymin",
+              "work": "al-Sharh al-Mumti'",
+              "ref": "2/137",
+              "url": "https://shamela.ws/book/10649/650"
+            },
+            {
+              "scholar": "Ibn Uthaymin",
+              "work": "al-Sharh al-Mumti'",
+              "ref": "2/139",
+              "url": "https://shamela.ws/book/10649/652"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Ibn Rushd (Bidayat al-Mujtahid) records agreement that a prayer missed through sleep or forgetting is made up. For a prayer left deliberately, most jurists require it to be made up, while the Zahiris, and later Ibn Taymiyyah and Ibn Rajab, say it is not required (as set out on islamqa.info). Ask a local scholar about your own case.",
-          "note_ar": "اتفق المسلمون، كما ذكر ابن رشد في بداية المجتهد، على قضاء ما فات بنوم أو نسيان. وفيمن تركها عمدًا: الجمهور على وجوب القضاء، وقال أهل الظاهر ومن المتأخرين ابن تيمية وابن رجب لا يجب (كما في الإسلام سؤال وجواب). فليسأل عن حاله أهل العلم.",
-          "note_fr": "Ibn Rushd (Bidayat al-Mujtahid) rapporte l'accord des musulmans sur le rattrapage d'une prière manquée par sommeil ou oubli. Pour une prière délaissée volontairement, la plupart des juristes exigent de la rattraper, tandis que les zâhirites, puis Ibn Taymiyya et Ibn Rajab, disent qu'elle n'est pas due (d'après islamqa.info). Demande conseil à un savant pour ton cas."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -127,46 +316,146 @@
           "id": "travel-1",
           "description": "A traveller shortens the four-unit prayers to two: Dhuhr, Asr, and Isha.",
           "description_ar": "يقصر المسافر الرباعية إلى ركعتين: الظهر والعصر والعشاء.",
-          "description_fr": "Le voyageur raccourcit à deux unités les prières de quatre : Dhuhr, 'Asr et 'Ichâ.",
+          "description_fr": "Le voyageur raccourcit à deux unités les prières de quatre\u00a0: Dhuhr, 'Asr et 'Ichâ.",
           "source": "Quran 4:101",
+          "note": "Shortening is obligatory for the Hanafis and a stressed sunnah for the Malikis. For the Shafi'is and Hanbalis it is a permission that is better to take. Behind an imam who prays four, you pray four.",
+          "note_ar": "القصر واجب عند الحنفية، وسنة مؤكدة عند المالكية، ورخصة الأخذ بها أفضل عند الشافعية والحنابلة. ومن صلى خلف إمام يتم الصلاة أتم معه أربعًا.",
+          "note_fr": "Raccourcir est obligatoire pour les hanafites et une sunna appuyée pour les malikites. Pour les chaféites et les hanbalites, c'est une permission qu'il vaut mieux prendre. Derrière un imam qui prie quatre unités, tu en pries quatre.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/236",
+              "url": "https://shamela.ws/book/11811/229"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/80",
+              "url": "https://shamela.ws/book/11820/106"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "43",
+              "url": "https://shamela.ws/book/11355/56"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "45",
+              "url": "https://shamela.ws/book/12096/48"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "3/273",
+              "url": "https://shamela.ws/book/622/1316"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "travel-2",
           "description": "Fajr stays two units and Maghrib stays three.",
-          "description_ar": "وتبقى الفجر ركعتين والمغرب ثلاثًا.",
+          "description_ar": "وتبقى صلاة الفجر ركعتين والمغرب ثلاثًا.",
           "description_fr": "Fajr reste à deux unités et Maghrib à trois.",
-          "source": "Sahih Bukhari 1090",
+          "source": "Sahih Bukhari 1092",
+          "note": "The scholars agree on this.",
+          "note_ar": "وهذا مجمع عليه.",
+          "note_fr": "Les savants s'accordent là-dessus.",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "27/280",
+              "url": "https://shamela.ws/book/11430/17165"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Maghrib is not shortened. The narration establishes the shortening of the four-unit prayers; that Maghrib stays three is by established practice.",
-          "note_ar": "ولا تُقصر المغرب. والحديث يثبت قصر الرباعية، وأما بقاء المغرب ثلاثًا فبالعمل المستفيض.",
-          "note_fr": "Maghrib n'est pas raccourcie. La narration établit le raccourcissement des prières de quatre unités ; que Maghrib reste à trois relève de la pratique établie."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "travel-3",
-          "description": "On a journey, Dhuhr may be prayed together with Asr, and Maghrib together with Isha.",
+          "description": "On a journey you may pray Dhuhr together with Asr, and Maghrib together with Isha.",
           "description_ar": "يجوز للمسافر الجمع بين الظهر والعصر، وبين المغرب والعشاء.",
-          "description_fr": "En voyage, Dhuhr peut être accomplie avec 'Asr, et Maghrib avec 'Ichâ.",
+          "description_fr": "En voyage, tu peux réunir Dhuhr et 'Asr, et Maghrib et 'Ichâ.",
           "source": "Sahih Muslim 706a",
+          "note": "The Hanafis combine prayers only at Arafah and Muzdalifah, during Hajj. Salih al-Fawzan adds that when you have stopped somewhere on the way, praying each prayer in its own time is better.",
+          "note_ar": "ولا يجمع الحنفية إلا بعرفة ومزدلفة في الحج. وذكر صالح الفوزان أن المسافر إذا نزل في أثناء سفره فالأفضل له أن يصلي كل صلاة في وقتها.",
+          "note_fr": "Les hanafites ne réunissent les prières qu'à 'Arafa et à Mouzdalifa, pendant le Hajj. Sâlih al-Fawzân ajoute que, lorsque tu fais halte en chemin, il vaut mieux accomplir chaque prière dans son temps.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/238",
+              "url": "https://shamela.ws/book/11811/231"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "15/286",
+              "url": "https://shamela.ws/book/11430/9319"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "45",
+              "url": "https://shamela.ws/book/12096/48"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration records that the Prophet did this on the Tabuk expedition. It does not say whether the prayers were joined in the time of the first or the second. Ibn Rushd (Bidayat al-Mujtahid) reports that most jurists allow joining on a journey, while Abu Hanifa and his companions allow it only at Arafah and Muzdalifah. Among those who allow it, al-Shafi'i accepts either time, and one narration from Malik prefers the later.",
-          "note_ar": "يذكر الحديث أن النبي صلى الله عليه وسلم فعل ذلك في غزوة تبوك، ولا يبين هل كان الجمع في وقت الأولى أم الثانية. ونقل ابن رشد في بداية المجتهد أن الجمهور على جواز الجمع في السفر، وأن أبا حنيفة وأصحابه لا يجيزونه إلا بعرفة والمزدلفة. ومن أجازه فالشافعي يجيزه في الوقتين، وعن مالك رواية تختار التأخير.",
-          "note_fr": "Le hadith rapporte que le Prophète ﷺ l'a fait lors de l'expédition de Tabouk, sans préciser si les prières étaient jointes dans le temps de la première ou de la seconde. Ibn Rushd (Bidayat al-Mujtahid) rapporte que la plupart des juristes autorisent la jonction en voyage, tandis qu'Abou Hanîfa et ses compagnons ne l'admettent qu'à 'Arafa et à Mouzdalifa. Parmi ceux qui l'autorisent, al-Châfi'î admet l'un ou l'autre temps, et une narration de Mâlik préfère le second."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "travel-4",
-          "description": "The schools differ on the distance and duration that make someone a traveller. Follow what your local mosque teaches.",
-          "description_ar": "واختلف الفقهاء في مسافة السفر ومدته، فاتبع ما يُفتى به في بلدك.",
-          "description_fr": "Les écoles divergent sur la distance et la durée qui font de quelqu'un un voyageur. Suis l'enseignement de ta mosquée locale.",
-          "source": "Sahih Bukhari 1081",
+          "description": "For most scholars a journey of about 80 km (50 miles) counts as travel, and the shortening ends once you plan to stay in one place for about four days or more.",
+          "description_ar": "يُعدّ السفر عند أكثر العلماء مسافة ثمانين كيلومترًا تقريبًا، وينقطع القصر لمن نوى الإقامة في مكان نحو أربعة أيام فأكثر.",
+          "description_fr": "Pour la plupart des savants, un trajet d'environ 80 km compte comme un voyage, et l'on cesse de raccourcir dès que l'on prévoit de rester au même endroit environ quatre jours ou plus.",
+          "note": "The Hanafis go by a journey of three days at walking pace and by a stay of fifteen days. Follow what your local mosque teaches.",
+          "note_ar": "ويعتبر الحنفية مسيرة ثلاثة أيام، وإقامة خمسة عشر يومًا. فاتبع ما يُفتى به في مسجدك.",
+          "note_fr": "Les hanafites retiennent trois jours de marche et un séjour de quinze jours. Suis l'enseignement de ta mosquée.",
+          "sources": [
+            {
+              "scholar": "The Permanent Committee for Fatwa",
+              "work": "Fatawa al-Lajna al-Da'ima",
+              "ref": "8/90",
+              "url": "https://shamela.ws/book/8381/5561"
+            },
+            {
+              "scholar": "Ibn Baz",
+              "work": "Majmu' Fatawa",
+              "ref": "30/190",
+              "url": "https://shamela.ws/book/21537/16037"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/80",
+              "url": "https://shamela.ws/book/11820/106"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "43",
+              "url": "https://shamela.ws/book/11355/56"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "44",
+              "url": "https://shamela.ws/book/12096/47"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "3/280",
+              "url": "https://shamela.ws/book/622/1323"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration records a journey on which the prayer was shortened. The thresholds of distance and duration are inferences the schools draw from reports like it, and they differ.",
-          "note_ar": "يذكر الحديث سفرا قصرت فيه الصلاة، وأما تحديد المسافة والمدة فاجتهاد اختلفت فيه المذاهب.",
-          "note_fr": "Le hadith rapporte un voyage durant lequel la prière fut raccourcie. Les seuils de distance et de durée sont des déductions des écoles, qui divergent entre elles."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -179,24 +468,85 @@
       "items": [
         {
           "id": "jumuah-1",
-          "description": "It replaces Dhuhr on Friday and is obligatory on adult men who are resident.",
-          "description_ar": "تقوم مقام الظهر يوم الجمعة، وهي واجبة على الرجال البالغين المقيمين.",
-          "description_fr": "Elle remplace Dhuhr le vendredi et est obligatoire pour les hommes adultes résidents.",
+          "description": "It is prayed in congregation at Dhuhr time, and whoever prays it does not pray Dhuhr. It is obligatory on men who are adult and resident. If you miss it, pray Dhuhr.",
+          "description_ar": "تُصلّى جماعةً في وقت الظهر، ومن صلاها لم يصلِّ الظهر. وهي واجبة على الرجال البالغين المقيمين، ومن فاتته صلّى الظهر.",
+          "description_fr": "Elle s'accomplit en assemblée à l'heure de Dhuhr, et celui qui la prie ne prie pas Dhuhr. Elle est obligatoire pour les hommes adultes et résidents. Si tu la manques, prie Dhuhr.",
           "source": "Quran 62:9",
+          "note": "Women, travellers and the ill are not obliged to go. If they attend, it counts for them and they do not pray Dhuhr.",
+          "note_ar": "ولا تجب على المرأة والمسافر والمريض، فإن حضروها أجزأتهم عن الظهر.",
+          "note_fr": "Les femmes, les voyageurs et les malades n'y sont pas tenus. S'ils y assistent, elle leur suffit et ils ne prient pas Dhuhr.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/256",
+              "url": "https://shamela.ws/book/11811/249"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/257",
+              "url": "https://shamela.ws/book/11811/250"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/83",
+              "url": "https://shamela.ws/book/11820/109"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "45",
+              "url": "https://shamela.ws/book/11355/59"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "46",
+              "url": "https://shamela.ws/book/12096/50"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The verse does not list who is bound. Ibn Rushd (Bidayat al-Mujtahid) records agreement that Friday prayer is not required of women or of the ill, and disagreement over the traveller and the slave. Most jurists exempt the traveller, while the Zahiris hold it binding on him (Ibn Hazm, al-Muhalla, as quoted in Bughyat al-Muqtasid).",
-          "note_ar": "لا تبين الآية من تجب عليه الجمعة. ونقل ابن رشد في بداية المجتهد الاتفاق على أنها لا تجب على المرأة ولا المريض، والخلاف في المسافر والعبد: فأكثر الفقهاء على إسقاطها عن المسافر، وأهل الظاهر على وجوبها عليه (ابن حزم، المحلى، كما في بغية المقتصد).",
-          "note_fr": "Le verset n'indique pas qui est tenu de prier le vendredi. Ibn Rushd (Bidayat al-Mujtahid) rapporte l'accord pour dire que la joumou'a n'est pas due par la femme ni par le malade, et le désaccord pour le voyageur et l'esclave : la plupart des juristes en dispensent le voyageur, tandis que les zâhirites la lui imposent (Ibn Hazm, al-Muhalla, cité dans Bughyat al-Muqtasid)."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "jumuah-2",
           "description": "The sermon is given standing, in two parts, with the speaker sitting between them.",
-          "description_ar": "تكون الخطبة قائمًا في خطبتين يجلس الخطيب بينهما.",
-          "description_fr": "Le sermon se donne debout, en deux parties, celui qui le prononce s'asseyant entre les deux.",
+          "description_ar": "يخطب الإمام قائمًا خطبتين، ويجلس بينهما.",
+          "description_fr": "Le sermon se prononce debout, en deux parties, et l'imam s'assied entre les deux.",
           "source": "Sahih Muslim 861",
+          "note": "This is how the Prophet ﷺ gave it. The schools differ on which of these are required.",
+          "note_ar": "هكذا كان النبي ﷺ يخطب، واختلفت المذاهب فيما يجب من ذلك.",
+          "note_fr": "C'est ainsi que le Prophète ﷺ le prononçait. Les écoles divergent sur ce qui en est exigé.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/263",
+              "url": "https://shamela.ws/book/11811/256"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/82",
+              "url": "https://shamela.ws/book/11820/108"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "45",
+              "url": "https://shamela.ws/book/11355/59"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "48",
+              "url": "https://shamela.ws/book/12096/52"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "jumuah-2b",
@@ -204,20 +554,57 @@
           "description_ar": "صلاة الجمعة ركعتان.",
           "description_fr": "La prière du vendredi compte deux unités.",
           "source": "Sunan an-Nasa'i 1420",
+          "note": "The scholars agree on this. Al-Albani graded the report sahih, while al-Nasa'i noted that its narrator Abd al-Rahman ibn Abi Layla did not hear it from Umar himself.",
+          "note_ar": "وهذا مجمع عليه. والأثر صححه الألباني، وقال النسائي إن راويه عبد الرحمن بن أبي ليلى لم يسمع من عمر.",
+          "note_fr": "Les savants s'accordent là-dessus. Al-Albânî a jugé le récit sahîh, tandis qu'an-Nasâ'î a signalé que son rapporteur 'Abd ar-Rahmân ibn Abî Laylâ ne l'a pas entendu de 'Omar lui-même.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/264",
+              "url": "https://shamela.ws/book/11811/257"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The report is Umar's, who attributes the wording to the Prophet. Sunnah.com shows the grading Sahih (Darussalam) and records al-Nasa'i's own remark that the narrator Abd al-Rahman ibn Abi Layla did not hear from Umar.",
-          "note_ar": "الرواية عن عمر، وهو ينسب لفظها إلى النبي صلى الله عليه وسلم. وحكمها صحيح عند دار السلام، وقال النسائي: عبد الرحمن بن أبي ليلى لم يسمع من عمر.",
-          "note_fr": "Le récit est de 'Omar, qui en attribue la formulation au Prophète ﷺ. Sunnah.com indique le jugement Sahih (Darussalam) et rapporte la remarque d'an-Nasâ'î lui-même : le narrateur 'Abd ar-Rahmân ibn Abî Laylâ n'a pas entendu 'Omar."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "jumuah-3",
-          "description": "Listen silently during the sermon. Speaking during it removes its reward.",
-          "description_ar": "ويجب الإنصات أثناء الخطبة، ومن تكلم فيها فقد لغا.",
-          "description_fr": "Écoute en silence pendant le sermon. Parler pendant celui-ci en annule la récompense.",
+          "description": "Listen silently during the sermon. Even telling someone else to be quiet counts as idle talk.",
+          "description_ar": "أنصت أثناء الخطبة، فحتى قولك لمن بجانبك: أنصت، لغو.",
+          "description_fr": "Écoute le sermon en silence. Même dire à quelqu'un de se taire est une parole vaine.",
           "source": "Sahih Bukhari 934",
+          "note": "The Hanafis, Malikis and Hanbalis hold the silence obligatory. The Shafi'is recommend it.",
+          "note_ar": "والإنصات واجب عند الحنفية والمالكية والحنابلة، ومستحب عند الشافعية.",
+          "note_fr": "Ce silence est obligatoire pour les hanafites, les malikites et les hanbalites. Les chaféites le recommandent.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/249",
+              "url": "https://shamela.ws/book/11811/242"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "3/384",
+              "url": "https://shamela.ws/book/622/1426"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "35/116",
+              "url": "https://shamela.ws/book/11430/22311"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "48",
+              "url": "https://shamela.ws/book/12096/52"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "jumuah-4",
@@ -225,23 +612,63 @@
           "description_ar": "يغتسل المرء ويتطهر ما استطاع ويدّهن أو يتطيب، ثم يخرج إلى الجمعة.",
           "description_fr": "Prends un bain, purifie-toi autant que tu le peux et mets de l'huile ou du parfum avant de te rendre à la prière du vendredi.",
           "source": "Sahih Bukhari 883",
+          "note": "Most scholars hold the bath a sunnah, and the prayer is valid without it. A woman leaves out the perfume when she goes to the mosque (Sahih Muslim 443b).",
+          "note_ar": "والغسل سنة عند أكثر العلماء، وتصح الصلاة بدونه. ولا تتطيب المرأة إذا خرجت إلى المسجد (صحيح مسلم 443b).",
+          "note_fr": "La plupart des savants tiennent ce bain pour une sunna, et la prière est valable sans lui. Une femme ne met pas de parfum pour aller à la mosquée (Mouslim 443b).",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/248",
+              "url": "https://shamela.ws/book/11811/241"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/211",
+              "url": "https://shamela.ws/book/11811/204"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "46",
+              "url": "https://shamela.ws/book/11355/62"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "3/370",
+              "url": "https://shamela.ws/book/622/1412"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration joins these with going out quietly and keeping silent during the sermon. Whether the Friday bath is obligatory is disputed: Ibn Rushd (Bidayat al-Mujtahid) reports that most jurists hold it a sunnah and the Zahiris hold it obligatory, and that none makes the prayer invalid without it.",
-          "note_ar": "يجمع الحديث بين هذه الأمور والخروج بسكينة والإنصات أثناء الخطبة. واختلف في وجوب غسل الجمعة: نقل ابن رشد في بداية المجتهد أن الجمهور على أنه سنة وأن أهل الظاهر على أنه فرض، وأنه لا خلاف في أن الصلاة تصح بدونه.",
-          "note_fr": "Le hadith associe ces gestes au fait de sortir avec calme et de se taire pendant le sermon. L'obligation du bain du vendredi est disputée : Ibn Rushd (Bidayat al-Mujtahid) rapporte que la plupart des juristes y voient une sunna et que les zâhirites le tiennent pour obligatoire, sans que personne n'invalide la prière en son absence."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "jumuah-5",
-          "description": "Women may attend but it is not obligatory on them; they pray Dhuhr if they do not.",
-          "description_ar": "ويجوز للنساء الحضور ولا تجب عليهن، فإن لم يحضرن صلّين الظهر.",
-          "description_fr": "Les femmes peuvent y assister sans que ce soit obligatoire ; sinon elles accomplissent Dhuhr.",
+          "description": "Women may attend, but it is not obligatory on them. They pray Dhuhr if they do not go.",
+          "description_ar": "وللنساء أن يحضرنها ولا تجب عليهن، فإن لم يحضرن صلّين الظهر.",
+          "description_fr": "Les femmes peuvent y assister, mais ce n'est pas obligatoire pour elles. Si elles n'y vont pas, elles accomplissent Dhuhr.",
           "source": "Scholarly consensus",
+          "note": "Ibn al-Mundhir reported the agreement of the scholars on this.",
+          "note_ar": "نقل ابن المنذر إجماع أهل العلم على ذلك.",
+          "note_fr": "Ibn al-Moundhir a rapporté l'accord des savants là-dessus.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/258",
+              "url": "https://shamela.ws/book/11811/251"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/83",
+              "url": "https://shamela.ws/book/11820/109"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Ibn Rushd (Bidayat al-Mujtahid) lists being male as a condition the jurists agree on, and Ibn al-Qattan (al-Iqna' fi Masa'il al-Ijma', as quoted in Bughyat al-Muqtasid) records agreement that women who attend pray with the imam and it suffices.",
-          "note_ar": "عدّ ابن رشد في بداية المجتهد الذكورة شرطًا متفقًا عليه، ونقل ابن القطان في الإقناع في مسائل الإجماع (كما في بغية المقتصد) الإجماع على أن المرأة إن حضرت صلّت مع الإمام وأجزأها ذلك.",
-          "note_fr": "Ibn Rushd (Bidayat al-Mujtahid) range la masculinité parmi les conditions sur lesquelles les juristes s'accordent, et Ibn al-Qattân (al-Iqnâ' fî masâ'il al-ijmâ', cité dans Bughyat al-Muqtasid) rapporte l'accord pour dire que les femmes qui y assistent prient avec l'imam et que cela leur suffit."
+          "compared_with_books": "2026-12-27"
         }
       ]
     }
