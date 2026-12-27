@@ -1,6 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { PageWrapper } from "@/components/layout/PageWrapper";
-import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Page } from "@/components/layout/Page";
 import { absoluteUrl } from "@/lib/site";
 import { MasjidFinderClient } from "./MasjidFinderClient";
 
@@ -23,17 +22,13 @@ export default async function MasjidFinderPage({ params }: Params) {
   const tCrumb = await getTranslations({ locale, namespace: "breadcrumb" });
 
   return (
-    <PageWrapper>
-      <Breadcrumb
-        items={[
-          { label: tCrumb("home"), href: "/" },
-          { label: tCrumb("tools"), href: "/tools" },
-          { label: tCrumb("masjidFinder") },
-        ]}
-      />
-      <h1 className="mt-6 font-prose text-title-sm font-semibold text-ink sm:text-title">{t("title")}</h1>
-      <p className="mt-3 max-w-prose text-body text-ink-2">{t("subtitle")}</p>
+    <Page
+      hour="noon"
+      crumbs={[{ label: tCrumb("tools"), href: "/tools" }, { label: tCrumb("masjidFinder") }]}
+      title={t("title")}
+      intro={t("subtitle")}
+    >
       <MasjidFinderClient />
-    </PageWrapper>
+    </Page>
   );
 }
