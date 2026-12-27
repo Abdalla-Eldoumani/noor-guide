@@ -23,4 +23,5 @@ export const STORAGE_KEYS = {
   settings: "noor-settings",
   progress: "noor-progress",
   bookmarks: "noor-bookmarks",
+  steps: "noor-steps",
 } as const;
