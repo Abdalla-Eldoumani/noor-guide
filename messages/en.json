@@ -57,10 +57,6 @@
     "markComplete": "Mark this part as done",
     "alreadyComplete": "You have finished this part.",
     "pagerLabel": "More parts",
-    "memorizationTitle": "Practise memorising",
-    "memorizationHelper": "Read the Arabic first, then show the transliteration to check yourself.",
-    "transliteration": "Transliteration",
-    "translation": "Translation",
     "scholarsDiffer": "Scholars differ here",
     "openSteps": "Go through it step by step",
     "nextPart": "Next, part {number}",
@@ -107,14 +103,20 @@
     }
   },
   "surahs": {
-    "surahNumberLabel": "Surah {number}",
     "translationNote": "The English meanings on this page are the Saheeh International translation.",
     "playFullSurah": "Play the whole surah",
     "stopPlayback": "Stop",
     "loadingAudio": "Loading the recitation",
     "audioError": "The recitation could not be loaded. Try again in a moment.",
     "playVerseAria": "Play verse {number}",
-    "pauseVerseAria": "Stop verse {number}"
+    "pauseVerseAria": "Stop verse {number}",
+    "play": "Play",
+    "showSounds": "Show how it sounds",
+    "hideSounds": "Hide how it sounds",
+    "showMeans": "Show what it means",
+    "hideMeans": "Hide what it means",
+    "practise": "To learn a surah by heart, hide how it sounds and what it means, and read the Arabic. Then show them again to check yourself.",
+    "reciter": "Recited by Mishary Alafasy."
   },
   "duas": {
     "bookmarkAdd": "Save this du'a",
