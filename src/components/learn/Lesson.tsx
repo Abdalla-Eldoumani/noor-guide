@@ -96,9 +96,8 @@ export function Lesson({ nav, title, titleAr, schoolsNote, unreviewed, steps, co
                   sizes="(min-width: 64rem) 41rem, 100vw"
                   className="h-40 w-full object-cover object-[50%_38%] sm:h-56"
                 />
-                <span className="mt-4 block text-small text-soft">{t("nextPart", { number: nav.number + 1 })}</span>
-                <span className="block text-head font-semibold underline decoration-2 underline-offset-4">
-                  {nav.next.title}
+                <span className="mt-5 block text-head font-semibold underline decoration-2 underline-offset-4">
+                  {t("nextPart", { number: nav.number + 1, title: nav.next.title })}
                 </span>
               </Link>
             )}
