@@ -18,6 +18,10 @@ import { daylight } from "./sky.mjs";
 // than these would save nobody anything.
 const SIZES = { wide: [2400, 800], tall: [1200], long: [1200] };
 
+// What a link shows when somebody shares it, cut from the wide picture. Whatever
+// draws the words on it only reads JPEG.
+const SHARE = { hour: "morning", width: 1200, height: 630 };
+
 const args = process.argv.slice(2);
 const draft = args.includes("--draft") ? args[args.indexOf("--draft") + 1] : null;
 const wanted = args.filter((a) => HOURS.some((h) => h.id === a));
@@ -49,6 +53,11 @@ for (const hour of HOURS) {
     if (draft) {
       await image.png().toFile(path.join(out, `${hour.id}-${name}.png`));
       continue;
+    }
+    if (name === "wide" && hour.id === SHARE.hour) {
+      const { width, height } = SHARE;
+      const file = path.join(import.meta.dirname, "../../src/assets/share-wall.jpg");
+      await image.clone().resize({ width, height, position: "top" }).jpeg({ quality: 88 }).toFile(file);
     }
     for (const width of SIZES[name]) {
       const sized = image.clone().resize({ width, kernel: "lanczos3" });
