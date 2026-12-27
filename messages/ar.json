@@ -55,7 +55,7 @@
     "pagerLabel": "وحدات أخرى",
     "scholarsDiffer": "اختلف العلماء هنا",
     "openSteps": "ابدأ خطوة بخطوة",
-    "nextPart": "التالي: الوحدة {number}",
+    "nextPart": "التالي، الوحدة {number}: {title}",
     "previousPart": "العودة إلى الوحدة {number}: {title}"
   },
   "pillars": {
