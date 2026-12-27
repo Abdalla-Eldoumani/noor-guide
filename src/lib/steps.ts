@@ -73,7 +73,8 @@ export function wuduSteps(locale: string): Step[] {
     content: step.id,
     title: pickLocalized(step, "title", locale) ?? step.title_en,
     instruction: pickLocalized(step, "instruction", locale) ?? step.instruction_en,
-    times: step.repetitions,
+    // Three times is in the instruction itself, and saying it twice reads as nine.
+    times: step.repetitions === 1 ? 1 : undefined,
     words: said(step.content, locale),
     note: pickLocalized(step, "notes", locale),
     references: references(step.source),
