@@ -88,6 +88,16 @@ test("'Say Ameen' comes straight after al-Fatiha and before any note", () => {
   assert.ok(words > 0 && words < after && after < note);
 });
 
+test("a step of wudu that's done three times says so in its instruction", () => {
+  const steps = read("src/data/content/wudu-steps.json").steps.filter((step: Item) => Number(step.repetitions) > 1);
+  assert.equal(steps.length, 6);
+  for (const step of steps) {
+    assert.equal(step.repetitions, 3);
+    for (const [locale, words] of [["en", "three times"], ["ar", "ثلاث مرات"], ["fr", "trois fois"]])
+      assert.ok(step[`instruction_${locale}`].includes(words), `${step.id} in ${locale}`);
+  }
+});
+
 test("where a rakah ends the prayer says how to get up, and which hadith it's from", () => {
   const { steps_of_one_rakah: steps, tashahhud } = read("src/data/content/salah-steps.json");
   const takbirs = (text: string) => text.match(/Allahu Akbar|الله أكبر|Allâhou akbar/g)?.length;
