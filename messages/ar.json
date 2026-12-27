@@ -10,7 +10,6 @@
     "comma": "، "
   },
   "nav": {
-    "home": "الرئيسية",
     "learn": "تعلّم",
     "tools": "أدوات",
     "progress": "تقدّمي"
@@ -48,7 +47,6 @@
   },
   "lesson": {
     "partOf": "الوحدة {number} من {total}",
-    "partNumber": "الوحدة {number}",
     "schoolsNote": "تختلف المذاهب الفقهية في بعض تفاصيل هذا الدرس، ويستطيع إمام مسجدك أو معلّمك أن يشرحها لك.",
     "reviewNote": "قورنت هذه الأحكام بالكتب المذكورة تحت كل حكم منها، ولم يراجع هذه الصفحة أحد من أهل العلم، فاسأل إمام مسجدك أو معلّمك قبل أن تعتمد على تفصيل منها.",
     "contentsLabel": "في هذا الدرس",
@@ -59,9 +57,6 @@
     "openSteps": "ابدأ خطوة بخطوة",
     "nextPart": "التالي: الوحدة {number}",
     "previousPart": "العودة إلى الوحدة {number}: {title}"
-  },
-  "aqeedah": {
-    "keyPoints": "النقاط الأساسية"
   },
   "pillars": {
     "learnMore": "انتقل إلى الدرس"
@@ -82,11 +77,6 @@
     "tableHeaderSunnahAfter": "بعدها",
     "rakahHeading": "خطوات الركعة",
     "rakahSubheading": "هذه خطوات الركعة الواحدة، والنية وتكبيرة الإحرام ودعاء الاستفتاح في الركعة الأولى وحدها. ويختلف عدد الركعات من صلاة إلى أخرى، انظر الجدول أعلاه.",
-    "positionStanding": "القيام",
-    "positionBowing": "الركوع",
-    "positionProstrating": "السجود",
-    "positionSitting": "الجلوس",
-    "whenLabel": "متى: {when}",
     "whileRising": "أثناء الرفع",
     "onceStanding": "عند الاعتدال",
     "tableHeaderSunnah": "السنّة",
@@ -275,7 +265,6 @@
     "page": "ص {page}"
   },
   "landmarks": {
-    "breadcrumb": "مسار التنقّل",
     "mainNav": "التنقّل الرئيسي",
     "bottomNav": "شريط التنقّل السفلي"
   },
