@@ -35,7 +35,7 @@
     "minutes": "{minutes} دقيقة",
     "statusDone": "مكتملة",
     "statusCurrent": "قيد التعلّم",
-    "finished": "{done, plural, one {أنهيت وحدة واحدة من أصل {total}.} two {أنهيت وحدتين من أصل {total}.} few {أنهيت {done} وحدات من أصل {total}.} other {أنهيت {done} وحدة من أصل {total}.}}",
+    "finished": "أنهيت {done} من الوحدات الـ{total}.",
     "allFinished": "أنهيت كل الوحدات.",
     "noneFinished": "لم تُنهِ أي وحدة بعد. وكل وحدة تُضيء هنا حين تُنهيها."
   },
@@ -230,7 +230,7 @@
     "resetConfirmYes": "امسحه",
     "resetCancel": "أبقِه",
     "since": "بدأت في {date}.",
-    "streak": "زرت الدليل {count, plural, two {يومين متتاليين} few {# أيام متتالية} many {# يومًا متتاليًا} other {# يوم متتالٍ}}."
+    "streak": "هذا يومك الـ{count} على التوالي."
   },
   "notFound": {
     "title": "هذه الصفحة غير موجودة",
