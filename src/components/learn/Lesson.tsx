@@ -32,8 +32,8 @@ export function Lesson({ nav, title, titleAr, schoolsNote, unreviewed, steps, co
   return (
     <article data-hour={hour} data-wall="beside">
       <Crumbs items={[{ label: tCrumb("learn"), href: "/learn" }, { label: title }]} />
-      <div className="lesson-wall">
-        <Wall hour={hour} frame="tall" sizes="(min-width: 64rem) 38vw, 100vw" first />
+      <div className="lesson-wall" data-light={nav.number < 4 || hour === "night" ? "right" : "left"}>
+        <Wall hour={hour} frame="tall" beside sizes="100vw" first />
       </div>
 
       <div className="frame">
