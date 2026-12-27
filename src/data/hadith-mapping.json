@@ -14,7 +14,7 @@
       "note": "Covers the beard alone. The fingers and toes are in Sunan Abu Dawud 142."
     },
     "Jami' at-Tirmidhi 96": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
@@ -22,7 +22,7 @@
       "confirmedWording": "leave the leather socks on for three days when travelling, after relieving oneself, urinating or sleeping",
       "grade": "hasan",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "Names sleep beside relieving oneself and urinating."
     },
     "Jami' at-Tirmidhi 1078": {
@@ -37,7 +37,7 @@
       "checkedAgainst": "sunnah.com"
     },
     "Jami' at-Tirmidhi 3505": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "duas-daily.json"
       ],
@@ -45,7 +45,7 @@
       "confirmedWording": "the supplication of Dhun-Nun in the whale, and that Allah answers any Muslim who calls on Him with it",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Quran 2:127": {
       "status": "verified",
@@ -373,13 +373,13 @@
       "note": "A general principle, and the usual proof for beginning with the right."
     },
     "Sahih Bukhari 185": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
       "narrator": "Yahya al-Mazini, from Abdullah ibn Zayd",
       "confirmedWording": "wiped his head with both hands, from the front to the nape and back to where he began",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 248": {
       "status": "verified",
@@ -391,13 +391,13 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 257": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "taharah.json"
       ],
       "narrator": "Maymunah",
       "confirmedWording": "washed his hands twice or three times, then poured water on his left hand and washed his private parts",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 282": {
       "status": "verified",
@@ -428,22 +428,22 @@
       "note": "Covers prayer only. The fast is in Sahih Muslim 335c."
     },
     "Sahih Bukhari 338": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "taharah.json"
       ],
       "narrator": "Abd al-Rahman ibn Abza, from Ammar ibn Yasir",
       "confirmedWording": "struck the earth with his palms, blew on them, then wiped his face and his hands with them",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 579": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "prayer-practice.json"
       ],
       "narrator": "Abu Hurayrah",
       "confirmedWording": "whoever catches one rakah of Asr before the sun sets has caught Asr",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 598": {
       "status": "verified",
@@ -597,13 +597,13 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 1092": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "prayer-practice.json"
       ],
       "narrator": "Abdullah ibn Umar",
       "confirmedWording": "on a journey he delays Maghrib and prays it as three rakahs, then says the taslim",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "The data set has the same text under 1091."
     },
     "Sahih Bukhari 1224": {
@@ -702,31 +702,31 @@
       "note": "About the dead of Uhud."
     },
     "Sahih Bukhari 2760": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Aishah",
       "confirmedWording": "a man asks whether he may give charity for his mother, who died suddenly, and is told yes",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 2761": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Ibn Abbas",
       "confirmedWording": "Sa'd ibn Ubadah asks about a vow his mother left, and is told to fulfil it for her",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 3369": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
       "narrator": "Abu Humayd as-Sa'idi",
       "confirmedWording": "another wording of the blessings: upon Muhammad, his wives and his offspring",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 3370": {
       "status": "verified",
@@ -738,13 +738,13 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 5814": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Aishah",
       "confirmedWording": "when he died he was covered with a striped cloak",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 6251": {
       "status": "verified",
@@ -783,13 +783,13 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sahih Bukhari 7381": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
       "narrator": "Abdullah ibn Mas'ud",
       "confirmedWording": "at-tahiyyatu lillahi was-salawatu wat-tayyibat, to the end, with nothing between the words",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "The same words are in 831, with a remark in the middle."
     },
     "Sahih Muslim 8a": {
@@ -811,43 +811,43 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 226a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
       "narrator": "Humran, freed slave of Uthman",
       "confirmedWording": "washed his hands thrice, rinsed mouth and nose, washed the face three times, the right arm then the left, wiped the head, the right foot then the left",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "Gives the order of the acts. It does not mention pausing between them."
     },
     "Sahih Muslim 234b": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
       "narrator": "Uqbah ibn Amir",
       "confirmedWording": "ash-hadu an la ilaha illa llahu wahdahu la sharika lah, wa ash-hadu anna Muhammadan abduhu wa rasuluh",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "234a has the longer report, with the gates of Paradise, and a shorter wording."
     },
     "Sahih Muslim 335c": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "taharah.json"
       ],
       "narrator": "Muadha, from Aishah",
       "confirmedWording": "we were ordered to complete the fasts, but were not ordered to complete the prayers",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "Gives the fast made up and the prayer not."
     },
     "Sahih Muslim 348a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "taharah.json"
       ],
       "narrator": "Abu Hurayrah",
       "confirmedWording": "When a man has sexual intercourse bathing becomes obligatory, even if there is no emission",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "Sahih Muslim 343 ties the bath to emission. This one makes it due without it."
     },
     "Sahih Muslim 373": {
@@ -871,23 +871,23 @@
       "note": "Gives ear height, and the right hand over the left without saying where."
     },
     "Sahih Muslim 403a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "pillars.json",
         "salah-steps.json"
       ],
       "narrator": "Ibn Abbas",
       "confirmedWording": "at-tahiyyatu l-mubarakatu s-salawatu t-tayyibatu lillah, ending in the two testimonies",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 443b": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "prayer-practice.json"
       ],
       "narrator": "Zaynab ath-Thaqafiyyah, the wife of Abdullah",
       "confirmedWording": "a woman who comes to the mosque does not put on perfume",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 482": {
       "status": "verified",
@@ -900,51 +900,51 @@
       "note": "About being close to Allah and supplicating in prostration."
     },
     "Sahih Muslim 537a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
       "narrator": "Muawiyah ibn al-Hakam as-Sulami",
       "confirmedWording": "talking to persons is not fitting during the prayer",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "About speaking."
     },
     "Sahih Muslim 571a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
       "narrator": "Abu Sa'id al-Khudri",
       "confirmedWording": "cast aside the doubt, build on what he is sure of, then make two prostrations",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 580b": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
       "narrator": "Ibn Umar",
       "confirmedWording": "in the tashahhud he put his right hand on his right knee and pointed with the index finger",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "580a says that he raised the finger next to the thumb and supplicated with it."
     },
     "Sahih Muslim 612d": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "prayer-practice.json"
       ],
       "narrator": "Abdullah ibn Amr",
       "confirmedWording": "Fajr from the appearance of dawn until sunrise; Dhuhr from the sun passing the meridian until Asr comes; Asr until the sun turns pale; Maghrib until the twilight has gone; Isha until the middle of the night",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 684c": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "prayer-practice.json"
       ],
       "narrator": "Anas ibn Malik",
       "confirmedWording": "whoever forgets a prayer or sleeps through it makes up for it by praying it when he remembers",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 706a": {
       "status": "verified",
@@ -957,13 +957,13 @@
       "note": "Does not say in which of the two times the prayers were joined."
     },
     "Sahih Muslim 713a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "duas-daily.json"
       ],
       "narrator": "Abu Humayd or Abu Usayd",
       "confirmedWording": "when one of you enters the mosque let him say, O Allah open for me the doors of Your mercy",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 772": {
       "status": "verified",
@@ -986,33 +986,33 @@
       "note": "Gives the two sermons and the sitting between them."
     },
     "Sahih Muslim 916a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Abu Sa'id al-Khudri",
       "confirmedWording": "Exhort to recite there is no god but Allah to those of you who are dying",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 918a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Umm Salamah",
       "confirmedWording": "We belong to Allah and to Him shall we return, O Allah reward me for my affliction",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 920a": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Umm Salamah",
       "confirmedWording": "he closed the eyes of Abu Salamah and said, when the soul is taken away the sight follows it",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
-    "Sahih Muslim 963": {
+    "Sahih Muslim 963a": {
       "status": "verified",
       "usedIn": [
         "janazah.json"
@@ -1020,16 +1020,16 @@
       "narrator": "Awf ibn Malik, reported by Jubayr ibn Nufayr",
       "confirmedWording": "O Allah, forgive him, have mercy upon him, give him peace and absolve him",
       "checkedAgainst": "sunnah.com",
-      "note": "Preserves the supplication, without saying after which takbir. sunnah.com has it as 963a and 963b."
+      "note": "Preserves the supplication, without saying after which takbir. 963b has it too."
     },
     "Sahih Muslim 976b": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "janazah.json"
       ],
       "narrator": "Abu Hurayrah",
       "confirmedWording": "visit the graves, for they remind you of death",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sahih Muslim 1631": {
       "status": "verified",
@@ -1051,13 +1051,13 @@
       "note": "2653a has no text of this kind; the wording is in 2653b."
     },
     "Sahih Muslim 2996": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "aqeedah.json"
       ],
       "narrator": "Aishah",
       "confirmedWording": "the angels were created from light",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 61": {
       "status": "verified",
@@ -1094,7 +1094,7 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 148": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
@@ -1102,7 +1102,7 @@
       "confirmedWording": "rubbed his toes with his little finger when he made wudu",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 311": {
       "status": "verified",
@@ -1151,7 +1151,7 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 832": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
@@ -1159,7 +1159,7 @@
       "confirmedWording": "a man who cannot learn any of the Quran is told to say subhanallah, al-hamdu lillah, la ilaha illallah, Allahu akbar and la hawla wa la quwwata illa billah",
       "grade": "hasan",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 874": {
       "status": "verified",
@@ -1185,7 +1185,7 @@
       "note": "Abu Dawud adds that Shu'bah did not accept it as a report from the Prophet."
     },
     "Sunan Abu Dawud 997": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "salah-steps.json"
       ],
@@ -1193,7 +1193,7 @@
       "confirmedWording": "to his right: as-salamu alaykum wa rahmatullahi wa barakatuh; to his left: as-salamu alaykum wa rahmatullah",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 3221": {
       "status": "verified",
@@ -1207,7 +1207,7 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 3767": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "duas-daily.json"
       ],
@@ -1215,7 +1215,7 @@
       "confirmedWording": "mention the name of Allah when you eat, and if you forget at the start say bismillahi awwalahu wa akhirah",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan Abu Dawud 4023": {
       "status": "verified",
@@ -1230,7 +1230,7 @@
       "note": "Al-Albani excepts the words \"and his later sins\", which the lesson does not quote."
     },
     "Sunan Abu Dawud 4699": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "aqeedah.json"
       ],
@@ -1238,7 +1238,7 @@
       "confirmedWording": "what reached you was not going to miss you, and what missed you was not going to reach you",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api",
+      "checkedAgainst": "sunnah.com",
       "note": "Zayd's report is from the Prophet."
     },
     "Sunan Abu Dawud 5095": {
@@ -1253,7 +1253,7 @@
       "checkedAgainst": "sunnah.com"
     },
     "Sunan an-Nasa'i 78": {
-      "status": "pending",
+      "status": "verified",
       "usedIn": [
         "wudu-steps.json"
       ],
@@ -1261,7 +1261,7 @@
       "confirmedWording": "make wudu, in the name of Allah",
       "grade": "sahih",
       "gradedBy": "al-Albani",
-      "checkedAgainst": "hadith-api"
+      "checkedAgainst": "sunnah.com"
     },
     "Sunan an-Nasa'i 102": {
       "status": "verified",
