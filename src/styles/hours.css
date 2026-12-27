@@ -45,6 +45,9 @@
 :root:has([data-hour="night"]),
 :root[data-now="night"]:has([data-hour="now"]) { --ground: #2d231a; --ink: #f1e8dd; --soft: #cabba9; --line: #584a3d; }
 
+/* The page that isn't there: the same room with the lamp off. */
+:root:has([data-hour="lamp-off"]) { --ground: #1a2130; --ink: #e6e9f0; --soft: #b3bac8; --line: #3c4557; }
+
 /* Words that stand on the picture itself, dark by day and pale the rest of the
    time, whatever the device asks for. */
 :root {
