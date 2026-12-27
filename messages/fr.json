@@ -55,7 +55,7 @@
     "pagerLabel": "Autres parties",
     "scholarsDiffer": "Les savants divergent ici",
     "openSteps": "Suivre étape par étape",
-    "nextPart": "Ensuite, la partie {number}",
+    "nextPart": "Ensuite, partie {number}\u00a0: {title}",
     "previousPart": "Retour à la partie {number}, {title}"
   },
   "pillars": {
