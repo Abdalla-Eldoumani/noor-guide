@@ -39,6 +39,7 @@ import duasJson from "@/data/content/duas-daily.json";
 import glossaryJson from "@/data/content/glossary.json";
 import phrasesJson from "@/data/content/arabic-phrases.json";
 import learningPathJson from "@/data/content/learning-path.json";
+import record from "@/data/hadith-mapping.json";
 import scholarlyWorks from "@/data/scholarly-works.json";
 
 const aqeedah = aqeedahJson as unknown as AqeedahData;
@@ -66,6 +67,16 @@ export function localizedSources(sources: WorkSource[], locale: string): WorkSou
     const { scholar, work } = works[source.url.split("/")[4]];
     return { ...source, scholar: scholar[locale], work: work[locale] };
   });
+}
+
+const citations: Record<string, { status: string; grade?: string; gradedBy?: string }> = record.citations;
+const graders: Record<string, Names> = scholarlyWorks.graders;
+
+// The grade of a hadith and who gave it. Al-Bukhari and Muslim took in only
+// what they held sahih, so theirs have no grader and nothing is shown.
+export function gradeOf(reference: string, locale: string): { grade: string; grader: string } | null {
+  const { grade, gradedBy } = citations[reference] ?? {};
+  return grade && gradedBy ? { grade, grader: graders[gradedBy][locale] } : null;
 }
 
 const verifiedOnly = <T extends { verified: boolean }>(items: T[]): T[] =>
@@ -236,6 +247,7 @@ export interface ModuleNav {
   number: number;
   total: number;
   lessonIds: string[];
+  minutes: number;
   prev?: ModuleNavLink;
   next?: ModuleNavLink;
 }
@@ -255,6 +267,7 @@ export function getModuleNav(moduleId: string, locale: string): ModuleNav {
     number: index + 1,
     total: modules.length,
     lessonIds: modules[index]?.lessons ?? [],
+    minutes: modules[index]?.estimatedMinutes ?? 0,
     prev: link(modules[index - 1]),
     next: link(modules[index + 1]),
   };
