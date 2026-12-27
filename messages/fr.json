@@ -83,11 +83,13 @@
     "figures": {
       "standing": "Dessin\u00a0: debout, bien droit, les bras le long du corps",
       "hands-raised": "Dessin, vu de dos\u00a0: les deux mains levées, les paumes à hauteur des épaules et le bout des doigts à hauteur des oreilles",
-      "hands-folded": "Dessin\u00a0: debout, la main droite sur la main gauche devant le corps",
+      "hands-folded": "Dessin, vu de face\u00a0: la main droite posée à plat sur la main et le poignet gauches",
       "bowing": "Dessin\u00a0: inclinaison, le dos à plat et les mains sur les genoux",
       "prostrating": "Dessin\u00a0: prosternation, le front, les paumes, les genoux et les orteils au sol, les coudes levés",
       "sitting": "Dessin\u00a0: assis sur les jambes, le dos droit, les mains sur les cuisses",
-      "pointing": "Dessin\u00a0: assis, l'index de la main droite levé"
+      "pointing": "Dessin\u00a0: assis, l'index de la main droite levé",
+      "right": "droite",
+      "left": "gauche"
     }
   },
   "surahs": {
@@ -290,11 +292,13 @@
     "back": "Retour",
     "next": "Étape suivante",
     "another": "Une autre rak'a",
-    "onTo": "Passer à {title}",
+    "onTo": "Suite\u00a0: {title}",
     "finish": "Terminer",
     "startAgain": "Recommencer",
     "hint": "Touche n'importe où la moitié basse de l'écran pour continuer.",
     "awake": "L'écran reste allumé tant que cette page est ouverte.",
-    "notes": "Notes et sources de cette étape"
+    "notes": "Notes et sources de cette étape",
+    "standUp": "«\u00a0Allâhou akbar\u00a0» en te levant",
+    "sitUp": "«\u00a0Allâhou akbar\u00a0» en t'asseyant"
   }
 }
