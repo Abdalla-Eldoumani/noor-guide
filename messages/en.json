@@ -57,12 +57,6 @@
     "markComplete": "Mark this part as done",
     "alreadyComplete": "You have finished this part.",
     "pagerLabel": "More parts",
-    "stepsLabel": "Steps",
-    "stepButton": "Step {number}: {title}",
-    "stepIndicator": "Step {current} of {total}",
-    "stepPrev": "Previous step",
-    "stepNext": "Next step",
-    "stepFinish": "Finish",
     "memorizationTitle": "Practise memorising",
     "memorizationHelper": "Read the Arabic first, then show the transliteration to check yourself.",
     "transliteration": "Transliteration",
@@ -295,5 +289,20 @@
       "salah",
       "Islamic prayer"
     ]
+  },
+  "steps": {
+    "title": "{title}, step by step",
+    "count": "Step {current} of {total}",
+    "countRakah": "Rakah {rakah}, step {current} of {total}",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next step",
+    "another": "Another rakah",
+    "onTo": "On to {title}",
+    "finish": "Finish",
+    "startAgain": "Start again",
+    "hint": "Tap anywhere on the lower half of the screen to go on.",
+    "awake": "The screen stays on while this page is open.",
+    "notes": "Notes and sources for this step"
   }
 }
