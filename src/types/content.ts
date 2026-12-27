@@ -228,9 +228,13 @@ export interface SalahStep {
   recitation_standing?: Recitation;
   after_fatiha?: string;
   after_fatiha_ar?: string;
+  before_next_rakah?: string;
+  before_next_rakah_ar?: string;
   notes?: string;
   notes_ar?: string;
   source?: ContentSource;
+  // For the takbir on getting up from it, which another hadith gives.
+  takbir_source?: ContentSource;
   sources?: WorkSource[];
   verified: boolean;
 }
@@ -253,7 +257,10 @@ export interface SalahSection {
   instruction_en?: string;
   instruction_ar?: string;
   recitation: Recitation;
+  before_next_rakah?: string;
+  before_next_rakah_ar?: string;
   source: ContentSource;
+  takbir_source?: ContentSource;
   finger_note?: string;
   finger_note_ar?: string;
   sources?: WorkSource[];
