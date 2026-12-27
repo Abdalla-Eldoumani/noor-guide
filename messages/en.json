@@ -55,7 +55,7 @@
     "pagerLabel": "More parts",
     "scholarsDiffer": "Scholars differ here",
     "openSteps": "Go through it step by step",
-    "nextPart": "Next, part {number}",
+    "nextPart": "Next, part {number}: {title}",
     "previousPart": "Back to part {number}, {title}"
   },
   "pillars": {
