@@ -32,21 +32,19 @@
     "sourcesReview": "The rulings were compared with the works of scholars named under each one. No scholar has reviewed this site, so ask a local imam or teacher before relying on a detail. Where the schools of Islamic law differ, the lessons say so."
   },
   "path": {
-    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
     "minutes": "{minutes} min",
-    "lessonsDone": "{done} of {total} lessons",
     "statusDone": "Complete",
-    "statusCurrent": "In progress"
+    "statusCurrent": "In progress",
+    "finished": "You have finished {done} of the {total} parts.",
+    "allFinished": "You have finished every part.",
+    "noneFinished": "You haven't finished a part yet. Each one lights up here when you do."
   },
   "learn": {
     "dashboardTitle": "Your learning path",
     "dashboardIntro": "Take the parts in order: each builds on the one before. Your progress stays in this browser.",
-    "overallProgress": "Overall progress",
-    "lessonsCompleted": "{completed} of {total} lessons",
-    "continueTitle": "Pick up where you left off",
-    "continueButton": "Continue",
     "glossaryLead": "The lessons use Islamic terms you may not have met.",
-    "glossaryLink": "The glossary explains the common terms and phrases."
+    "glossaryLink": "The glossary explains the common terms and phrases.",
+    "carryOn": "Carry on with {title}"
   },
   "lesson": {
     "partOf": "Part {number} of {total}",
@@ -125,8 +123,7 @@
   "glossary": {
     "title": "Islamic glossary",
     "subtitle": "Essential Islamic terms and everyday Arabic phrases.",
-    "searchLabel": "Search the glossary",
-    "searchPlaceholder": "A word, in English or Arabic",
+    "searchLabel": "Look up a word, in English or Arabic",
     "termsHeading": "Terms ({count})",
     "phrasesHeading": "Everyday phrases ({count})",
     "noTermsMatch": "No terms match your search.",
@@ -170,7 +167,8 @@
     "nextPrayerLabel": "Next",
     "staleNote": "The prayer-time service could not be reached, so these are the times saved for {date}.",
     "timezoneNote": "Times are local to <zone>{timezone}</zone>.",
-    "footerNote": "Prayer times are calculated from your location and the selected method. Times may vary slightly from your local mosque. Where possible, follow your local mosque's schedule."
+    "footerNote": "Prayer times are calculated from your location and the selected method. Times may vary slightly from your local mosque. Where possible, follow your local mosque's schedule.",
+    "next": "{prayer} is next, at {time}, in {left}."
   },
   "prayerMethods": {
     "isna": "Islamic Society of North America (ISNA)",
@@ -189,8 +187,7 @@
   "qibla": {
     "title": "Qibla direction",
     "subtitle": "The direction of the Kaaba in Makkah from your location.",
-    "fromNorth": "from north",
-    "directionStatement": "The qibla is {bearing}° from north.",
+    "directionStatement": "The qibla is {bearing}° from north, toward the {direction}.",
     "trueNorthNote": "Measured from true north. A phone compass shows magnetic north, which can differ by several degrees depending on where you are.",
     "aboutHeading": "About the Qibla",
     "aboutBody": "The qibla is the direction Muslims face in prayer: toward the Kaaba in the Sacred Mosque (al-Masjid al-Haram) in Makkah."
@@ -199,7 +196,17 @@
     "north": "N",
     "east": "E",
     "south": "S",
-    "west": "W"
+    "west": "W",
+    "towards": {
+      "n": "north",
+      "ne": "north-east",
+      "e": "east",
+      "se": "south-east",
+      "s": "south",
+      "sw": "south-west",
+      "w": "west",
+      "nw": "north-west"
+    }
   },
   "masjidFinder": {
     "title": "Find a mosque near you",
@@ -217,19 +224,13 @@
   "progress": {
     "title": "Your progress",
     "subtitle": "What you have finished so far. It is kept in this browser only.",
-    "lessonsCompletedLabel": "Lessons finished",
-    "lessonsCompletedValue": "{done} of {total}",
-    "streakLabel": "Days in a row",
-    "streakValue": "{count, plural, one {# day} other {# days}}",
-    "startedLabel": "Started on",
-    "notStarted": "Not yet",
-    "overallProgress": "Overall progress",
-    "overallPercent": "{percent}% of the path",
     "moduleProgressHeading": "By part",
     "resetButton": "Clear all progress",
     "resetConfirmBody": "This clears every lesson you have marked as done, and it cannot be undone.",
     "resetConfirmYes": "Clear it",
-    "resetCancel": "Keep it"
+    "resetCancel": "Keep it",
+    "since": "You started on {date}.",
+    "streak": "You have been here {count} days in a row."
   },
   "notFound": {
     "title": "This page is not here",
