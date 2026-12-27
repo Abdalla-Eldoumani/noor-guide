@@ -4,9 +4,9 @@
   "title_ar": "الأدعية اليومية",
   "title_fr": "Invocations quotidiennes (dou'â')",
   "introduction": {
-    "content_en": "A dua is a personal prayer or supplication to Allah. Unlike salah which has a fixed structure, dua can be made at any time, in any language. However, the Prophet ﷺ taught us specific duas for different occasions. These are the most authentic ones for daily life.",
-    "content_ar": "الدعاء مناجاة بين العبد وربه. وعلى خلاف الصلاة التي لها هيئة مخصوصة، يجوز الدعاء في أي وقت وبأي لغة. ومع ذلك، علّمنا النبي ﷺ أدعية مخصوصة في مناسبات مختلفة. وهذه أصحّ الأدعية المأثورة لحياتك اليومية.",
-    "content_fr": "Le dou'â' est une invocation personnelle adressée à Allah. Contrairement à la salât, qui suit une forme fixe, le dou'â' peut être fait à tout moment et dans n'importe quelle langue. Le Prophète ﷺ nous a cependant enseigné des invocations précises pour différentes occasions. Voici les plus authentiques pour la vie de tous les jours."
+    "content_en": "A dua is asking Allah for something. Unlike salah, which has a fixed form, dua can be made at any time, in any language and in your own words. The Prophet ﷺ also taught words for particular moments. These are short ones for daily life, each with its source.",
+    "content_ar": "الدعاء سؤال العبد ربه. وعلى خلاف الصلاة التي لها هيئة مخصوصة، يجوز الدعاء في أي وقت وبأي لغة وبالألفاظ التي تختارها. وقد علّمنا النبي ﷺ أيضًا أدعية لمواقف معيّنة، وهذه أدعية قصيرة منها لحياتك اليومية، ومع كل دعاء مصدره.",
+    "content_fr": "Le dou'â', c'est demander quelque chose à Allah. Contrairement à la prière rituelle, qui suit une forme fixe, il peut se faire à tout moment, dans n'importe quelle langue et avec tes propres mots. Le Prophète ﷺ a aussi enseigné des paroles pour certains moments. En voici de courtes pour la vie de tous les jours, chacune avec sa source."
   },
   "categories": [
     {
@@ -17,10 +17,10 @@
       "duas": [
         {
           "id": "dua-wakeup-1",
-          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
           "transliteration": "Al-hamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.",
           "translation": "All praise is due to Allah, Who gave us life after causing us to die, and to Him is the resurrection.",
-          "translation_fr": "Louange à Allah qui nous a rendu la vie après nous avoir fait mourir, et c'est vers Lui qu'est la résurrection.",
+          "translation_fr": "Louange à Allah qui nous a rendu la vie après nous avoir fait mourir, et c'est vers Lui que se fera la résurrection.",
           "source": {
             "reference": "Sahih Bukhari 6312",
             "grade": "sahih"
@@ -38,7 +38,7 @@
       "duas": [
         {
           "id": "dua-sleep-1",
-          "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
           "transliteration": "Bismika Allahumma amutu wa ahya.",
           "translation": "In Your name, O Allah, I die and I live.",
           "translation_fr": "En Ton nom, ô Allah, je meurs et je vis.",
@@ -62,13 +62,17 @@
           "context": "Before eating",
           "context_ar": "قبل الطعام",
           "context_fr": "Avant de manger",
-          "arabic": "بِسْمِ اللَّهِ",
+          "arabic": "بِسْمِ اللَّهِ",
           "transliteration": "Bismillah",
           "translation": "In the name of Allah",
-          "translation_fr": "Au nom d'Allah.",
+          "translation_fr": "Au nom d'Allah",
+          "notes": "If you forget and remember while you are eating, say 'Bismillahi awwalahu wa akhirah' (In the name of Allah, at its beginning and its end).",
+          "notes_ar": "إذا نسيت في أول الطعام ثم تذكرت فقل: «بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ».",
+          "notes_fr": "Si tu oublies et que tu t'en souviens en mangeant, dis «\u00a0Bismillâhi awwalahou wa âkhirah\u00a0» (au nom d'Allah, au début et à la fin).",
           "source": {
-            "reference": "Sahih Muslim 2017",
-            "grade": "sahih"
+            "reference": "Sunan Abu Dawud 3767",
+            "grade": "sahih",
+            "graded_by": "al-Albani"
           },
           "verified": true,
           "translation_provenance": "project"
@@ -78,13 +82,14 @@
           "context": "After eating",
           "context_ar": "بعد الطعام",
           "context_fr": "Après avoir mangé",
-          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
-          "transliteration": "Al-hamdu lillahil-ladhi at'amani hadha at-ta'ama wa razaqanihi min ghayri hawlin minni wa la quwwah.",
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+          "transliteration": "Al-hamdu lillahil-ladhi at'amani hadhat-ta'ama wa razaqanihi min ghayri hawlin minni wa la quwwah.",
           "translation": "All praise is due to Allah Who fed me this food and provided it for me without any might or power from me.",
           "translation_fr": "Louange à Allah qui m'a nourri de cette nourriture et me l'a accordée sans force ni puissance de ma part.",
           "source": {
             "reference": "Sunan Abu Dawud 4023",
-            "grade": "hasan"
+            "grade": "hasan",
+            "graded_by": "al-Albani"
           },
           "verified": true,
           "translation_provenance": "project"
@@ -99,13 +104,14 @@
       "duas": [
         {
           "id": "dua-leave-home",
-          "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
-          "transliteration": "Bismillahi tawakkaltu 'alallahi wa la hawla wa la quwwata illa billah.",
-          "translation": "In the name of Allah, I place my trust in Allah, and there is no might or power except with Allah.",
-          "translation_fr": "Au nom d'Allah, je place ma confiance en Allah, et il n'y a de force ni de puissance qu'en Allah.",
+          "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+          "transliteration": "Bismillah, tawakkaltu 'alallah, la hawla wa la quwwata illa billah.",
+          "translation": "In the name of Allah. I put my trust in Allah. There is no power and no strength except with Allah.",
+          "translation_fr": "Au nom d'Allah. Je place ma confiance en Allah. Il n'y a de force ni de puissance qu'en Allah.",
           "source": {
             "reference": "Sunan Abu Dawud 5095",
-            "grade": "sahih"
+            "grade": "sahih",
+            "graded_by": "al-Albani"
           },
           "verified": true,
           "translation_provenance": "project"
@@ -120,12 +126,12 @@
       "duas": [
         {
           "id": "dua-enter-masjid",
-          "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+          "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
           "transliteration": "Allahumma-ftah li abwaba rahmatik.",
           "translation": "O Allah, open the doors of Your mercy for me.",
           "translation_fr": "Ô Allah, ouvre-moi les portes de Ta miséricorde.",
           "source": {
-            "reference": "Sahih Muslim 713",
+            "reference": "Sahih Muslim 713a",
             "grade": "sahih"
           },
           "verified": true,
@@ -148,9 +154,9 @@
           "transliteration": "Astaghfirullah",
           "translation": "I seek forgiveness from Allah",
           "translation_fr": "Je demande pardon à Allah.",
-          "notes": "Say this frequently throughout the day. The Prophet ﷺ used to seek forgiveness more than 70 times a day.",
-          "notes_ar": "قُلْها كثيرًا على مدار اليوم. كان النبي ﷺ يستغفر الله في اليوم الواحد أكثر من سبعين مرة.",
-          "notes_fr": "Répète-la souvent au cours de la journée. Le Prophète ﷺ demandait pardon plus de soixante-dix fois par jour.",
+          "notes": "Say this often through the day. The Prophet ﷺ said that he asked Allah for forgiveness more than seventy times a day.",
+          "notes_ar": "أكثر من قولها في يومك، فقد أخبر النبي ﷺ أنه يستغفر الله في اليوم أكثر من سبعين مرة.",
+          "notes_fr": "Dis-la souvent dans la journée. Le Prophète ﷺ a dit qu'il demandait pardon à Allah plus de soixante-dix fois par jour.",
           "source": {
             "reference": "Sahih Bukhari 6307",
             "grade": "sahih"
@@ -163,19 +169,20 @@
           "context": "When in distress or difficulty",
           "context_ar": "عند الكرب والشدة",
           "context_fr": "En cas de détresse ou de difficulté",
-          "arabic": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
-          "transliteration": "La ilaha illa Anta Subhanaka inni kuntu minaz-zalimin.",
-          "translation": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
-          "translation_fr": "«Pas de divinité à part Toi! Pureté à Toi! J'ai été vraiment du nombre des injustes».",
-          "notes": "This is the dua of Prophet Yunus (Jonah) when he was in the belly of the whale.",
-          "notes_ar": "هذا دعاء النبي يونس عليه السلام حين كان في بطن الحوت.",
-          "notes_fr": "C'est l'invocation du prophète Yoûnous (Jonas) lorsqu'il était dans le ventre de la baleine.",
+          "arabic": "لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+          "transliteration": "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin.",
+          "translation": "There is no god but You. Glory be to You. I have been one of the wrongdoers.",
+          "translation_fr": "Il n'y a de divinité que Toi. Gloire à Toi. J'ai été du nombre des injustes.",
+          "notes": "This is the dua the Prophet Yunus (Jonah) made inside the whale (Quran 21:87). The Prophet ﷺ said that Allah answers any Muslim who calls on Him with it.",
+          "notes_ar": "هذا دعاء النبي يونس عليه السلام وهو في بطن الحوت (الأنبياء: 87). وقد أخبر النبي ﷺ أن الله يستجيب لكل مسلم يدعو به.",
+          "notes_fr": "C'est l'invocation que fit le prophète Yoûnous (Jonas) dans le ventre de la baleine (Coran 21:87). Le Prophète ﷺ a dit qu'Allah exauce tout musulman qui L'invoque avec ces paroles.",
           "source": {
-            "reference": "Quran 21:87",
-            "grade": "n/a"
+            "reference": "Jami' at-Tirmidhi 3505",
+            "grade": "sahih",
+            "graded_by": "al-Albani"
           },
           "verified": true,
-          "translation_provenance": "fetched"
+          "translation_provenance": "project"
         }
       ]
     }
