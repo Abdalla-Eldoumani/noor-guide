@@ -71,7 +71,7 @@ There are three views. `wide` never moves, so that in the list of the nine parts
 
 ## The prayer positions
 
-`src/components/figures/body.ts` draws one person of 170 cm in centimetres. Each pose has its joints, set with the usual shares of body height, and the outline over them. `tests/figures.test.ts` holds both to the lesson: the back level in the bow, seven parts on the ground in prostration and the elbows off it, the right hand over the left. The figure faces right so that the near arm is the right one, and it's never mirrored on `/ar`. A step without a drawing is one where a drawing from the side wouldn't show what it says.
+`src/components/figures/body.ts` draws one person of 170 cm in centimetres. Each pose has its joints, set with the usual shares of body height, and the outline over them. `tests/figures.test.ts` holds both to the lesson: the back level in the bow, seven parts on the ground in prostration and the elbows off it, the right hand over the left. From the side the figure faces right, so that the near arm is the right one. With folded hands it faces the reader, and `right` and `left` stand beside the arms, because a picture that faces you reads like a mirror. No drawing is mirrored on `/ar`. A step without a drawing is one where a drawing wouldn't show what it says.
 
 ## Adding a module
 
