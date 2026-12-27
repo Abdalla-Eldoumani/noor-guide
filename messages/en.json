@@ -83,11 +83,13 @@
     "figures": {
       "standing": "Drawing: standing upright, arms at the sides",
       "hands-raised": "Drawing, seen from behind: both hands raised, the palms level with the shoulders and the fingertips with the ears",
-      "hands-folded": "Drawing: standing, the right hand over the left in front of the body",
+      "hands-folded": "Drawing, seen from the front: the right hand lies flat over the left hand and wrist",
       "bowing": "Drawing: bowing, the back level and the hands on the knees",
       "prostrating": "Drawing: prostrating, the forehead, palms, knees and toes on the ground and the elbows off it",
       "sitting": "Drawing: sitting upright on the lower legs, the hands on the thighs",
-      "pointing": "Drawing: sitting, the index finger of the right hand raised"
+      "pointing": "Drawing: sitting, the index finger of the right hand raised",
+      "right": "right",
+      "left": "left"
     }
   },
   "surahs": {
@@ -295,6 +297,8 @@
     "startAgain": "Start again",
     "hint": "Tap anywhere on the lower half of the screen to go on.",
     "awake": "The screen stays on while this page is open.",
-    "notes": "Notes and sources for this step"
+    "notes": "Notes and sources for this step",
+    "standUp": "Say 'Allahu Akbar' as you stand up",
+    "sitUp": "Say 'Allahu Akbar' as you sit up"
   }
 }
