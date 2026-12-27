@@ -4,7 +4,6 @@ import { useId, useState } from "react";
 import { useTranslations } from "next-intl";
 import { useGeolocation } from "@/hooks/useGeolocation";
 import { parseCoordinates, type GeoErrorCode, type GeoPosition } from "@/lib/geolocation";
-import { Button } from "@/components/ui/Button";
 
 const ERROR_KEYS: Record<GeoErrorCode, string> = {
   PERMISSION_DENIED: "errorPermissionDenied",
@@ -35,25 +34,23 @@ export function LocationPicker({ onLocationSet, onCancel }: LocationPickerProps)
   };
 
   return (
-    <div className="space-y-5 rounded-panel border border-rule px-5 py-5 sm:px-6">
-      <h2 className="font-prose text-subsection font-semibold text-ink">{t("setHeading")}</h2>
+    <div className="max-w-[41rem] space-y-8">
+      <h2 className="text-head">{t("setHeading")}</h2>
 
-      <div className="space-y-2">
-        <Button onClick={requestLocation} disabled={loading}>
+      <div className="space-y-3">
+        <button type="button" onClick={requestLocation} disabled={loading} className="button">
           {loading ? t("detecting") : t("useMyLocation")}
-        </Button>
+        </button>
         {error && (
-          <p role="alert" className="font-ui text-ui text-clay">
+          <p role="alert" className="font-semibold">
             {t(ERROR_KEYS[error])}
           </p>
         )}
       </div>
 
-      <form onSubmit={submit} className="space-y-2" noValidate>
-        <label htmlFor={inputId} className="block font-ui text-ui text-ink">
-          {t("manualLabel")}
-        </label>
-        <div className="flex gap-2">
+      <form onSubmit={submit} noValidate>
+        <label htmlFor={inputId}>{t("manualLabel")}</label>
+        <div className="mt-2 flex gap-3">
           <input
             id={inputId}
             type="text"
@@ -64,21 +61,21 @@ export function LocationPicker({ onLocationSet, onCancel }: LocationPickerProps)
             onChange={(e) => setManual(e.target.value)}
             aria-invalid={invalid}
             aria-describedby={helpId}
-            className="min-h-11 min-w-0 flex-1 rounded-control border border-ink-2 bg-paper px-3 font-ui text-ui text-ink placeholder:text-ink-2"
+            className="field min-w-0 flex-1"
           />
-          <Button type="submit" variant="outline">
+          <button type="submit" className="button shrink-0">
             {t("set")}
-          </Button>
+          </button>
         </div>
-        <p id={helpId} className={`font-ui text-caption ${invalid ? "text-clay" : "text-ink-2"}`}>
+        <p id={helpId} role={invalid ? "alert" : undefined} className={`mt-2 text-small ${invalid ? "font-semibold" : "text-soft"}`}>
           {invalid ? t("manualInvalid") : t("manualHelp")}
         </p>
       </form>
 
       {onCancel && (
-        <Button variant="quiet" onClick={onCancel} className="-ms-4">
+        <button type="button" onClick={onCancel} className="action">
           {t("cancel")}
-        </Button>
+        </button>
       )}
     </div>
   );
