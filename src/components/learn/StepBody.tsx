@@ -51,7 +51,9 @@ export function StepBody({ step, title }: { step: Step; title?: ReactNode }) {
           ))}
 
         <div className="fine text-soft">
-          {step.source && <Source reference={step.source} />}
+          {step.references.map((reference) => (
+            <Source key={reference} reference={reference} />
+          ))}
           {step.sources && <Books sources={step.sources} />}
         </div>
       </div>
