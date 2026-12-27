@@ -4,9 +4,9 @@
   "title_ar": "أحكام الجنائز",
   "title_fr": "Quand un musulman meurt",
   "introduction": {
-    "content_en": "What follows is the sequence, and what is said at each point, though not the supplications themselves; a local imam can teach you those. It is a communal obligation: if some of the community carry it out, the duty is lifted from the rest.",
-    "content_ar": "وهذا بيان الترتيب وما يُقال في كل موضع، دون نصوص الأدعية نفسها، وإمام مسجدك يعلّمك إياها. وهو فرض كفاية، إذا قام به بعض المسلمين سقط عن الباقين.",
-    "content_fr": "Voici la marche à suivre et ce que l'on dit à chaque étape, sans le texte des invocations : un imam près de chez toi peut te les apprendre. C'est une obligation communautaire : si une partie de la communauté s'en acquitte, les autres en sont dispensés."
+    "content_en": "This is the order of things and what is said at each point, without the supplications themselves. A local imam can teach you those. Washing the dead, shrouding them, praying over them and burying them is a duty on the community: if some carry it out, the rest are no longer bound by it.",
+    "content_ar": "هذا بيان ترتيب الأمور وما يُقال في كل موضع، دون نصوص الأدعية نفسها، وإمام مسجدك يعلّمك إياها. وغسل الميت وتكفينه والصلاة عليه ودفنه فرض كفاية، إذا قام به بعض المسلمين سقط عن الباقين.",
+    "content_fr": "Voici l'ordre des choses et ce que l'on dit à chaque étape, sans le texte des invocations\u00a0: un imam près de chez toi peut te les apprendre. Laver le mort, l'envelopper dans un linceul, prier pour lui et l'enterrer est un devoir de la communauté\u00a0: si certains s'en acquittent, les autres n'y sont plus tenus."
   },
   "sections": [
     {
@@ -18,39 +18,113 @@
       "items": [
         {
           "id": "death-1",
-          "description": "Encourage the dying person gently to say the declaration of faith.",
-          "description_ar": "يُلقَّن المحتضر الشهادة برفق.",
-          "description_fr": "Encourage doucement le mourant à prononcer l'attestation de foi.",
-          "source": "Sahih Muslim 916",
+          "description": "Gently encourage the dying person to say la ilaha illallah.",
+          "description_ar": "يُلقَّن المحتضر «لا إله إلا الله» برفق.",
+          "description_fr": "Encourage doucement le mourant à dire lâ ilâha illa llâh.",
+          "source": "Sahih Muslim 916a",
+          "note": "Say it near them so that they repeat it, and do not press.",
+          "note_ar": "يقولها من عنده ليقولها، من غير إلحاح.",
+          "note_fr": "Dis-le près de lui pour qu'il le répète, sans insister.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/296",
+              "url": "https://shamela.ws/book/11811/289"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "56",
+              "url": "https://shamela.ws/book/12096/65"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "2/78",
+              "url": "https://shamela.ws/book/11430/711"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "death-2",
           "description": "After death, close the eyes and cover the body.",
-          "description_ar": "وبعد الموت تُغمض عيناه ويُسجّى بثوب.",
-          "description_fr": "Après le décès, ferme-lui les yeux et couvre le corps.",
-          "source": "Sahih Muslim 920",
+          "description_ar": "وبعد الموت تُغمض عيناه ويُغطّى بثوب.",
+          "description_fr": "Après le décès, on lui ferme les yeux et on couvre le corps.",
+          "source": "Sahih Muslim 920a",
+          "note": "The Prophet ﷺ himself was covered with a cloak when he died (Sahih Bukhari 5814).",
+          "note_ar": "وقد غُطّي النبي ﷺ ببُردة حين توفي (صحيح البخاري 5814).",
+          "note_fr": "Le Prophète ﷺ lui-même fut recouvert d'un manteau à sa mort (al-Boukhârî 5814).",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/297",
+              "url": "https://shamela.ws/book/11811/290"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "56",
+              "url": "https://shamela.ws/book/12096/65"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "death-3",
-          "description": "Say the words of patience, and supplicate for the deceased.",
-          "description_ar": "ويُقال كلمة الاسترجاع ويُدعى للميت.",
-          "description_fr": "Prononce les paroles de patience et invoque pour le défunt.",
-          "source": "Sahih Muslim 918",
+          "description": "Say inna lillahi wa inna ilayhi raji'un, and supplicate for the deceased.",
+          "description_ar": "ويُقال: إنا لله وإنا إليه راجعون، ويُدعى للميت.",
+          "description_fr": "Dis innâ lillâhi wa innâ ilayhi râji'oûn et invoque pour le défunt.",
+          "source": "Sahih Muslim 918a",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "3/281",
+              "url": "https://shamela.ws/book/11430/1895"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "3/282",
+              "url": "https://shamela.ws/book/11430/1896"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/313",
+              "url": "https://shamela.ws/book/11811/306"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "death-4",
           "description": "Settle the debts of the deceased without delay.",
-          "description_ar": "وتُقضى ديون الميت دون تأخير.",
+          "description_ar": "وتُقضى ديون الميت من غير تأخير.",
           "description_fr": "Règle les dettes du défunt sans délai.",
           "source": "Jami' at-Tirmidhi 1078",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/298",
+              "url": "https://shamela.ws/book/11811/291"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "61",
+              "url": "https://shamela.ws/book/12096/70"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -62,45 +136,161 @@
       "items": [
         {
           "id": "prep-1",
-          "description": "The body is washed an odd number of times, starting on the right side and with the parts washed in wudu.",
-          "description_ar": "يُغسَّل الميت وترًا، ويُبدأ بميامنه ومواضع الوضوء منه.",
-          "description_fr": "Le corps est lavé un nombre impair de fois, en commençant par le côté droit et par les parties lavées dans les ablutions.",
-          "note": "The narration is addressed to the women washing the Prophet's daughter. On who may wash, Ibn Rushd (Bidayat al-Mujtahid) records agreement that a wife may wash her husband; most jurists also allow a husband to wash his wife, and Abu Hanifa does not. For someone of the other sex who is neither a spouse nor a close relative, he gives the majority view as tayammum in place of washing.",
-          "note_ar": "الحديث موجه إلى النساء اللاتي كنّ يغسلن ابنة النبي صلى الله عليه وسلم. وفيمن يجوز أن يغسّل الميت: نقل ابن رشد في بداية المجتهد الإجماع على جواز غسل المرأة زوجها، وأن أكثر الفقهاء يجيزون غسل الرجل امرأته وأن أبا حنيفة لا يجيزه. وفي من كان من الجنس الآخر وليس زوجًا ولا ذا محرم ذكر قول الجمهور بالتيمم بدل الغسل.",
-          "note_fr": "Le hadith s'adresse aux femmes qui lavaient la fille du Prophète ﷺ. Sur qui peut laver, Ibn Rushd (Bidayat al-Mujtahid) rapporte l'accord pour dire qu'une épouse peut laver son mari ; la plupart des juristes permettent aussi au mari de laver sa femme, ce qu'Abou Hanîfa n'admet pas. Pour une personne de l'autre sexe qui n'est ni un conjoint ni un proche parent, il donne comme avis de la majorité le tayammoum à la place du lavage.",
+          "description": "The body is washed, starting on the right side and with the parts washed in wudu. One full wash is the duty. Three or more, an odd number, is the sunnah.",
+          "description_ar": "يُغسَّل الميت، ويُبدأ بميامنه ومواضع الوضوء منه. والواجب غسلة واحدة تعمّ بدنه، والسنة ثلاث أو أكثر وترًا.",
+          "description_fr": "Le corps est lavé, en commençant par le côté droit et par les parties lavées dans les ablutions. Un lavage complet est le devoir. Trois ou plus, en nombre impair, est la sunna.",
           "source": "Sahih Bukhari 1254",
+          "note": "Men wash men and women wash women. A wife may wash her husband. A husband may wash his wife in the Maliki, Shafi'i and Hanbali schools, but not for the Hanafis.",
+          "note_ar": "يغسّل الرجالُ الرجلَ والنساءُ المرأةَ. وللزوجة أن تغسل زوجها، وللزوج أن يغسل زوجته عند المالكية والشافعية والحنابلة دون الحنفية.",
+          "note_fr": "Les hommes lavent les hommes et les femmes lavent les femmes. Une épouse peut laver son mari. Un mari peut laver sa femme chez les malikites, les chaféites et les hanbalites, mais non chez les hanafites.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/303",
+              "url": "https://shamela.ws/book/11811/296"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/53",
+              "url": "https://shamela.ws/book/11430/7728"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "57",
+              "url": "https://shamela.ws/book/12096/66"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/58",
+              "url": "https://shamela.ws/book/11430/7738"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "prep-2",
           "description": "The body is then wrapped in simple white cloth.",
-          "description_ar": "ثم يُكفَّن في ثياب بيض بسيطة.",
+          "description_ar": "ثم يُكفَّن في ثياب بيضاء بسيطة.",
           "description_fr": "Le corps est ensuite enveloppé dans un simple linceul blanc.",
           "source": "Sahih Bukhari 1264",
+          "note": "One cloth that covers the whole body is the duty. Three for a man is the sunnah, and most scholars say five for a woman.",
+          "note_ar": "والواجب ثوب واحد يستر جميع البدن. والسنة ثلاثة أثواب للرجل، وخمسة للمرأة عند أكثر العلماء.",
+          "note_fr": "Un tissu qui couvre tout le corps est le devoir. Trois pour un homme est la sunna, et la plupart des savants en disent cinq pour une femme.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/305",
+              "url": "https://shamela.ws/book/11811/298"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/89",
+              "url": "https://shamela.ws/book/11820/123"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "58",
+              "url": "https://shamela.ws/book/12096/67"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/239",
+              "url": "https://shamela.ws/book/11430/8101"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "prep-3",
-          "description": "Someone who dies in the state of pilgrimage is washed and shrouded but not perfumed, and the head is left uncovered.",
-          "description_ar": "من مات محرما غسل وكفن ولم يطيب ولم يغط رأسه.",
-          "description_fr": "Celui qui meurt en état de sacralisation est lavé et enveloppé, mais non parfumé, et sa tête reste découverte.",
+          "description": "Someone who dies in the state of pilgrimage (ihram) is washed and shrouded but not perfumed, and a man's head is left uncovered.",
+          "description_ar": "من مات محرمًا غُسّل وكُفّن ولم يُطيَّب، ولا يُغطّى رأس الرجل.",
+          "description_fr": "Celui qui meurt en état de sacralisation (ihrâm) est lavé et enveloppé, mais non parfumé, et la tête d'un homme reste découverte.",
           "source": "Sahih Bukhari 1265",
+          "note": "This is the position of the Shafi'is and Hanbalis. The Hanafis and Malikis prepare such a person like anyone else.",
+          "note_ar": "وهذا مذهب الشافعية والحنابلة. ويُصنع به عند الحنفية والمالكية ما يُصنع بغيره.",
+          "note_fr": "C'est la position des chaféites et des hanbalites. Les hanafites et les malikites traitent cette personne comme toute autre.",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/60",
+              "url": "https://shamela.ws/book/11430/7743"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/61",
+              "url": "https://shamela.ws/book/11430/7744"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "58",
+              "url": "https://shamela.ws/book/12096/67"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/82",
+              "url": "https://shamela.ws/book/622/1582"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "prep-4",
           "description": "Those killed in battle are buried with their blood, without being washed.",
-          "description_ar": "من قُتل في المعركة يُدفن بدمه دون غسل.",
+          "description_ar": "ومن قُتل في المعركة دُفن بدمه من غير غسل.",
           "description_fr": "Ceux qui sont tués au combat sont enterrés avec leur sang, sans être lavés.",
           "source": "Sahih Bukhari 1346",
+          "note": "The schools agree that they are not washed. The Hanafis pray the funeral prayer over them, and the Malikis, Shafi'is and Hanbalis do not.",
+          "note_ar": "اتفقت المذاهب على أنهم لا يُغسَّلون. ويُصلّي عليهم الحنفية، ولا يُصلّى عليهم عند المالكية والشافعية والحنابلة.",
+          "note_fr": "Les écoles s'accordent à dire qu'ils ne sont pas lavés. Les hanafites accomplissent la prière funéraire pour eux\u00a0; les malikites, les chaféites et les hanbalites ne le font pas.",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "13/61",
+              "url": "https://shamela.ws/book/11430/7745"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/92",
+              "url": "https://shamela.ws/book/11820/129"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "51",
+              "url": "https://shamela.ws/book/11355/73"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "60",
+              "url": "https://shamela.ws/book/12096/69"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/94",
+              "url": "https://shamela.ws/book/622/1594"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration is about the dead of Uhud and does not mention clothes. Al-Khiraqi's Mukhtasar, as set out in al-Mughni, adds that the martyr is buried in his clothes, with any leather or weapons taken off.",
-          "note_ar": "الحديث في شهداء أحد ولا يذكر الثياب. وزاد الخرقي في مختصره، كما في المغني، أن الشهيد يُدفن في ثيابه وتُنزع عنه الجلود والسلاح.",
-          "note_fr": "Le hadith concerne les morts d'Uhud et ne mentionne pas les vêtements. Le Mukhtasar d'al-Khiraqî, tel qu'exposé dans al-Moughnî, ajoute que le martyr est enterré dans ses vêtements, après avoir retiré les peaux et les armes."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -117,11 +307,31 @@
           "description_ar": "تُصلّى قيامًا بلا ركوع ولا سجود.",
           "description_fr": "Elle s'accomplit debout, sans inclinaison ni prosternation.",
           "source": "Sahih Bukhari 1245",
+          "note": "The schools agree on this.",
+          "note_ar": "وهذا متفق عليه بين المذاهب.",
+          "note_fr": "Les écoles s'accordent là-dessus.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/307",
+              "url": "https://shamela.ws/book/11811/300"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "2/371",
+              "url": "https://shamela.ws/book/11430/1297"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/18",
+              "url": "https://shamela.ws/book/11430/9365"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narrations describe standing in rows and the takbirs only. That the prayer has no bowing and no prostration is agreed upon.",
-          "note_ar": "تصف الأحاديث القيام صفوفا والتكبير فقط، وكون هذه الصلاة بلا ركوع ولا سجود متفق عليه.",
-          "note_fr": "Les récits décrivent seulement la station debout en rangs et les takbîrs. L'absence d'inclinaison et de prosternation fait l'unanimité."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "janazah-2",
@@ -129,23 +339,86 @@
           "description_ar": "بعد التكبيرة الأولى تُقرأ الفاتحة.",
           "description_fr": "Après le premier takbîr, récite la sourate Al-Fâtiha.",
           "source": "Sahih Bukhari 1335",
+          "note": "The Shafi'is and Hanbalis recite it. The Hanafis and Malikis praise Allah here instead and hold that this prayer has no recitation.",
+          "note_ar": "يقرؤها الشافعية والحنابلة. ويحمد الحنفية والمالكية الله ويثنون عليه، ولا قراءة عندهم في هذه الصلاة.",
+          "note_fr": "Les chaféites et les hanbalites la récitent. Les hanafites et les malikites louent Allah à la place et ne voient pas de récitation dans cette prière.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/307",
+              "url": "https://shamela.ws/book/11811/300"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/28",
+              "url": "https://shamela.ws/book/11430/9384"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/90",
+              "url": "https://shamela.ws/book/11820/124"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "59",
+              "url": "https://shamela.ws/book/12096/68"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/142",
+              "url": "https://shamela.ws/book/622/1642"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "Ibn Abbas calls it the Sunnah in this narration. Ibn Rushd (Bidayat al-Mujtahid) reports that al-Shafi'i, Ahmad and Dawud recite al-Fatiha after the first takbir, while Malik and Abu Hanifa say this prayer has supplication and no recitation, with Malik having praise of Allah after the first takbir instead.",
-          "note_ar": "يذكر ابن عباس في هذا الحديث أنها سنة. ونقل ابن رشد في بداية المجتهد أن الشافعي وأحمد وداود يقرؤون الفاتحة بعد التكبيرة الأولى، وأن مالكًا وأبا حنيفة قالا ليس في صلاة الجنازة قراءة وإنما هي الدعاء، وعند مالك أن يحمد الله ويثني عليه بعد التكبيرة الأولى.",
-          "note_fr": "Ibn 'Abbâs la qualifie de sunna dans ce hadith. Ibn Rushd (Bidayat al-Mujtahid) rapporte qu'al-Châfi'î, Ahmad et Dâwoud récitent al-Fâtiha après le premier takbîr, alors que Mâlik et Abou Hanîfa disent que cette prière comporte l'invocation sans récitation, Mâlik plaçant à la place la louange d'Allah après le premier takbîr."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "janazah-3",
-          "description": "After the second, send blessings upon the Prophet as in the tashahhud.",
-          "description_ar": "وبعد الثانية يُصلّى على النبي صلى الله عليه وسلم كما في التشهد.",
-          "description_fr": "Après le deuxième, invoque les bénédictions sur le Prophète comme dans le tachahhoud.",
-          "source": "Scholarly consensus",
+          "description": "After the second, send blessings upon the Prophet ﷺ as in the tashahhud.",
+          "description_ar": "وبعد الثانية يُصلّى على النبي ﷺ كما في التشهد.",
+          "description_fr": "Après le deuxième, invoque les bénédictions sur le Prophète ﷺ comme dans le tachahhoud.",
+          "note": "For the Shafi'is and Hanbalis this is a pillar, and for the Hanafis a sunnah. The Malikis recommend it before the supplication after every takbir.",
+          "note_ar": "وهي ركن عند الشافعية والحنابلة، وسنة عند الحنفية، ويستحبها المالكية قبل الدعاء بعد كل تكبيرة.",
+          "note_fr": "C'est un pilier pour les chaféites et les hanbalites, et une sunna pour les hanafites. Les malikites la recommandent avant l'invocation, après chaque takbîr.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/307",
+              "url": "https://shamela.ws/book/11811/300"
+            },
+            {
+              "scholar": "al-Marghinani",
+              "work": "al-Hidaya",
+              "ref": "1/90",
+              "url": "https://shamela.ws/book/11820/124"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "59",
+              "url": "https://shamela.ws/book/12096/68"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/21",
+              "url": "https://shamela.ws/book/11430/9371"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/22",
+              "url": "https://shamela.ws/book/11430/9372"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The standard text of each school puts the blessing on the Prophet after the second takbir: Ibn Rushd for Malik (Bidayat al-Mujtahid), al-Umm for al-Shafi'i, al-Binayah for the Hanafis, and al-Khiraqi's Mukhtasar in al-Mughni for the Hanbalis.",
-          "note_ar": "جعلت كتب المذاهب المعتمدة الصلاة على النبي صلى الله عليه وسلم بعد التكبيرة الثانية: ابن رشد في بداية المجتهد عن مالك، والأم للشافعي، والبناية للحنفية، ومختصر الخرقي في المغني للحنابلة.",
-          "note_fr": "Le texte de référence de chaque école place la prière sur le Prophète ﷺ après le deuxième takbîr : Ibn Rushd pour Mâlik (Bidayat al-Mujtahid), al-Umm pour al-Châfi'î, al-Binâya pour les hanafites, et le Mukhtasar d'al-Khiraqî dans al-Moughnî pour les hanbalites."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "janazah-4",
@@ -153,23 +426,75 @@
           "description_ar": "وبعد الثالثة يُدعى للميت.",
           "description_fr": "Après le troisième, invoque en faveur du défunt.",
           "source": "Sahih Muslim 963",
+          "note": "The Malikis supplicate for the deceased after every takbir.",
+          "note_ar": "ويدعو المالكية للميت بعد كل تكبيرة.",
+          "note_fr": "Les malikites invoquent pour le défunt après chaque takbîr.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/307",
+              "url": "https://shamela.ws/book/11811/300"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "59",
+              "url": "https://shamela.ws/book/12096/68"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/23",
+              "url": "https://shamela.ws/book/11430/9374"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration preserves the supplication. The same four works place the supplication for the deceased after the third takbir.",
-          "note_ar": "حفظ الحديث الدعاء، وتجعل الكتب الأربعة نفسها الدعاء للميت بعد التكبيرة الثالثة.",
-          "note_fr": "Le hadith conserve l'invocation. Les quatre mêmes ouvrages placent l'invocation pour le défunt après le troisième takbîr."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "janazah-5",
           "description": "After the fourth, give the tasleem.",
           "description_ar": "وبعد الرابعة يسلّم.",
-          "description_fr": "Après le quatrième, donne le taslîm.",
+          "description_fr": "Après le quatrième, prononce le taslîm.",
           "source": "Sunan an-Nasa'i 1989",
+          "note": "The Malikis and Hanbalis give one tasleem, the Hanafis and Shafi'is two. Some pause for a moment or say a short supplication before it.",
+          "note_ar": "يسلّم المالكية والحنابلة تسليمة واحدة، والحنفية والشافعية تسليمتين. ويقف بعضهم قليلًا أو يدعو قبل السلام.",
+          "note_fr": "Les malikites et les hanbalites prononcent un seul taslîm, les hanafites et les chaféites deux. Certains marquent une pause ou disent une courte invocation avant.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/308",
+              "url": "https://shamela.ws/book/11811/301"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/20",
+              "url": "https://shamela.ws/book/11430/9369"
+            },
+            {
+              "scholar": "Khalil ibn Ishaq",
+              "work": "Mukhtasar Khalil",
+              "ref": "49",
+              "url": "https://shamela.ws/book/11355/71"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "59",
+              "url": "https://shamela.ws/book/12096/68"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/138",
+              "url": "https://shamela.ws/book/622/1638"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration puts the taslim after the last takbir and mentions no pause. Al-Khiraqi's Mukhtasar, in al-Mughni, has the Hanbali practice of standing briefly after the fourth takbir; Ibn Rushd (Bidayat al-Mujtahid) gives Malik's order as the fourth takbir and then the taslim.",
-          "note_ar": "يضع الحديث التسليم بعد التكبيرة الأخيرة ولا يذكر وقوفًا. وفي مختصر الخرقي، كما في المغني، عند الحنابلة أن يقف قليلًا بعد التكبيرة الرابعة؛ وذكر ابن رشد في بداية المجتهد ترتيب مالك: التكبيرة الرابعة ثم السلام.",
-          "note_fr": "Le hadith place le taslîm après le dernier takbîr et ne mentionne aucune pause. Le Mukhtasar d'al-Khiraqî, dans al-Moughnî, donne la pratique hanbalite de s'arrêter brièvement après le quatrième takbîr ; Ibn Rushd (Bidayat al-Mujtahid) donne l'ordre de Mâlik : le quatrième takbîr, puis le taslîm."
+          "compared_with_books": "2026-12-27"
         }
       ]
     },
@@ -182,50 +507,147 @@
         {
           "id": "burial-1",
           "description": "Burial is done without delay, with the body laid on its right side facing the qibla.",
-          "description_ar": "يُعجَّل بالدفن، ويوضع الميت على جنبه الأيمن مستقبل القبلة.",
+          "description_ar": "يُعجَّل بالدفن، ويوضع الميت على جنبه الأيمن مستقبلًا القبلة.",
           "description_fr": "L'enterrement se fait sans délai, le corps couché sur le côté droit face à la qibla.",
           "source": "Sahih Bukhari 1315",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/310",
+              "url": "https://shamela.ws/book/11811/303"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "21/14",
+              "url": "https://shamela.ws/book/11430/12596"
+            },
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "61",
+              "url": "https://shamela.ws/book/12096/70"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true,
-          "note": "The narration commands haste. Laying the body on its right side facing the qibla is the practice Ibn Qudamah gives in al-Mughni.",
-          "note_ar": "أمر الحديث بالإسراع. وأما وضع الميت على جنبه الأيمن مستقبل القبلة فهو ما ذكره ابن قدامة في المغني.",
-          "note_fr": "Le hadith ordonne de se hâter. Coucher le corps sur le côté droit face à la qibla est la pratique que donne Ibn Qudâma dans al-Moughnî."
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "burial-2",
-          "description": "Stand at the grave afterwards and ask forgiveness and steadfastness for the deceased.",
-          "description_ar": "ويُوقف عند القبر بعد الدفن فيُستغفر للميت ويُسأل له التثبيت.",
-          "description_fr": "Reste ensuite près de la tombe et demande le pardon et la fermeté pour le défunt.",
+          "description": "Stand at the grave afterwards and ask Allah to forgive the deceased and keep them firm.",
+          "description_ar": "ويقف الحاضرون عند القبر بعد الدفن، فيستغفرون للميت ويسألون الله له التثبيت.",
+          "description_fr": "Reste ensuite près de la tombe et demande à Allah de pardonner au défunt et de le raffermir.",
           "source": "Sunan Abu Dawud 3221",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/311",
+              "url": "https://shamela.ws/book/11811/304"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "21/20",
+              "url": "https://shamela.ws/book/11430/12609"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "burial-3",
-          "description": "Visiting graves is encouraged as a reminder of the hereafter.",
-          "description_ar": "زيارة القبور مستحبة لأنها تذكر بالآخرة.",
-          "description_fr": "La visite des tombes est encouragée car elle rappelle l'au-delà.",
-          "source": "Sahih Muslim 976",
+          "description": "Visiting graves is recommended for men, because it reminds us of death.",
+          "description_ar": "تُستحب زيارة القبور للرجال، لأنها تذكّر بالموت.",
+          "description_fr": "La visite des tombes est recommandée aux hommes, car elle rappelle la mort.",
+          "source": "Sahih Muslim 976b",
+          "note": "On women visiting, the scholars differ. Most dislike it, the sounder Hanafi view recommends it, and some, Salih al-Fawzan among them, do not allow it.",
+          "note_ar": "واختلف العلماء في زيارة النساء: فكرهها أكثرهم، واستحبها الحنفية في الأصح، ومنعها بعضهم، ومنهم صالح الفوزان.",
+          "note_fr": "Pour les femmes, les savants divergent. La plupart la désapprouvent, l'avis prépondérant des hanafites la recommande, et certains, dont Sâlih al-Fawzân, ne l'admettent pas.",
+          "sources": [
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/315",
+              "url": "https://shamela.ws/book/11811/308"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/312",
+              "url": "https://shamela.ws/book/11811/305"
+            },
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "24/88",
+              "url": "https://shamela.ws/book/11430/14597"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "burial-5",
-          "description": "Wailing and striking oneself are not from the Sunnah.",
-          "description_ar": "النياحة ولطم الخدود ليست من السنة.",
-          "description_fr": "Les lamentations et le fait de se frapper ne relèvent pas de la Sunna.",
+          "description": "Weeping is allowed. Wailing, tearing clothes and striking oneself are forbidden.",
+          "description_ar": "البكاء جائز، أما النياحة وشق الثياب ولطم الخدود فحرام.",
+          "description_fr": "Pleurer est permis. Se lamenter à grands cris, déchirer ses vêtements et se frapper sont interdits.",
           "source": "Sahih Bukhari 1294",
+          "sources": [
+            {
+              "scholar": "al-Nawawi",
+              "work": "Minhaj al-Talibin",
+              "ref": "61",
+              "url": "https://shamela.ws/book/12096/70"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/288",
+              "url": "https://shamela.ws/book/622/1788"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/291",
+              "url": "https://shamela.ws/book/622/1791"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         },
         {
           "id": "burial-4",
-          "description": "Continue to supplicate for them, give charity on their behalf, and fulfil their pledges.",
-          "description_ar": "ويستمر الدعاء له والصدقة عنه والوفاء بعهوده.",
-          "description_fr": "Continue d'invoquer pour eux, de donner en aumône en leur nom et d'honorer leurs engagements.",
+          "description": "Keep supplicating for them, give charity on their behalf, and carry out any vow they left.",
+          "description_ar": "ويستمر الدعاء له، والتصدق عنه، والوفاء بنذره.",
+          "description_fr": "Continue d'invoquer pour lui, de donner en aumône en son nom et d'accomplir les vœux qu'il a laissés.",
           "source": "Sahih Muslim 1631",
+          "note": "The Prophet ﷺ allowed charity on behalf of a mother who had died (Sahih Bukhari 2760) and had the vow of another mother carried out (Sahih Bukhari 2761).",
+          "note_ar": "أذن النبي ﷺ بالصدقة عن أم ماتت (صحيح البخاري 2760)، وأمر بقضاء نذر أم أخرى (صحيح البخاري 2761).",
+          "note_fr": "Le Prophète ﷺ a permis l'aumône au nom d'une mère décédée (al-Boukhârî 2760) et a fait accomplir le vœu d'une autre (al-Boukhârî 2761).",
+          "sources": [
+            {
+              "scholar": "Kuwaiti Ministry of Awqaf",
+              "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+              "ref": "16/45",
+              "url": "https://shamela.ws/book/11430/9419"
+            },
+            {
+              "scholar": "Salih al-Fawzan",
+              "work": "al-Mulakhkhas al-Fiqhi",
+              "ref": "1/298",
+              "url": "https://shamela.ws/book/11811/291"
+            },
+            {
+              "scholar": "al-Buhuti",
+              "work": "Kashshaf al-Qina'",
+              "ref": "4/235",
+              "url": "https://shamela.ws/book/622/1735"
+            }
+          ],
           "verified": true,
-          "needs_scholarly_review": true
+          "compared_with_books": "2026-12-27"
         }
       ]
     }
