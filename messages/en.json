@@ -10,7 +10,6 @@
     "comma": ", "
   },
   "nav": {
-    "home": "Home",
     "learn": "Learn",
     "tools": "Tools",
     "progress": "Progress"
@@ -48,7 +47,6 @@
   },
   "lesson": {
     "partOf": "Part {number} of {total}",
-    "partNumber": "Part {number}",
     "schoolsNote": "The schools of Islamic law differ on some details of this lesson. A local imam or teacher can explain them.",
     "reviewNote": "Compared with the works named under each ruling. No scholar has reviewed this page, so ask a local imam or teacher before you rely on a detail.",
     "contentsLabel": "In this lesson",
@@ -59,9 +57,6 @@
     "openSteps": "Go through it step by step",
     "nextPart": "Next, part {number}",
     "previousPart": "Back to part {number}, {title}"
-  },
-  "aqeedah": {
-    "keyPoints": "Key points"
   },
   "pillars": {
     "learnMore": "Go to the lesson"
@@ -82,11 +77,6 @@
     "tableHeaderSunnahAfter": "after",
     "rakahHeading": "Steps of one rakah",
     "rakahSubheading": "These are the steps of one rakah (unit of prayer). The intention, the opening takbir and the opening supplication are for the first rakah only. The number of rakaat varies by prayer; see the table above.",
-    "positionStanding": "Standing",
-    "positionBowing": "Bowing",
-    "positionProstrating": "Prostrating",
-    "positionSitting": "Sitting",
-    "whenLabel": "When: {when}",
     "whileRising": "While rising",
     "onceStanding": "Once standing",
     "tableHeaderSunnah": "Sunnah",
@@ -275,7 +265,6 @@
     "page": "p. {page}"
   },
   "landmarks": {
-    "breadcrumb": "Breadcrumb",
     "mainNav": "Main navigation",
     "bottomNav": "Bottom navigation"
   },
