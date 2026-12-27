@@ -6,21 +6,14 @@ import { formatCoordinates, type GeoPosition } from "@/lib/geolocation";
 export function LocationBar({ location, onChange }: { location: GeoPosition; onChange: () => void }) {
   const t = useTranslations("location");
   return (
-    <div className="flex flex-wrap items-center gap-x-4 font-ui text-ui">
-      <p className="text-ink">
-        {t("current")}{" "}
-        <span dir="ltr" className="tabular-nums">
-          {formatCoordinates(location)}
-        </span>
-      </p>
-      <button
-        type="button"
-        onClick={onChange}
-        className="min-h-11 text-fajr underline decoration-1 underline-offset-4 hover:decoration-2"
-      >
+    <p className="flex flex-wrap items-center gap-x-4">
+      <span>
+        {t("current")} <bdi dir="ltr">{formatCoordinates(location)}</bdi>
+      </span>
+      <button type="button" onClick={onChange} className="action">
         {t("change")}
       </button>
-    </div>
+    </p>
   );
 }
 
@@ -28,12 +21,12 @@ export function LocationBar({ location, onChange }: { location: GeoPosition; onC
 export function LocationPrivacy() {
   const t = useTranslations("location");
   return (
-    <p className="font-ui text-caption text-ink-2">
+    <p className="fine max-w-[41rem] text-soft">
       {t.rich("privacy", {
         host: (chunks) => (
-          <span dir="ltr" lang="en">
+          <bdi dir="ltr" lang="en">
             {chunks}
-          </span>
+          </bdi>
         ),
       })}
     </p>
