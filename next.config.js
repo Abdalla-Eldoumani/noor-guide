@@ -33,6 +33,12 @@ const nextConfig = {
   },
   async headers() {
     return [
+      // The pictures of the wall keep their names when they're made again, so a
+      // browser asks after a week and shows what it has in the meantime.
+      {
+        source: "/wall/:picture*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=2592000" }],
+      },
       {
         source: "/(.*)",
         headers: [
