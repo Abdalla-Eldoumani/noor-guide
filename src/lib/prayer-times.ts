@@ -121,3 +121,10 @@ export function getNextPrayer(timings: AlAdhanTimings, now: Date, timeZone?: str
   }
   return null;
 }
+
+// How long until a prayer, in minutes. A time that has just come counts as one,
+// so nothing ever says "in 0 minutes".
+export function minutesUntil(time: string, now: Date, timeZone?: string): number {
+  const [h, m] = time.split(/[: ]/).map(Number);
+  return Math.max(1, h * 60 + m - minutesAt(now, timeZone));
+}
