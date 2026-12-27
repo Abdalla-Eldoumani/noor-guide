@@ -27,6 +27,7 @@ export function StepsPage({ lesson, steps }: { lesson: string; steps: Step[] }) 
             />
           ),
           again: step.again ? steps.findIndex((other) => other.content === step.again) : undefined,
+          sitsUp: step.sitsUp,
         }))}
       />
     </div>
