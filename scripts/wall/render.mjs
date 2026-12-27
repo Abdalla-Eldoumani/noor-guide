@@ -1,28 +1,29 @@
 // Makes the pictures of the wall in public/wall. It takes a while on a small
-// machine: node scripts/wall/render.mjs [hour ...]
+// machine: node scripts/wall/render.mjs [hour ...] [wide] [tall] [long]
 //
 // --draft writes small PNGs to the folder given instead, for trying things out.
 
 import { mkdir } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
-import { HOURS, TALL, WIDE, sunAt } from "./hours.mjs";
+import { HOURS, LONG, TALL, WIDE, sunAt } from "./hours.mjs";
 import { lampAt } from "./lamp.mjs";
 import { picture } from "./picture.mjs";
 import { plaster } from "./plaster.mjs";
 import { ROOM, lightTheRoom } from "./room.mjs";
 import { daylight } from "./sky.mjs";
 
-const args = process.argv.slice(2);
-const draft = args.includes("--draft") ? args[args.indexOf("--draft") + 1] : null;
-const wanted = args.filter((a) => HOURS.some((h) => h.id === a));
-const out = draft ?? path.join(import.meta.dirname, "../../public/wall");
-await mkdir(out, { recursive: true });
-
 // Widths in pixels. The quality is high because an encoder that's short of room
 // wipes the plaster off first. Even so the largest is about 40 kB, so more sizes
 // than these would save nobody anything.
-const SIZES = { wide: [2400, 800], tall: [1200] };
+const SIZES = { wide: [2400, 800], tall: [1200], long: [1200] };
+
+const args = process.argv.slice(2);
+const draft = args.includes("--draft") ? args[args.indexOf("--draft") + 1] : null;
+const wanted = args.filter((a) => HOURS.some((h) => h.id === a));
+const views = args.filter((a) => a in SIZES);
+const out = draft ?? path.join(import.meta.dirname, "../../public/wall");
+await mkdir(out, { recursive: true });
 
 const pixel = draft ? 0.005 : 0.0015;
 const wall = plaster({ width: ROOM.width, height: ROOM.height, pixel });
@@ -35,9 +36,14 @@ for (const hour of HOURS) {
   const look = { ...hour, ...expose(lit, hour) };
   const [middle, top] = hour.tall;
   const x = Math.min(ROOM.width - TALL.width - 0.03, Math.max(0.03, middle - TALL.width / 2));
-  const frames = { wide: WIDE, tall: { ...TALL, x, y: top - TALL.height } };
+  const frames = {
+    wide: WIDE,
+    tall: { ...TALL, x, y: top - TALL.height },
+    long: { ...LONG, x, y: top + LONG.over - LONG.height },
+  };
 
   for (const [name, frame] of Object.entries(frames)) {
+    if (views.length && !views.includes(name)) continue;
     const { W, H, data } = picture({ lit, day, sun: sun?.vector, wall, frame, look });
     const image = sharp(data, { raw: { width: W, height: H, channels: 3 } });
     if (draft) {
