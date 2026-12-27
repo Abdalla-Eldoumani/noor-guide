@@ -5,9 +5,10 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import { parseCitation } from "../src/lib/citation.ts";
-import { getNextPrayer, requestKey } from "../src/lib/prayer-times.ts";
+import { getNextPrayer, minutesUntil, requestKey } from "../src/lib/prayer-times.ts";
 import { currentStreak, nextStreak } from "../src/lib/progress.ts";
-import { getQiblaDirection } from "../src/lib/qibla.ts";
+import { compassPoint, getQiblaDirection } from "../src/lib/qibla.ts";
+import { rakahOf, resume, START, stepOf } from "../src/lib/trail.ts";
 
 const ROOT = path.join(import.meta.dirname, "..");
 process.env.TZ = "America/Edmonton";
@@ -80,6 +81,39 @@ test("the qibla matches the bearings the adhan package gives", () => {
   for (const [city, lat, lng, expected] of bearings) {
     assert.ok(Math.abs(getQiblaDirection(lat, lng) - expected) < 0.01, city);
   }
+});
+
+test("the time left until a prayer is counted in the location's zone", () => {
+  assert.equal(minutesUntil("14:15", new Date("2025-12-25T13:57:00-07:00"), "America/Edmonton"), 18);
+  // 02:00 in Calgary is noon in Riyadh.
+  assert.equal(minutesUntil("14:15 (AST)", new Date("2025-12-25T02:00:00-07:00"), "Asia/Riyadh"), 135);
+  assert.equal(minutesUntil("14:15", new Date("2025-12-25T14:15:30-07:00"), "America/Edmonton"), 1);
+});
+
+test("a bearing gets the name of the nearest direction", () => {
+  const names = [0, 22, 23, 90, 181, 247, 248, 337, 338, 359.9].map(compassPoint);
+  assert.deepEqual(names, ["n", "n", "ne", "e", "s", "sw", "w", "nw", "n", "n"]);
+});
+
+test("a prayer goes on where the phone locked, and the next one starts over", () => {
+  const now = Date.parse("2026-12-27T12:50:00Z");
+  const saved = { trail: [0, 1, 2, 3], at: now - 5 * 60 * 1000 };
+  assert.deepEqual(resume(saved, now, 14), [0, 1, 2, 3]);
+  assert.deepEqual(resume({ ...saved, at: now - 31 * 60 * 1000 }, now, 14), START);
+  // A lesson with fewer steps than before, or something that isn't a trail.
+  assert.deepEqual(resume(saved, now, 3), START);
+  assert.deepEqual(resume({ trail: [], at: now }, now, 14), START);
+  assert.deepEqual(resume(null, now, 14), START);
+});
+
+test("going back to al-Fatiha starts another rakah", () => {
+  const first = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  assert.equal(rakahOf(first), 1);
+  const second = [...first, 4, 5];
+  assert.equal(rakahOf(second), 2);
+  assert.equal(stepOf(second), 5);
+  // Back undoes it.
+  assert.equal(rakahOf(second.slice(0, -2)), 1);
 });
 
 test("every citation in the record links to its collection", () => {
