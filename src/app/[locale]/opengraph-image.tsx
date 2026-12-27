@@ -27,7 +27,6 @@ export default async function OgImage({ params }: { params: Promise<{ locale: st
   return new ImageResponse(
     (
       <div style={{ display: "flex", width: "100%", height: "100%", fontFamily: "Proza", color: "#15171b" }}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={`data:image/jpeg;base64,${wall.toString("base64")}`}
           width={size.width}
