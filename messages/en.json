@@ -6,7 +6,8 @@
   },
   "common": {
     "skipToContent": "Skip to main content",
-    "language": "Language"
+    "language": "Language",
+    "comma": ", "
   },
   "nav": {
     "home": "Home",
@@ -19,11 +20,9 @@
     "subline": "Free, with no account, in English, Arabic and French.",
     "doorsLabel": "Where to begin",
     "shahadaTitle": "I have just taken my shahada",
-    "shahadaBody": "Follow the path in order, from what Muslims believe to wudu and your first prayer.",
-    "shahadaAction": "See the path",
+    "shahadaBody": "Take the lessons in order, up to your first prayer.",
     "exploringTitle": "I am learning about Islam",
-    "exploringBody": "Start with what Muslims believe, and why, without signing up for anything.",
-    "exploringAction": "Read the first lesson",
+    "exploringBody": "Start with what Muslims believe, and why.",
     "pathHeading": "The path",
     "pathIntro": "Nine parts, each building on the one before.",
     "toolsHeading": "Tools for each day",
@@ -67,7 +66,11 @@
     "memorizationTitle": "Practise memorising",
     "memorizationHelper": "Read the Arabic first, then show the transliteration to check yourself.",
     "transliteration": "Transliteration",
-    "translation": "Translation"
+    "translation": "Translation",
+    "scholarsDiffer": "Scholars differ here",
+    "openSteps": "Go through it step by step",
+    "nextPart": "Next, part {number}",
+    "previousPart": "Back to part {number}, {title}"
   },
   "aqeedah": {
     "keyPoints": "Key points"
@@ -86,10 +89,9 @@
     "prereqHeading": "Before you pray",
     "fivePrayersHeading": "The five daily prayers",
     "tableHeaderPrayer": "Prayer",
-    "tableHeaderTime": "Time",
     "tableHeaderFardh": "Fardh",
-    "tableHeaderSunnahBefore": "Sunnah before",
-    "tableHeaderSunnahAfter": "Sunnah after",
+    "tableHeaderSunnahBefore": "before",
+    "tableHeaderSunnahAfter": "after",
     "rakahHeading": "Steps of one rakah",
     "rakahSubheading": "These are the steps of one rakah (unit of prayer). The intention, the opening takbir and the opening supplication are for the first rakah only. The number of rakaat varies by prayer; see the table above.",
     "positionStanding": "Standing",
@@ -98,7 +100,17 @@
     "positionSitting": "Sitting",
     "whenLabel": "When: {when}",
     "whileRising": "While rising",
-    "onceStanding": "Once standing"
+    "onceStanding": "Once standing",
+    "tableHeaderSunnah": "Sunnah",
+    "figures": {
+      "standing": "Drawing: standing upright, arms at the sides",
+      "hands-raised": "Drawing, seen from behind: both hands raised, the palms level with the shoulders and the fingertips with the ears",
+      "hands-folded": "Drawing: standing, the right hand over the left in front of the body",
+      "bowing": "Drawing: bowing, the back level and the hands on the knees",
+      "prostrating": "Drawing: prostrating, the forehead, palms, knees and toes on the ground and the elbows off it",
+      "sitting": "Drawing: sitting upright on the lower legs, the hands on the thighs",
+      "pointing": "Drawing: sitting, the index finger of the right hand raised"
+    }
   },
   "surahs": {
     "surahNumberLabel": "Surah {number}",
@@ -255,13 +267,15 @@
       "tirmidhi": "Jami' at-Tirmidhi"
     },
     "grades": {
-      "sahih": "Sahih",
-      "hasan sahih": "Hasan sahih",
-      "hasan": "Hasan"
+      "sahih": "graded sahih by {grader}",
+      "hasan sahih": "graded hasan sahih by {grader}",
+      "hasan": "graded hasan by {grader}"
     },
     "creditQuran": "Translation: Saheeh International",
     "creditProject": "Our translation",
-    "creditSunnah": "English from sunnah.com"
+    "creditSunnah": "English from sunnah.com",
+    "volumePage": "vol. {volume}, p. {page}",
+    "page": "p. {page}"
   },
   "landmarks": {
     "breadcrumb": "Breadcrumb",
