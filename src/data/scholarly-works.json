@@ -1,0 +1,240 @@
+{
+  "_readme": "Names, in the three languages, for the works the rulings were compared with and for the scholars who graded a hadith. The content carries the English names. Works are keyed by their number on shamela.ws, which is the first number in a source's url. npm run verify:citations fails when a source names a work that is not here.",
+  "works": {
+    "11811": {
+      "scholar": {
+        "en": "Salih al-Fawzan",
+        "ar": "صالح الفوزان",
+        "fr": "Sâlih al-Fawzân"
+      },
+      "work": {
+        "en": "al-Mulakhkhas al-Fiqhi",
+        "ar": "الملخص الفقهي",
+        "fr": "al-Moulakhkhas al-Fiqhî"
+      }
+    },
+    "11430": {
+      "scholar": {
+        "en": "Kuwaiti Ministry of Awqaf",
+        "ar": "وزارة الأوقاف الكويتية",
+        "fr": "Ministère koweïtien des Awqaf"
+      },
+      "work": {
+        "en": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+        "ar": "الموسوعة الفقهية الكويتية",
+        "fr": "al-Mawsoû'a al-Fiqhiyya al-Kouwaytiyya"
+      }
+    },
+    "11820": {
+      "scholar": {
+        "en": "al-Marghinani",
+        "ar": "المرغيناني",
+        "fr": "al-Marghînânî"
+      },
+      "work": {
+        "en": "al-Hidaya",
+        "ar": "الهداية في شرح بداية المبتدي",
+        "fr": "al-Hidâya"
+      }
+    },
+    "11355": {
+      "scholar": {
+        "en": "Khalil ibn Ishaq",
+        "ar": "خليل بن إسحاق",
+        "fr": "Khalîl ibn Ishâq"
+      },
+      "work": {
+        "en": "Mukhtasar Khalil",
+        "ar": "مختصر خليل",
+        "fr": "Moukhtasar Khalîl"
+      }
+    },
+    "569": {
+      "scholar": {
+        "en": "al-Hattab",
+        "ar": "الحطاب",
+        "fr": "al-Hattâb"
+      },
+      "work": {
+        "en": "Mawahib al-Jalil",
+        "ar": "مواهب الجليل في شرح مختصر خليل",
+        "fr": "Mawâhib al-Jalîl"
+      }
+    },
+    "21739": {
+      "scholar": {
+        "en": "Ibn Rushd",
+        "ar": "ابن رشد",
+        "fr": "Ibn Rouchd"
+      },
+      "work": {
+        "en": "Bidayat al-Mujtahid",
+        "ar": "بداية المجتهد ونهاية المقتصد",
+        "fr": "Bidâyat al-Moujtahid"
+      }
+    },
+    "12096": {
+      "scholar": {
+        "en": "al-Nawawi",
+        "ar": "النووي",
+        "fr": "an-Nawawî"
+      },
+      "work": {
+        "en": "Minhaj al-Talibin",
+        "ar": "منهاج الطالبين",
+        "fr": "Minhâj at-Tâlibîn"
+      }
+    },
+    "1711": {
+      "scholar": {
+        "en": "al-Nawawi",
+        "ar": "النووي",
+        "fr": "an-Nawawî"
+      },
+      "work": {
+        "en": "Sharh Sahih Muslim",
+        "ar": "شرح صحيح مسلم",
+        "fr": "Charh Sahîh Mouslim"
+      }
+    },
+    "622": {
+      "scholar": {
+        "en": "al-Buhuti",
+        "ar": "البهوتي",
+        "fr": "al-Bouhoûtî"
+      },
+      "work": {
+        "en": "Kashshaf al-Qina'",
+        "ar": "كشاف القناع عن متن الإقناع",
+        "fr": "Kachchâf al-Qinâ'"
+      }
+    },
+    "8463": {
+      "scholar": {
+        "en": "Ibn Qudama",
+        "ar": "ابن قدامة",
+        "fr": "Ibn Qoudâma"
+      },
+      "work": {
+        "en": "al-Mughni",
+        "ar": "المغني",
+        "fr": "al-Moughnî"
+      }
+    },
+    "1509": {
+      "scholar": {
+        "en": "Ibn Kathir",
+        "ar": "ابن كثير",
+        "fr": "Ibn Kathîr"
+      },
+      "work": {
+        "en": "Tafsir Ibn Kathir",
+        "ar": "تفسير ابن كثير",
+        "fr": "Tafsîr Ibn Kathîr"
+      }
+    },
+    "137": {
+      "scholar": {
+        "en": "Ibn Rajab",
+        "ar": "ابن رجب",
+        "fr": "Ibn Rajab"
+      },
+      "work": {
+        "en": "Fath al-Bari",
+        "ar": "فتح الباري شرح صحيح البخاري",
+        "fr": "Fath al-Bârî"
+      }
+    },
+    "7289": {
+      "scholar": {
+        "en": "Ibn Taymiyya",
+        "ar": "ابن تيمية",
+        "fr": "Ibn Taymiyya"
+      },
+      "work": {
+        "en": "Majmu' al-Fatawa",
+        "ar": "مجموع الفتاوى",
+        "fr": "Majmoû' al-Fatâwâ"
+      }
+    },
+    "21537": {
+      "scholar": {
+        "en": "Ibn Baz",
+        "ar": "ابن باز",
+        "fr": "Ibn Bâz"
+      },
+      "work": {
+        "en": "Majmu' Fatawa",
+        "ar": "مجموع فتاوى ومقالات متنوعة",
+        "fr": "Majmoû' al-Fatâwâ"
+      }
+    },
+    "10649": {
+      "scholar": {
+        "en": "Ibn Uthaymin",
+        "ar": "ابن عثيمين",
+        "fr": "Ibn 'Outhaymîn"
+      },
+      "work": {
+        "en": "al-Sharh al-Mumti'",
+        "ar": "الشرح الممتع على زاد المستقنع",
+        "fr": "ach-Charh al-Moumti'"
+      }
+    },
+    "21587": {
+      "scholar": {
+        "en": "Ibn Uthaymin",
+        "ar": "ابن عثيمين",
+        "fr": "Ibn 'Outhaymîn"
+      },
+      "work": {
+        "en": "Nubdha fi al-Aqida al-Islamiyya",
+        "ar": "نبذة في العقيدة الإسلامية",
+        "fr": "Noubdha fî al-'Aqîda al-Islâmiyya"
+      }
+    },
+    "11257": {
+      "scholar": {
+        "en": "Ibn Uthaymin",
+        "ar": "ابن عثيمين",
+        "fr": "Ibn 'Outhaymîn"
+      },
+      "work": {
+        "en": "Sharh Thalathat al-Usul",
+        "ar": "شرح ثلاثة الأصول",
+        "fr": "Charh Thalâthat al-Ousoûl"
+      }
+    },
+    "8381": {
+      "scholar": {
+        "en": "The Permanent Committee for Fatwa",
+        "ar": "اللجنة الدائمة للبحوث العلمية والإفتاء",
+        "fr": "Le Comité permanent de la fatwa"
+      },
+      "work": {
+        "en": "Fatawa al-Lajna al-Da'ima",
+        "ar": "فتاوى اللجنة الدائمة، المجموعة الأولى",
+        "fr": "Fatâwâ al-Lajna ad-Dâ'ima"
+      }
+    },
+    "17680": {
+      "scholar": {
+        "en": "al-Dubayyan",
+        "ar": "الدبيان",
+        "fr": "ad-Doubayyân"
+      },
+      "work": {
+        "en": "al-Jami' fi Ahkam Sifat al-Salah",
+        "ar": "الجامع في أحكام صفة الصلاة",
+        "fr": "al-Jâmi' fî Ahkâm Sifat as-Salât"
+      }
+    }
+  },
+  "graders": {
+    "al-Albani": {
+      "en": "al-Albani",
+      "ar": "الألباني",
+      "fr": "al-Albânî"
+    }
+  }
+}
