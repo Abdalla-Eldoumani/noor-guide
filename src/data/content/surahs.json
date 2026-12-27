@@ -4,9 +4,9 @@
   "title_ar": "سور أساسية للصلاة",
   "title_fr": "Sourates essentielles pour la prière",
   "introduction": {
-    "content_en": "Al-Fatiha is recited in the prayer, and a short surah is recited after it. The schools differ on how this applies in each rakah, and the salah lesson gives their positions. Here are the surahs to memorize first. Start with Al-Fatiha, then learn the short surahs at the end of the Quran.",
-    "content_ar": "تُقرأ الفاتحة في الصلاة، وتُقرأ بعدها سورة قصيرة. وللمذاهب خلاف في كيفية ذلك في كل ركعة، وفي درس الصلاة بيان مواقفها. وهذه السور التي ينبغي حفظها أولًا. ابدأ بالفاتحة، ثم تعلم قصار السور من آخر القرآن.",
-    "content_fr": "Al-Fâtiha se récite dans la prière, et une courte sourate se récite après elle. Les écoles divergent sur la manière dont cela s'applique à chaque rak'a ; la leçon sur la salât donne leurs positions. Voici les sourates à mémoriser en premier. Commence par Al-Fâtiha, puis apprends les sourates brèves de la fin du Coran."
+    "content_en": "In prayer you recite Al-Fatiha, and after it a short surah in the first two rakaat. The salah lesson says where the schools differ. These are the surahs to learn first. Start with Al-Fatiha, then take the short surahs from the end of the Qur'an.",
+    "content_ar": "تقرأ الفاتحة في الصلاة، ثم تقرأ بعدها سورة قصيرة في الركعتين الأوليين. وفي درس الصلاة بيان ما اختلفت فيه المذاهب. وهذه أول السور التي تحفظها: ابدأ بالفاتحة، ثم انتقل إلى السور القصار في آخر القرآن.",
+    "content_fr": "Dans la prière, tu récites Al-Fâtiha, puis une courte sourate dans les deux premières rak'ât. La leçon sur la prière dit où les écoles divergent. Voici les sourates à apprendre en premier. Commence par Al-Fâtiha, puis passe aux sourates brèves de la fin du Coran."
   },
   "surahs": [
     {
@@ -15,23 +15,23 @@
       "title_en": "Al-Fatiha (The Opening)",
       "title_ar": "الفاتحة",
       "title_fr": "Al-Fâtiha (Le Prologue)",
-      "priority": "Learn first: recited in the prayer",
-      "priority_ar": "تُتعلَّم أولًا، فهي تُقرأ في الصلاة",
-      "priority_fr": "À apprendre en premier : elle se récite dans la prière",
+      "priority": "Learn first: you recite it in every prayer",
+      "priority_ar": "تعلّمها أولًا، فأنت تقرؤها في كل صلاة",
+      "priority_fr": "À apprendre en premier\u00a0: tu la récites dans chaque prière",
       "verses": [
         {
           "verse": 1,
           "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
           "transliteration": "Bismillahir-Rahmanir-Rahim",
           "translation": "In the name of Allāh, the Entirely Merciful, the Especially Merciful.",
-          "translation_fr": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux."
+          "translation_fr": "Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux."
         },
         {
           "verse": 2,
           "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
           "transliteration": "Al-hamdu lillahi Rabbil-'alamin",
           "translation": "[All] praise is [due] to Allāh, Lord of the worlds -",
-          "translation_fr": "Louange à Allah, Seigneur de l'univers."
+          "translation_fr": "Louange à Allah, Seigneur de l’Univers."
         },
         {
           "verse": 3,
@@ -45,14 +45,14 @@
           "arabic": "مَالِكِ يَوْمِ الدِّينِ",
           "transliteration": "Maliki yawmid-Din",
           "translation": "Sovereign of the Day of Recompense.",
-          "translation_fr": "Maître du Jour de la rétribution."
+          "translation_fr": "Maître du Jour de la Rétribution."
         },
         {
           "verse": 5,
           "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
           "transliteration": "Iyyaka na'budu wa iyyaka nasta'in",
           "translation": "It is You we worship and You we ask for help.",
-          "translation_fr": "C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours."
+          "translation_fr": "C’est Toi [Seul] que nous adorons, et c’est Toi [Seul] dont nous implorons secours."
         },
         {
           "verse": 6,
@@ -66,7 +66,7 @@
           "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
           "transliteration": "Siratal-ladhina an'amta 'alayhim, ghayril-maghdubi 'alayhim walad-dallin",
           "translation": "The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.",
-          "translation_fr": "le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés."
+          "translation_fr": "Le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés."
         }
       ],
       "verified": true
@@ -77,16 +77,16 @@
       "title_en": "Al-Ikhlas (The Sincerity / Purity)",
       "title_ar": "الإخلاص",
       "title_fr": "Al-Ikhlâs (Le Monothéisme pur)",
-      "priority": "Learn second: summarizes Tawhid (Oneness of Allah)",
-      "priority_ar": "تعلمها ثانيًا، فهي تلخّص التوحيد",
-      "priority_fr": "À apprendre en deuxième : elle résume le tawhîd (l'unicité d'Allah)",
+      "priority": "Learn second: a summary of tawhid, that Allah is one",
+      "priority_ar": "تعلّمها ثانيًا، ففيها خلاصة التوحيد",
+      "priority_fr": "À apprendre en deuxième\u00a0: un résumé du tawhîd, l'unicité d'Allah",
       "verses": [
         {
           "verse": 1,
           "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
           "transliteration": "Qul Huwa Allahu Ahad",
           "translation": "Say, \"He is Allāh, [who is] One,",
-          "translation_fr": "Dis: «Il est Allah, Unique."
+          "translation_fr": "Dis : \"Il est Allah, Unique."
         },
         {
           "verse": 2,
@@ -100,14 +100,14 @@
           "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
           "transliteration": "Lam yalid wa lam yulad",
           "translation": "He neither begets nor is born,",
-          "translation_fr": "Il n'a jamais engendré, n'a pas été engendré non plus."
+          "translation_fr": "Il n’a jamais engendré, n’a pas été engendré non plus."
         },
         {
           "verse": 4,
           "arabic": "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
           "transliteration": "Wa lam yakun lahu kufuwan ahad",
           "translation": "Nor is there to Him any equivalent.\"",
-          "translation_fr": "Et nul n'est égal à Lui»."
+          "translation_fr": "Et nul n’est égal à Lui.\""
         }
       ],
       "verified": true
@@ -118,44 +118,44 @@
       "title_en": "Al-Falaq (The Daybreak)",
       "title_ar": "الفلق",
       "title_fr": "Al-Falaq (L'Aube naissante)",
-      "priority": "Learn third: protection from evil",
-      "priority_ar": "تعلمها ثالثًا، وهي تعويذة من الشرور",
-      "priority_fr": "À apprendre en troisième : protection contre le mal",
+      "priority": "Learn third: asking Allah for protection from evil",
+      "priority_ar": "تعلّمها ثالثًا، وفيها الاستعاذة بالله من الشرور",
+      "priority_fr": "À apprendre en troisième\u00a0: demander à Allah Sa protection contre le mal",
       "verses": [
         {
           "verse": 1,
           "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
           "transliteration": "Qul a'udhu bi-Rabbil-falaq",
           "translation": "Say, \"I seek refuge in the Lord of daybreak",
-          "translation_fr": "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante,"
+          "translation_fr": "Dis: \"Je cherche protection auprès du Seigneur de l’aube naissante,"
         },
         {
           "verse": 2,
           "arabic": "مِن شَرِّ مَا خَلَقَ",
           "transliteration": "Min sharri ma khalaq",
           "translation": "From the evil of that which He created",
-          "translation_fr": "contre le mal des êtres qu'Il a créés,"
+          "translation_fr": "contre le mal des êtres qu’Il a créés,"
         },
         {
           "verse": 3,
           "arabic": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
           "transliteration": "Wa min sharri ghasiqin idha waqab",
           "translation": "And from the evil of darkness when it settles",
-          "translation_fr": "contre le mal de l'obscurité quand elle s'approfondit,"
+          "translation_fr": "contre le mal de l’obscurité quand elle s’approfondit,"
         },
         {
           "verse": 4,
           "arabic": "وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ",
           "transliteration": "Wa min sharrin-naffathati fil-'uqad",
           "translation": "And from the evil of the blowers in knots",
-          "translation_fr": "contre le mal de celles qui soufflent [les sorcières] sur les nœuds,"
+          "translation_fr": "contre le mal de celles qui soufflent (les sorcières) sur les nœuds,"
         },
         {
           "verse": 5,
           "arabic": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
           "transliteration": "Wa min sharri hasidin idha hasad",
           "translation": "And from the evil of an envier when he envies.\"",
-          "translation_fr": "et contre le mal de l'envieux quand il envie»."
+          "translation_fr": "et contre le mal de l’envieux quand il envie.\""
         }
       ],
       "verified": true
@@ -166,16 +166,16 @@
       "title_en": "An-Nas (Mankind)",
       "title_ar": "الناس",
       "title_fr": "An-Nâs (Les Hommes)",
-      "priority": "Learn fourth: protection from whispers",
-      "priority_ar": "تعلمها رابعًا، وهي تعويذة من وسواس النفس والشيطان",
-      "priority_fr": "À apprendre en quatrième : protection contre les suggestions",
+      "priority": "Learn fourth: asking Allah for protection from whispered thoughts",
+      "priority_ar": "تعلّمها رابعًا، وفيها الاستعاذة بالله من وسوسة الشيطان",
+      "priority_fr": "À apprendre en quatrième\u00a0: demander à Allah Sa protection contre les mauvaises suggestions",
       "verses": [
         {
           "verse": 1,
           "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
           "transliteration": "Qul a'udhu bi-Rabbin-nas",
           "translation": "Say, \"I seek refuge in the Lord of mankind,",
-          "translation_fr": "Dis: «Je cherche protection auprès du Seigneur des hommes."
+          "translation_fr": "Dis : \"Je cherche protection auprès du Seigneur des hommes."
         },
         {
           "verse": 2,
@@ -203,14 +203,14 @@
           "arabic": "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
           "transliteration": "Alladhi yuwaswisu fi sudurin-nas",
           "translation": "Who whispers [evil] into the breasts of mankind -",
-          "translation_fr": "qui souffle le mal dans les poitrines des hommes,"
+          "translation_fr": "qui insuffle des mauvaises pensées dans les poitrines des hommes,"
         },
         {
           "verse": 6,
           "arabic": "مِنَ الْجِنَّةِ وَالنَّاسِ",
           "transliteration": "Minal-jinnati wan-nas",
           "translation": "From among the jinn and mankind\".",
-          "translation_fr": "qu'il (le conseiller) soit un djinn, ou un être humain»."
+          "translation_fr": "qu’il (le conseiller) soit un djinn, ou un être humain\"."
         }
       ],
       "verified": true
@@ -221,23 +221,23 @@
       "title_en": "Al-Kawthar (The Abundance)",
       "title_ar": "الكوثر",
       "title_fr": "Al-Kawthar (L'Abondance)",
-      "priority": "Additional short surah: shortest surah in the Quran",
-      "priority_ar": "سورة قصيرة إضافية، وهي أقصر سور القرآن",
-      "priority_fr": "Sourate brève supplémentaire : la plus courte du Coran",
+      "priority": "Another short one: the shortest surah in the Qur'an",
+      "priority_ar": "سورة قصيرة أخرى، وهي أقصر سور القرآن",
+      "priority_fr": "Une autre sourate brève\u00a0: la plus courte du Coran",
       "verses": [
         {
           "verse": 1,
           "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
           "transliteration": "Inna a'taynakal-kawthar",
           "translation": "Indeed, We have granted you, [O Muḥammad], al-Kawthar.",
-          "translation_fr": "Nous t'avons certes, accordé l'Abondance."
+          "translation_fr": "Nous t’avons certes, accordé l’Abondance."
         },
         {
           "verse": 2,
           "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
           "transliteration": "Fasalli li-Rabbika wanhar",
           "translation": "So pray to your Lord and offer sacrifice [to Him alone].",
-          "translation_fr": "Accomplis la Salât pour ton Seigneur et sacrifie."
+          "translation_fr": "Accomplis la Ṣalāt pour ton Seigneur et sacrifie."
         },
         {
           "verse": 3,
@@ -255,37 +255,37 @@
       "title_en": "Al-Asr (The Time)",
       "title_ar": "العصر",
       "title_fr": "Al-'Asr (Le Temps)",
-      "priority": "Additional short surah: three verses",
-      "priority_ar": "سورة قصيرة إضافية من ثلاث آيات",
-      "priority_fr": "Sourate brève supplémentaire : trois versets",
+      "priority": "Another short one: three verses",
+      "priority_ar": "سورة قصيرة أخرى من ثلاث آيات",
+      "priority_fr": "Une autre sourate brève\u00a0: trois versets",
       "verses": [
         {
           "verse": 1,
           "arabic": "وَالْعَصْرِ",
           "transliteration": "Wal-'Asr",
           "translation": "By time,",
-          "translation_fr": "Par le Temps!"
+          "translation_fr": "Par le Temps !"
         },
         {
           "verse": 2,
           "arabic": "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ",
           "transliteration": "Innal-insana lafi khusr",
           "translation": "Indeed, mankind is in loss,",
-          "translation_fr": "L'homme est certes, en perdition,"
+          "translation_fr": "L’homme est certes, en perdition,"
         },
         {
           "verse": 3,
           "arabic": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
           "transliteration": "Illal-ladhina amanu wa 'amilus-salihati wa tawasaw bil-haqqi wa tawasaw bis-sabr",
           "translation": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
-          "translation_fr": "sauf ceux qui croient et accomplissent les bonnes œuvres, s'enjoignent mutuellement la vérité et s'enjoignent mutuellement l'endurance."
+          "translation_fr": "sauf ceux qui croient et accomplissent les bonnes œuvres, s’enjoignent mutuellement la vérité et s’enjoignent mutuellement l’endurance."
         }
       ],
       "verified": true
     }
   ],
   "translation_sources": {
-    "en": "Saheeh International, via the api.quran.com translation 20",
-    "fr": "Muhammad Hamidullah, via the AlQuran Cloud fr.hamidullah edition"
+    "en": "Saheeh International, api.quran.com translation 20",
+    "fr": "Muhammad Hamidullah, api.quran.com translation 31"
   }
 }
