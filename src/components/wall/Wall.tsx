@@ -59,7 +59,6 @@ export function Wall({ hour, frame, sizes, uprightSizes, beside, alt = "", first
       )}
       <source type="image/avif" srcSet={wallSet(hour, frame, "avif")} sizes={sizes} />
       {/* next/image would encode these again and wipe the plaster off. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={`/wall/${hour}-${frame}-${SIZES[frame].widths[0]}.webp`}
         srcSet={wallSet(hour, frame, "webp")}
