@@ -3,11 +3,10 @@ import { Link } from "@/i18n/navigation";
 import { getLearningModules, getModuleSummaries } from "@/lib/content";
 import { pickLocalized } from "@/lib/content-i18n";
 import { absoluteUrl } from "@/lib/site";
-import { PageWrapper } from "@/components/layout/PageWrapper";
-import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Page } from "@/components/layout/Page";
+import { CarryOn } from "@/components/learn/CarryOn";
+import { DayList } from "@/components/learn/DayList";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { PathContents } from "@/components/learn/PathContents";
-import { LearnDashboardClient } from "./LearnDashboardClient";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -55,27 +54,19 @@ export default async function LearnPage({ params }: Params) {
   };
 
   return (
-    <PageWrapper>
+    <Page
+      hour="morning"
+      wide
+      crumbs={[{ label: tCrumb("learn") }]}
+      title={t("dashboardTitle")}
+      intro={t("dashboardIntro")}
+    >
       <JsonLd data={courseLd} />
-      <Breadcrumb items={[{ label: tCrumb("home"), href: "/" }, { label: tCrumb("learn") }]} />
-
-      <h1 className="mt-6 font-prose text-title-sm font-semibold text-ink sm:text-title">
-        {t("dashboardTitle")}
-      </h1>
-      <p className="mt-3 max-w-prose text-body text-ink-2">{t("dashboardIntro")}</p>
-
-      <LearnDashboardClient rows={rows} />
-
-      <div className="mt-8">
-        <PathContents rows={rows} />
-      </div>
-
-      <p className="mt-10 text-body text-ink">
-        {t("glossaryLead")}{" "}
-        <Link href="/learn/glossary" className="text-link">
-          {t("glossaryLink")}
-        </Link>
+      <CarryOn rows={rows} />
+      <DayList rows={rows} />
+      <p className="mt-14 max-w-[41rem]">
+        {t("glossaryLead")} <Link href="/learn/glossary">{t("glossaryLink")}</Link>
       </p>
-    </PageWrapper>
+    </Page>
   );
 }
