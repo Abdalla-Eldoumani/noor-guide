@@ -23,12 +23,6 @@ export function pickLocalized<T = string>(
   return undefined;
 }
 
-export function useLocalizedContent() {
-  const locale = useLocale();
-  return <T = string>(obj: object | null | undefined, field: string): T | undefined =>
-    pickLocalized<T>(obj, field, locale);
-}
-
 // Names where an English or French rendering came from. A fetched rendering is
 // the Qur'an, in Saheeh International or Hamidullah. A sunnah rendering is the
 // English shown on sunnah.com, so it is credited only in English; the French
