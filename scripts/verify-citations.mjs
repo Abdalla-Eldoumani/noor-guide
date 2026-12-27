@@ -8,7 +8,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
-import { canonicalise, eachQuranNode, hashText } from "./fetch-scripture.mjs";
+import { canonicalise, eachQuranNode, hashMushaf, hashText } from "./fetch-scripture.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
 const CONTENT = path.join(ROOT, "src", "data", "content");
@@ -138,6 +138,12 @@ for (const [file, data] of content) {
       checkText(`surah ${surah.number}`, surah.verses, manifest.surahs[surah.number]);
     }
   }
+}
+
+// What's drawn on the page is the same verses in the mushaf's spelling.
+const mushaf = JSON.parse(readFileSync(path.join(ROOT, "src", "data", "mushaf.json"), "utf8"));
+if (hashMushaf(mushaf) !== manifest.mushaf?.sha256) {
+  failures.push("mushaf.json no longer matches its hash in scripture-manifest.json");
 }
 
 // The prayer steps print al-Fatiha as well, and it has to be the same text.
