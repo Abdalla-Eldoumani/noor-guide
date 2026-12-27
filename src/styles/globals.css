@@ -15,7 +15,7 @@
 
   --font-*: initial;
   --font-text: var(--face);
-  --font-arabic: var(--font-scheherazade), serif;
+  --font-arabic: var(--arabic);
 
   --text-*: initial;
   --text-small: var(--size-small);
@@ -46,6 +46,10 @@
   :root {
     color-scheme: light dark;
     --face: var(--font-proza), "Proza Fallback", system-ui, sans-serif;
+    /* The space comes from the font the page has already. Scheherazade keeps its
+       own in a second file, and it's a hair wider. */
+    --arabic: var(--font-proza), var(--font-scheherazade), serif;
+    --arabic-space: 0.048em;
 
     --size-fine: 0.9375rem;
     --size-small: 1rem;
@@ -71,6 +75,8 @@
 
   :root:lang(ar) {
     --face: var(--font-scheherazade), var(--font-proza), serif;
+    --arabic: var(--font-scheherazade), serif;
+    --arabic-space: normal;
     --size-fine: 1.125rem;
     --size-small: 1.25rem;
     --lead-small: 1.75;
@@ -165,6 +171,7 @@
   [lang="ar"] {
     font-family: var(--font-arabic);
     letter-spacing: 0;
+    word-spacing: var(--arabic-space);
   }
 }
 
@@ -194,6 +201,7 @@
   .quran {
     padding-block: 0.1em;
     font-family: var(--font-hafs), serif;
+    word-spacing: normal;
     font-size: var(--size-quran);
     line-height: 1.95;
   }
