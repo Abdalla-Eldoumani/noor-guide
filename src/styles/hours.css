@@ -51,7 +51,7 @@
 /* Words that stand on the picture itself, dark by day and pale the rest of the
    time, whatever the device asks for. */
 :root {
-  --on-wall: #f8f2ea;
+  --on-wall: #fffaf2;
 }
 :root:not([data-now]):has([data-hour="now"]),
 :root:is([data-now="morning"], [data-now="noon"], [data-now="afternoon"], [data-now="late"]):has([data-hour="now"]) {
@@ -61,7 +61,7 @@
 /* The mean of each picture, to stand in its place until it has come. */
 :root {
   --wall-before-dawn: #5f6171;
-  --wall-sunrise: #867360;
+  --wall-sunrise: #826e5c;
   --wall-morning: #c5c2bd;
   --wall-noon: #c7c5c4;
   --wall-afternoon: #c5c1be;
