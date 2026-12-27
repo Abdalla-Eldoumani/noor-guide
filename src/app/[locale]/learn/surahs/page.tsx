@@ -5,9 +5,9 @@ import { pickLocalized } from "@/lib/content-i18n";
 import { moduleMetadata } from "@/lib/module-metadata";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { lessonJsonLd } from "@/components/seo/lessonJsonLd";
-import { LessonContent } from "@/components/learn/LessonContent";
-import { SurahPlayer } from "@/components/learn/SurahPlayer";
-import { MemorizationHelper } from "@/components/learn/MemorizationHelper";
+import { Lesson } from "@/components/learn/Lesson";
+import { SurahReader } from "@/components/learn/SurahReader";
+import { drawnVerses } from "@/lib/mushaf";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -43,47 +43,53 @@ function SurahsLesson({ nav }: { nav: ModuleNav }) {
   const t = useTranslations("surahs");
   const data = getSurahsData();
   const pick = (obj: object | undefined, field: string) => pickLocalized<string>(obj, field, locale);
+  const helps = locale !== "ar";
+  const surahs = getSurahs().map((surah) => ({
+    id: surah.id,
+    title: pick(surah, "title") ?? surah.title_en,
+    titleAr: surah.title_ar,
+    priority: pick(surah, "priority") ?? surah.priority,
+    number: surah.number,
+    verses: surah.verses.map((verse) => ({
+      verse: verse.verse,
+      arabic: verse.arabic,
+      drawn: drawnVerses(`Quran ${surah.number}:${verse.verse}`),
+      sounds: verse.transliteration,
+      means: pick(verse, "translation") ?? verse.translation,
+    })),
+  }));
 
   return (
-    <LessonContent
+    <Lesson
       nav={nav}
       title={pick(data, "title") ?? data.title_en}
-      titleAr={locale === "ar" ? undefined : data.title_ar}
+      titleAr={data.title_ar}
+      contents={surahs.map(({ id, title }) => ({ id, title }))}
     >
-      <section className="space-y-3">
-        <p className="text-body text-ink">{pick(data.introduction, "content")}</p>
-        {locale !== "ar" && <p className="font-ui text-caption text-ink-2">{t("translationNote")}</p>}
+      <section className="space-y-5">
+        <p>{pick(data.introduction, "content")}</p>
+        {helps && <p>{t("practise")}</p>}
+        <p className="fine text-soft">
+          {helps && t("translationNote")} {t("reciter")}
+        </p>
       </section>
 
-      {getSurahs().map((surah) => {
-        const verses = surah.verses.map((verse) => ({
-          verse: verse.verse,
-          arabic: verse.arabic,
-          transliteration: verse.transliteration,
-          translation: pick(verse, "translation") ?? verse.translation,
-        }));
-        return (
-          <section key={surah.id} aria-labelledby={`${surah.id}-title`} className="space-y-6">
-            <header className="space-y-1">
-              <p className="font-ui text-caption text-ink-2">{t("surahNumberLabel", { number: surah.number })}</p>
-              <h2
-                id={`${surah.id}-title`}
-                className="flex flex-wrap items-baseline gap-x-3 font-prose text-section font-semibold text-ink"
-              >
-                <span>{pick(surah, "title") ?? surah.title_en}</span>
-                {locale !== "ar" && (
-                  <span lang="ar" dir="rtl" className="font-quran text-section font-normal text-ink-2">
-                    {surah.title_ar}
-                  </span>
-                )}
-              </h2>
-              <p className="text-small text-ink-2">{pick(surah, "priority") ?? surah.priority}</p>
-            </header>
-            <SurahPlayer surahNumber={surah.number} verses={verses} />
-            {locale !== "ar" && <MemorizationHelper verses={verses} />}
-          </section>
-        );
-      })}
-    </LessonContent>
+      {surahs.map(({ id, title, titleAr, priority, number, verses }) => (
+        <section key={id} id={id} aria-labelledby={`${id}-title`} className="scroll-mt-8">
+          <h2 id={`${id}-title`} className="text-head">
+            {title}
+          </h2>
+          {helps && (
+            <p lang="ar" dir="rtl" className="mt-1 w-fit text-[1.75rem] leading-normal text-soft">
+              {titleAr}
+            </p>
+          )}
+          <p className="mt-2">{priority}</p>
+          <div className="mt-6">
+            <SurahReader surah={number} verses={verses} helps={helps} />
+          </div>
+        </section>
+      ))}
+    </Lesson>
   );
 }
