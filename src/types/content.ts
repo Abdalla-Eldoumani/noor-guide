@@ -6,6 +6,16 @@
 // own translation.
 export type Provenance = "fetched" | "sunnah" | "project";
 
+// A page of a scholar's book. `ref` is volume/page, or the page alone for a work
+// in one volume. `url` is that page on shamela.ws. The names are the English
+// ones; `localizedSources` gives the reader's.
+export interface WorkSource {
+  scholar: string;
+  work: string;
+  ref: string;
+  url: string;
+}
+
 export interface QuranReference {
   reference: string;
   arabic: string;
@@ -19,7 +29,9 @@ export interface HadithSource {
   reference: string;
   text_en?: string;
   text_ar?: string;
-  grade: "sahih" | "hasan" | "n/a";
+  grade: "sahih" | "hasan sahih" | "hasan" | "n/a";
+  // Required outside al-Bukhari and Muslim: who gave the grade.
+  graded_by?: string;
   translation_provenance?: Provenance;
 }
 
@@ -34,7 +46,8 @@ export interface ContentSource {
   reference: string;
   text_en?: string;
   text_ar?: string;
-  grade?: "sahih" | "hasan" | "n/a";
+  grade?: "sahih" | "hasan sahih" | "hasan" | "n/a";
+  graded_by?: string;
   translation_provenance?: Provenance;
 }
 
@@ -56,6 +69,7 @@ export interface AqeedahPillar {
     grade: string;
     translation_provenance?: Provenance;
   };
+  sources?: WorkSource[];
   verified: boolean;
 }
 
@@ -94,6 +108,8 @@ export interface IslamPillar {
     translation: string;
     translation_ar?: string;
   };
+  source?: ContentSource;
+  sources?: WorkSource[];
   verified: boolean;
 }
 
@@ -131,9 +147,9 @@ export interface WuduStep {
   verified: boolean;
 }
 
-// One act in the obligatory / required / recommended groupings for wudu and
-// salah. `needs_scholarly_review` stays true until a qualified reviewer signs
-// the item off, because the counts differ between the Sunni schools.
+// One ruling. `sources` are the pages it was compared with, and
+// `compared_with_books` is the date that was done. No scholar has signed any of
+// them off, and the lessons say so.
 export interface RulingItem {
   id: string;
   description: string;
@@ -143,8 +159,9 @@ export interface RulingItem {
   note?: string;
   note_ar?: string;
   note_fr?: string;
+  sources: WorkSource[];
   verified: boolean;
-  needs_scholarly_review?: boolean;
+  compared_with_books: string;
 }
 
 export interface WuduBreaker {
@@ -154,6 +171,7 @@ export interface WuduBreaker {
   source?: string;
   notes?: string;
   notes_ar?: string;
+  sources?: WorkSource[];
   verified: boolean;
 }
 
@@ -217,6 +235,7 @@ export interface SalahStep {
   notes?: string;
   notes_ar?: string;
   source?: ContentSource;
+  sources?: WorkSource[];
   verified: boolean;
 }
 
@@ -241,6 +260,7 @@ export interface SalahSection {
   source: ContentSource;
   finger_note?: string;
   finger_note_ar?: string;
+  sources?: WorkSource[];
   verified: boolean;
 }
 
@@ -335,6 +355,7 @@ export interface Dua {
   source: {
     reference: string;
     grade: string;
+    graded_by?: string;
   };
   translation_provenance?: Provenance;
   verified: boolean;
