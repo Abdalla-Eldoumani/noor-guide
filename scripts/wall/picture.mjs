@@ -7,6 +7,12 @@ import { develop } from "./develop.mjs";
 const flaws = bumps(91);
 const flaws2 = bumps(92);
 
+// The long picture goes on over the ceiling. The room's light can't, and it falls
+// off in the corner, so from a little under it the light levels out instead.
+const LEVEL = 4.2;
+const SETTLE = 0.5;
+const levelled = (y) => (y < LEVEL ? y : LEVEL + SETTLE * (1 - Math.exp((LEVEL - y) / SETTLE)));
+
 export function picture({ lit, day, sun, wall, frame, look, scale = 1 }) {
   const pixel = wall.pixel * scale;
   const W = Math.round(frame.width / pixel);
@@ -16,9 +22,14 @@ export function picture({ lit, day, sun, wall, frame, look, scale = 1 }) {
   const hit = [0, 0, 0, 0];
   const v = new Float64Array(9);
   const tilt = [0, 0, 1];
+  const ceiling = wall.H * wall.pixel;
 
   for (let j = 0; j < H; j++) {
     const y = frame.y + frame.height - (j + 0.5) * pixel;
+    const lightAt = frame.over ? levelled(y) : y;
+    // Up there the plaster is the top of the wall turned over, slopes and all.
+    const over = y > ceiling;
+    const row = over ? 2 * ceiling - y : y;
     for (let i = 0; i < W; i++) {
       const x = frame.x + (i + 0.5) * pixel;
 
@@ -30,7 +41,7 @@ export function picture({ lit, day, sun, wall, frame, look, scale = 1 }) {
       for (let b = 0; b < n; b++) {
         for (let a = 0; a < n; a++) {
           const wi = Math.min(wall.W - 1, Math.max(0, Math.floor((x + ((a + 0.5) / n - 0.5) * pixel) / wall.pixel)));
-          const wj = Math.min(wall.H - 1, Math.max(0, Math.floor((y + ((b + 0.5) / n - 0.5) * pixel) / wall.pixel)));
+          const wj = Math.min(wall.H - 1, Math.max(0, Math.floor((row + ((b + 0.5) / n - 0.5) * pixel) / wall.pixel)));
           const k = wj * wall.W + wi;
           sx += wall.tilt[k * 2];
           sy += wall.tilt[k * 2 + 1];
@@ -38,12 +49,12 @@ export function picture({ lit, day, sun, wall, frame, look, scale = 1 }) {
         }
       }
       tilt[0] = -sx / (n * n);
-      tilt[1] = -sy / (n * n);
+      tilt[1] = (over ? sy : -sy) / (n * n);
       shade /= n * n;
 
       // The room's own light is smooth, so a coarse grid is enough for it.
       const u = Math.min(across - 1.001, Math.max(0, x / step));
-      const w = Math.min(up - 1.001, Math.max(0, y / step));
+      const w = Math.min(up - 1.001, Math.max(0, lightAt / step));
       const gi = Math.floor(u);
       const gj = Math.floor(w);
       const fu = u - gi;
