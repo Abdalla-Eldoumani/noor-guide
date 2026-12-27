@@ -42,6 +42,7 @@ export function usePrayerTimes(lat: number | null, lng: number | null, method: n
   const day = current?.day ?? null;
 
   return {
+    now,
     day,
     nextPrayer: day ? getNextPrayer(day.timings, now, day.timezone) : null,
     loading: key !== null && current === null,
