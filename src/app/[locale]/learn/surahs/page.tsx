@@ -3,7 +3,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getSurahsData, getSurahs, getModuleById, getModuleNav, type ModuleNav } from "@/lib/content";
 import { pickLocalized } from "@/lib/content-i18n";
 import { moduleMetadata } from "@/lib/module-metadata";
-import { PageWrapper } from "@/components/layout/PageWrapper";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { lessonJsonLd } from "@/components/seo/lessonJsonLd";
 import { LessonContent } from "@/components/learn/LessonContent";
@@ -24,7 +23,7 @@ export default async function SurahsPage({ params }: Params) {
   const moduleData = getModuleById("surahs");
 
   return (
-    <PageWrapper>
+    <>
       <JsonLd
         data={lessonJsonLd({
           id: "surahs",
@@ -35,7 +34,7 @@ export default async function SurahsPage({ params }: Params) {
         })}
       />
       <SurahsLesson nav={getModuleNav("surahs", locale)} />
-    </PageWrapper>
+    </>
   );
 }
 
