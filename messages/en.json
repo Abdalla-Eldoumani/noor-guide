@@ -28,9 +28,9 @@
     "pathIntro": "Nine parts, each building on the one before.",
     "toolsHeading": "Tools for each day",
     "sourcesHeading": "About the sources",
-    "sourcesQuran": "The Arabic of the Quran is quoted from published editions of the text, with its surah and verse. Its meaning is given in the Saheeh International translation.",
+    "sourcesQuran": "The Arabic of the Quran is the text on quran.com, with its surah and verse. Its meaning is given in the Saheeh International translation.",
     "sourcesHadith": "Each hadith gives its collection and number so you can look it up. Translations of hadith, du'as and the words said in prayer are our own unless marked otherwise.",
-    "sourcesReview": "No scholar has reviewed the rulings yet, so ask a local imam or teacher before relying on a detail. Where the schools of Islamic law differ, the lessons say so."
+    "sourcesReview": "The rulings were compared with the works of scholars named under each one. No scholar has reviewed this site, so ask a local imam or teacher before relying on a detail. Where the schools of Islamic law differ, the lessons say so."
   },
   "path": {
     "lessons": "{count, plural, one {# lesson} other {# lessons}}",
@@ -53,7 +53,7 @@
     "partOf": "Part {number} of {total}",
     "partNumber": "Part {number}",
     "schoolsNote": "The schools of Islamic law differ on some details of this lesson. A local imam or teacher can explain them.",
-    "reviewNote": "No scholar has reviewed these rulings yet. Ask a local imam or teacher before you rely on a detail.",
+    "reviewNote": "Compared with the works named under each ruling. No scholar has reviewed this page, so ask a local imam or teacher before you rely on a detail.",
     "contentsLabel": "In this lesson",
     "markComplete": "Mark this part as done",
     "alreadyComplete": "You have finished this part.",
@@ -80,7 +80,7 @@
     "stepsHeading": "The steps of wudu",
     "duaHeading": "Dua after wudu",
     "breakersHeading": "What breaks your wudu",
-    "repeat": "Repeat {count} times"
+    "repeat": "{count, plural, one {This step is done once.} other {This step is done # times.}}"
   },
   "salah": {
     "prereqHeading": "Before you pray",
@@ -91,7 +91,7 @@
     "tableHeaderSunnahBefore": "Sunnah before",
     "tableHeaderSunnahAfter": "Sunnah after",
     "rakahHeading": "Steps of one rakah",
-    "rakahSubheading": "Each unit of prayer follows these steps. The number of rakaat varies by prayer; see the table above.",
+    "rakahSubheading": "These are the steps of one rakah (unit of prayer). The intention, the opening takbir and the opening supplication are for the first rakah only. The number of rakaat varies by prayer; see the table above.",
     "positionStanding": "Standing",
     "positionBowing": "Bowing",
     "positionProstrating": "Prostrating",
@@ -230,7 +230,7 @@
     "learn": "Go to the path"
   },
   "footer": {
-    "sourcesNote": "Each lesson names its sources: a surah and verse, a hadith collection and number, or the consensus of scholars.",
+    "sourcesNote": "Each lesson names its sources: a surah and verse, a hadith collection and number, and for a ruling the scholars' works it was compared with.",
     "copyright": "© {year} Noor Guide. Free and open source.",
     "credit": "Made by <author>Abdalla Eldoumani</author>. <source>Source on GitHub</source>."
   },
@@ -256,6 +256,7 @@
     },
     "grades": {
       "sahih": "Sahih",
+      "hasan sahih": "Hasan sahih",
       "hasan": "Hasan"
     },
     "creditQuran": "Translation: Saheeh International",
