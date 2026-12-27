@@ -1,11 +1,12 @@
 import type { Hour } from "@/lib/hours";
 
 export type WallHour = Hour | "lamp-off";
-export type Frame = "wide" | "tall";
+export type Frame = "wide" | "tall" | "long";
 
 const SIZES = {
   wide: { widths: [800, 2400], width: 2400, height: 1449 },
   tall: { widths: [1200], width: 1200, height: 2155 },
+  long: { widths: [1200], width: 1200, height: 2809 },
 } as const;
 
 // The mean of each picture, to stand there until it has come.
@@ -32,19 +33,28 @@ interface WallProps {
   sizes: string;
   // Swaps to the upright picture on a screen that's taller than it's wide.
   uprightSizes?: string;
+  // Swaps to the long picture on a screen with room for it beside the text.
+  beside?: boolean;
   alt?: string;
   first?: boolean;
   className?: string;
 }
 
-export function Wall({ hour, frame, sizes, uprightSizes, alt = "", first = false, className }: WallProps) {
+export function Wall({ hour, frame, sizes, uprightSizes, beside, alt = "", first = false, className }: WallProps) {
   const upright = "(max-aspect-ratio: 1/1)";
+  const roomy = "(min-width: 64rem)";
   return (
     <picture>
       {uprightSizes && (
         <>
           <source type="image/avif" media={upright} srcSet={wallSet(hour, "tall", "avif")} sizes={uprightSizes} />
           <source type="image/webp" media={upright} srcSet={wallSet(hour, "tall", "webp")} sizes={uprightSizes} />
+        </>
+      )}
+      {beside && (
+        <>
+          <source type="image/avif" media={roomy} srcSet={wallSet(hour, "long", "avif")} />
+          <source type="image/webp" media={roomy} srcSet={wallSet(hour, "long", "webp")} />
         </>
       )}
       <source type="image/avif" srcSet={wallSet(hour, frame, "avif")} sizes={sizes} />
