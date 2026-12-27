@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Writes the Quran text for every cited passage into src/data/content/*.json
-// from a published edition in each locale: Uthmani, Saheeh International,
-// Hamidullah. The six surahs of the surahs lesson are compared with their own
-// editions and never rewritten.
+// from quran.com: the Uthmani script, Saheeh International and Hamidullah. The
+// six surahs of the surahs lesson use the simpler imlaei script and are
+// compared with it, never rewritten.
 //
 //   node scripts/fetch-scripture.mjs --check    exit 1 if any field differs, write nothing
 //   node scripts/fetch-scripture.mjs            write the files and the manifest
@@ -24,8 +24,15 @@ const SURAHS = path.join(CONTENT, "surahs.json");
 const MANIFEST = path.join(ROOT, "src", "data", "scripture-manifest.json");
 const CHECK = process.argv.includes("--check") || process.argv.includes("--dry-run");
 
-const EDITIONS = { ar: "quran-uthmani", en: "en.sahih", fr: "fr.hamidullah" };
-const SURAH_EDITIONS = { ar: "quran.com imlaei", en: "quran.com 20 (Saheeh International)", fr: "fr.hamidullah" };
+const API = "https://api.quran.com/api/v4/quran";
+const TRANSLATIONS = { en: 20, fr: 31 };
+const editions = (script) => ({
+  ar: `quran.com ${script}`,
+  en: `quran.com ${TRANSLATIONS.en} (Saheeh International)`,
+  fr: `quran.com ${TRANSLATIONS.fr} (Muhammad Hamidullah)`,
+});
+const EDITIONS = editions("uthmani");
+const SURAH_EDITIONS = editions("imlaei");
 
 // The field each locale lives in; English has the bare name.
 const FIELDS = { ar: "arabic", en: "translation", fr: "translation_fr" };
@@ -40,11 +47,6 @@ export function hashText(verses) {
   const text = verses.flatMap((verse) => Object.values(FIELDS).map((field) => normalise(verse[field])));
   return createHash("sha256").update(text.join("\n"), "utf8").digest("hex");
 }
-
-// The Uthmani edition puts the basmalah before the first ayah of every surah
-// but al-Fatihah and at-Tawbah, and it is not part of that ayah.
-const BASMALAH =
-  /^[^\s]*ب[^\s]*س[^\s]*م[^\s]*\s+[^\s]*ل[^\s]*ل[^\s]*ه[^\s]*\s+[^\s]*ر[^\s]*ح[^\s]*م[^\s]*ن[^\s]*\s+[^\s]*ر[^\s]*ح[^\s]*ي[^\s]*م[^\s]*\s+/u;
 
 async function getJson(url) {
   for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -74,54 +76,56 @@ export function canonicalise(reference) {
   return `Quran ${parsed.surah}:${range}`;
 }
 
-async function fetchAyah(surah, ayah) {
-  const payload = await getJson(
-    `https://api.alquran.cloud/v1/ayah/${surah}:${ayah}/editions/${Object.values(EDITIONS).join(",")}`,
-  );
-  const byIdentifier = Object.fromEntries(
-    payload.data.map((entry) => [entry.edition.identifier, entry.text]),
-  );
-  const verse = {};
-  for (const [locale, identifier] of Object.entries(EDITIONS)) {
-    const text = byIdentifier[identifier];
-    if (!text || !text.trim()) throw new Error(`missing ${identifier} for ${surah}:${ayah}`);
-    verse[locale] = text.trim();
+// The editions mark footnotes inside the text. The site shows the text without
+// them, so the marker goes, and the space it leaves before a full stop or comma.
+const withoutFootnotes = (text) =>
+  text.replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(/\s+/g, " ").replace(/ ([.,])/g, "$1").trim();
+
+const chapters = new Map();
+
+function fetchChapter(surah, script) {
+  const key = `${surah} ${script}`;
+  if (!chapters.has(key)) {
+    chapters.set(key, (async () => {
+      const query = `?chapter_number=${surah}`;
+      const [arabic, english, french] = await Promise.all([
+        getJson(`${API}/verses/${script}${query}`),
+        getJson(`${API}/translations/${TRANSLATIONS.en}${query}`),
+        getJson(`${API}/translations/${TRANSLATIONS.fr}${query}`),
+      ]);
+      return arabic.verses.map((verse, index) => {
+        const texts = {
+          ar: verse[`text_${script}`].trim(),
+          en: withoutFootnotes(english.translations[index].text),
+          fr: withoutFootnotes(french.translations[index].text),
+        };
+        if (!ARABIC.test(texts.ar)) throw new Error(`${verse.verse_key} arabic is not arabic`);
+        if (!texts.en || !texts.fr || ARABIC.test(texts.fr)) throw new Error(`${verse.verse_key} has no usable translation`);
+        return texts;
+      });
+    })());
   }
-  if (ayah === 1 && surah !== 1 && surah !== 9) {
-    verse.ar = verse.ar.replace(BASMALAH, "").trim();
-  }
-  if (!ARABIC.test(verse.ar)) throw new Error(`${surah}:${ayah} arabic is not arabic`);
-  if (ARABIC.test(verse.fr)) throw new Error(`${surah}:${ayah} french contains arabic`);
-  return verse;
+  return chapters.get(key);
 }
 
 export async function fetchQuranRange(reference) {
   const parsed = parseReference(reference);
   if (!parsed) throw new Error(`unrecognised quran reference: ${reference}`);
-  const parts = { ar: [], en: [], fr: [] };
-  for (let ayah = parsed.from; ayah <= parsed.to; ayah += 1) {
-    const verse = await fetchAyah(parsed.surah, ayah);
-    for (const locale of Object.keys(parts)) parts[locale].push(verse[locale]);
-  }
+  const verses = (await fetchChapter(parsed.surah, "uthmani")).slice(parsed.from - 1, parsed.to);
+  if (verses.length !== parsed.to - parsed.from + 1) throw new Error("the surah is shorter than that");
   return {
-    ar: parts.ar.join(" ۝ "),
-    en: parts.en.join(" "),
-    fr: parts.fr.join(" "),
-    ayahCount: parsed.to - parsed.from + 1,
+    ar: verses.map((verse) => verse.ar).join(" ۝ "),
+    en: verses.map((verse) => verse.en).join(" "),
+    fr: verses.map((verse) => verse.fr).join(" "),
+    ayahCount: verses.length,
   };
 }
 
 async function fetchSurah(number) {
-  const quranCom = "https://api.quran.com/api/v4/quran";
-  const [arabic, english, french] = await Promise.all([
-    getJson(`${quranCom}/verses/imlaei?chapter_number=${number}`),
-    getJson(`${quranCom}/translations/20?chapter_number=${number}`),
-    getJson(`https://api.alquran.cloud/v1/surah/${number}/fr.hamidullah`),
-  ]);
-  return arabic.verses.map((verse, index) => ({
-    arabic: verse.text_imlaei,
-    translation: english.translations[index].text.replace(/<sup[^>]*>.*?<\/sup>/g, "").trim(),
-    translation_fr: french.data.ayahs[index].text.trim(),
+  return (await fetchChapter(number, "imlaei")).map(({ ar, en, fr }) => ({
+    arabic: ar,
+    translation: en,
+    translation_fr: fr,
   }));
 }
 
@@ -200,7 +204,9 @@ async function main() {
     }
 
     if (touched && !CHECK) {
-      writeFileSync(full, `${JSON.stringify(data, null, 2)}\n`, "utf8");
+      // The French has non-breaking spaces, and an escape is easier to see in a diff.
+      const text = JSON.stringify(data, null, 2).replaceAll("\u00a0", "\\u00a0");
+      writeFileSync(full, `${text}\n`, "utf8");
     }
   }
 
