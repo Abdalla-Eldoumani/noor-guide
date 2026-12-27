@@ -29,7 +29,7 @@ export function sunAt(clock) {
 // taken: its middle across the wall, and its top edge.
 export const HOURS = [
   { id: "before-dawn", clock: 5.93, level: 0.1, adapt: 0.45, colour: 1.05, tall: [3.4, 4.8] },
-  { id: "sunrise", clock: 7.0, level: 0.125, adapt: 0.3, colour: 1.35, tall: [3.12, 4.73] },
+  { id: "sunrise", clock: 7.0, level: 0.112, adapt: 0.3, colour: 1.35, tall: [3.12, 4.73] },
   { id: "morning", clock: 8.75, level: 0.84, adapt: 0.38, colour: 1.3, tall: [3.5, 4.5] },
   { id: "noon", clock: 13.75, level: 1.02, adapt: 0.4, colour: 1.3, tall: [1.13, 4.33] },
   { id: "afternoon", clock: 14.75, level: 0.86, adapt: 0.34, colour: 1.3, tall: [1.13, 4.45] },
