@@ -24,6 +24,8 @@ const LIMBS: [string, string, number][] = [
   ["hip", "shoulder", 49],
   ["shoulder", "elbow", 31.6],
   ["elbow", "wrist", 24.8],
+  ["leftShoulder", "leftElbow", 31.6],
+  ["leftElbow", "leftWrist", 24.8],
 ];
 
 test("every drawing is the same body", () => {
@@ -43,13 +45,36 @@ test("the hands come up to the shoulders and the ears", () => {
   between(tips[1], 155.6, 161.6, "fingertips");
 });
 
-test("the right hand lies over the left", () => {
+// Whether a point is inside an outline, by the sides that a line from it crosses.
+const inside = ([x, y]: Point, outline: Line) =>
+  outline.filter(([ax, ay], i) => {
+    const [bx, by] = outline[(i + 1) % outline.length];
+    return ay > y !== by > y && x < ax + ((bx - ax) * (y - ay)) / (by - ay);
+  }).length % 2 === 1;
+
+test("the right hand lies over the left hand and wrist, with four fingers to see", () => {
   assert.match(says(3), /right hand over your left hand/);
-  const { parts, joints } = FIGURES["hands-folded"];
-  // He faces right, so the right arm is the near one and is drawn last.
-  const reach = parts.slice(-3).map((part) => Math.max(...part.lines.flat().map(([x]) => x)));
-  assert.ok(reach[1] > reach[0], "the right hand is further out than the left one under it");
-  assert.ok(joints.tips[0] > joints.wrist[0] && joints.wrist[0] > joints.elbow[0]);
+  const { parts, joints, sides } = FIGURES["hands-folded"];
+  const { wrist, leftWrist, leftTips } = joints;
+  // He faces the reader, so his right is on the left of the picture.
+  assert.ok(joints.shoulder[0] < 0 && joints.elbow[0] < 0 && joints.leftShoulder[0] > 0 && joints.leftElbow[0] > 0);
+  assert.ok(sides && sides.right[0] < 0 && sides.left[0] > 0, "each word stands on its own side");
+
+  // From the back to the front: the left hand, its sleeve, the right hand, its sleeve.
+  const [leftHand, , rightHand, rightSleeve] = parts.slice(-4);
+  const middle: Point = [(leftWrist[0] + leftTips[0]) / 2, (leftWrist[1] + leftTips[1]) / 2];
+  for (const point of [leftWrist, middle]) {
+    assert.ok(inside(point, leftHand.fill!), `${point} is in the left hand`);
+    assert.ok(inside(point, rightHand.fill!), `${point} is under the right one`);
+  }
+  const [thumb, ...fingers] = rightHand.lines.map((line) => line.reduce((tip, point) => (point[0] > tip[0] ? point : tip)));
+  assert.equal(fingers.length, 4);
+  fingers.forEach((tip, i) => {
+    assert.ok(tip[1] < [thumb, ...fingers][i][1], "one finger under the other");
+    between(tip[0] - leftWrist[0], -1, 4, "fingertip past the left wrist");
+  });
+  const low = rightSleeve.fill!.filter(([, y]) => y < 120);
+  assert.ok(low.length > 4 && low.every(([x]) => x < wrist[0]), "the sleeve stops before the hand");
 });
 
 test("in the bow the back is level with the head and the hands are on the knees", () => {
