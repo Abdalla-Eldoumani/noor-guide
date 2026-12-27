@@ -24,7 +24,7 @@ export function Books({ sources }: { sources: WorkSource[] }) {
             return (
               <span key={url}>
                 {comma}
-                <a href={url} hrefLang="ar" aria-label={`${name}${comma}${place}`}>
+                <a href={url} hrefLang="ar" aria-label={`${name}${comma}${place}`} className="whitespace-nowrap">
                   {place}
                 </a>
               </span>
