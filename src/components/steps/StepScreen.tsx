@@ -54,7 +54,9 @@ export function StepScreen({
         {/* Where the lesson says when to say something, the rest is about the words. */}
         {step.when && step.instruction && <p>{step.instruction}</p>}
         <div className="fine text-soft">
-          {step.source && <Source reference={step.source} />}
+          {step.references.map((reference) => (
+            <Source key={reference} reference={reference} />
+          ))}
           <p>
             <Link href={`/learn/${lesson}#${step.id}`} className="inline-block py-2">
               {t("notes")}
