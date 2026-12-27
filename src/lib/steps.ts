@@ -35,6 +35,8 @@ export interface Step {
   note?: string;
   source?: string;
   sources?: WorkSource[];
+  // Where a reader can start another rakah, and the step that it starts at.
+  again?: string;
 }
 
 interface Said {
@@ -72,9 +74,10 @@ export function wuduSteps(locale: string): Step[] {
   }));
 }
 
-export function wuduDua(locale: string): StepWords[] {
+export function wuduDua(locale: string, title: string): Step[] {
   const { dua_after_wudu: dua } = getWuduData();
-  return dua.verified ? said(dua, locale) : [];
+  if (!dua.verified) return [];
+  return [{ id: "dua", content: "dua", title, words: said(dua, locale), source: dua.source.reference }];
 }
 
 export function rakahSteps(locale: string): Step[] {
@@ -122,4 +125,12 @@ export function sittingSteps(locale: string): Step[] {
       source: section.source.reference,
       sources: section.sources,
     }));
+}
+
+// The lesson says that the intention, the opening takbir and the opening
+// supplication are for the first rakah only, so the next one starts after them.
+// It can start after the second prostration, or after the tashahhud.
+export function prayerSteps(locale: string): Step[] {
+  const again: Record<string, string> = { "salah-step-11": FATIHA.step, tashahhud: FATIHA.step };
+  return [...rakahSteps(locale), ...sittingSteps(locale)].map((step) => ({ ...step, again: again[step.content] }));
 }
