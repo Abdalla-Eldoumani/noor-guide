@@ -2,7 +2,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getPrayerPracticeData, getModuleById, getModuleNav } from "@/lib/content";
 import { pickLocalized } from "@/lib/content-i18n";
 import { moduleMetadata } from "@/lib/module-metadata";
-import { PageWrapper } from "@/components/layout/PageWrapper";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { lessonJsonLd } from "@/components/seo/lessonJsonLd";
 import { SectionedLesson } from "@/components/learn/SectionedLesson";
@@ -21,7 +20,7 @@ export default async function PrayerPracticePage({ params }: Params) {
   const moduleData = getModuleById("prayer-practice");
 
   return (
-    <PageWrapper>
+    <>
       <JsonLd
         data={lessonJsonLd({
           id: "prayer-practice",
@@ -32,6 +31,6 @@ export default async function PrayerPracticePage({ params }: Params) {
         })}
       />
       <SectionedLesson data={getPrayerPracticeData()} nav={getModuleNav("prayer-practice", locale)} />
-    </PageWrapper>
+    </>
   );
 }
