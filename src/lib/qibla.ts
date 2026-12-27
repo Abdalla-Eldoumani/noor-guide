@@ -24,3 +24,8 @@ export function getQiblaDirection(lat: number, lng: number): number {
 
   return (toDegrees(bearing) + 360) % 360;
 }
+
+const POINTS = ["n", "ne", "e", "se", "s", "sw", "w", "nw"] as const;
+
+// The nearest of the eight directions people have words for.
+export const compassPoint = (bearing: number) => POINTS[Math.round((((bearing % 360) + 360) % 360) / 45) % 8];
