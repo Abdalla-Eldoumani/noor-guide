@@ -762,6 +762,9 @@
       "description_ar": "طهارة البدن والثوب والمكان من النجاسة.",
       "description_fr": "Le corps, les vêtements et le lieu de prière exempts d'impureté.",
       "source": "Quran 74:4",
+      "note": "The Malikis have two views here: it is required of someone who remembers the impurity and can remove it, or it is a sunnah. If you only notice it after the prayer, the schools differ on whether you pray again. Salih al-Fawzan holds that the prayer is valid.",
+      "note_ar": "وللمالكية فيها قولان: أنها واجبة على من ذكر النجاسة وقدر على إزالتها، أو أنها سنة. واختلفت المذاهب في إعادة الصلاة إذا لم تنتبه للنجاسة إلا بعدها، ورجّح صالح الفوزان أنها صحيحة.",
+      "note_fr": "Les malikites ont ici deux avis\u00a0: c'est un devoir pour celui qui se souvient de l'impureté et peut l'enlever, ou c'est une sunna. Si tu ne la remarques qu'après la prière, les écoles divergent sur la nécessité de la refaire. Sâlih al-Fawzân estime que la prière est valable.",
       "sources": [
         {
           "scholar": "Salih al-Fawzan",
@@ -770,10 +773,28 @@
           "url": "https://shamela.ws/book/11811/103"
         },
         {
+          "scholar": "Salih al-Fawzan",
+          "work": "al-Mulakhkhas al-Fiqhi",
+          "ref": "1/112",
+          "url": "https://shamela.ws/book/11811/104"
+        },
+        {
+          "scholar": "Khalil ibn Ishaq",
+          "work": "Mukhtasar Khalil",
+          "ref": "17",
+          "url": "https://shamela.ws/book/11355/7"
+        },
+        {
           "scholar": "Kuwaiti Ministry of Awqaf",
           "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
-          "ref": "27/59",
-          "url": "https://shamela.ws/book/11430/16723"
+          "ref": "19/12",
+          "url": "https://shamela.ws/book/11430/11323"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "40/273",
+          "url": "https://shamela.ws/book/11430/26402"
         }
       ],
       "verified": true,
@@ -915,12 +936,27 @@
       "description_ar": "تكبيرة الإحرام.",
       "description_fr": "Le takbîr d'ouverture, dire Allâhou akbar.",
       "source": "Sahih Bukhari 6251",
+      "note": "The Hanafis count it a condition and not a pillar. Either way the prayer does not begin without it.",
+      "note_ar": "ويعدّها الحنفية شرطًا لا ركنًا، ولا تنعقد الصلاة بدونها على القولين.",
+      "note_fr": "Les hanafites le comptent comme une condition et non comme un pilier. Dans les deux cas, la prière ne commence pas sans lui.",
       "sources": [
         {
           "scholar": "Salih al-Fawzan",
           "work": "al-Mulakhkhas al-Fiqhi",
           "ref": "1/127",
           "url": "https://shamela.ws/book/11811/119"
+        },
+        {
+          "scholar": "al-Marghinani",
+          "work": "al-Hidaya",
+          "ref": "1/48",
+          "url": "https://shamela.ws/book/11820/59"
+        },
+        {
+          "scholar": "Kuwaiti Ministry of Awqaf",
+          "work": "al-Mawsu'a al-Fiqhiyya al-Kuwaitiyya",
+          "ref": "27/75",
+          "url": "https://shamela.ws/book/11430/16756"
         }
       ],
       "verified": true,
