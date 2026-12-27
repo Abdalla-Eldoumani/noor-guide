@@ -534,6 +534,13 @@
   .first {
     --headline: clamp(1.8125rem, 1.35rem + 1.95vw, 3.25rem);
   }
+  /* On the narrowest phones the words take more lines, so the wall grows to keep
+     them under the light. */
+  @media (max-width: 22rem) {
+    .first {
+      min-height: max(100svh, 50rem);
+    }
+  }
   .first:lang(ar) {
     --headline: clamp(2.125rem, 1.6rem + 2.3vw, 3.75rem);
   }
