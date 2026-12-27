@@ -35,7 +35,7 @@
     "minutes": "{minutes} min",
     "statusDone": "Terminée",
     "statusCurrent": "En cours",
-    "finished": "{done, plural, one {Tu as terminé 1 partie sur {total}.} other {Tu as terminé {done} parties sur {total}.}}",
+    "finished": "Tu as terminé {done} des {total} parties.",
     "allFinished": "Tu as terminé toutes les parties.",
     "noneFinished": "Tu n'as pas encore terminé de partie. Chacune s'éclaire ici quand tu la termines."
   },
