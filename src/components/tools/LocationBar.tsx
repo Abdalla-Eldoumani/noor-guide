@@ -24,9 +24,9 @@ export function LocationPrivacy() {
     <p className="fine max-w-[41rem] text-soft">
       {t.rich("privacy", {
         host: (chunks) => (
-          <bdi dir="ltr" lang="en">
+          <span dir="ltr" lang="en">
             {chunks}
-          </bdi>
+          </span>
         ),
       })}
     </p>
