@@ -115,7 +115,8 @@ def add_opening_quotes(font):
 
 for style, weight in (("Regular", 580), ("SemiBold", 700), ("Italic", 580)):
     naskh = instantiateVariableFont(TTFont(originals / "NotoNaskhArabic[wght].ttf"), {"wght": weight})
-    font = TTFont(originals / f"ProzaLibre-{style}.ttf")
+    # Without the hour it was built, the same originals always give the same files.
+    font = TTFont(originals / f"ProzaLibre-{style}.ttf", recalcTimestamp=False)
     add_dotted(font, style == "Italic")
     add_blessing(font, naskh)
     add_opening_quotes(font)
