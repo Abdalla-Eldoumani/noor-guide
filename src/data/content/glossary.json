@@ -6,9 +6,9 @@
       "term_en": "Allah",
       "term_ar": "الله",
       "term_fr": "Allah",
-      "definition": "The Arabic word for God. The one and only Creator and Sustainer of all existence.",
-      "definition_ar": "هو الاسم العَلَم لله تعالى، الإله الواحد، خالق كل شيء وقيّومه.",
-      "definition_fr": "Le mot arabe désignant Dieu. Le Créateur unique, Celui qui maintient toute existence.",
+      "definition": "The name of God in Arabic. The one Creator, who keeps everything in existence and who alone is worshipped.",
+      "definition_ar": "اسم الرب سبحانه وتعالى، الإله الواحد، خالق كل شيء ومدبّره، المستحق وحده للعبادة.",
+      "definition_fr": "Le nom de Dieu en arabe. Le Créateur unique, qui maintient toute chose et qui seul est adoré.",
       "verified": true
     },
     {
@@ -16,19 +16,19 @@
       "term_en": "Quran",
       "term_ar": "القرآن",
       "term_fr": "Coran",
-      "definition": "The holy book of Islam, the literal word of Allah revealed to Prophet Muhammad ﷺ through Angel Jibril over 23 years.",
-      "definition_ar": "كتاب الإسلام المقدس، كلام الله المنزَّل على النبي محمد ﷺ بواسطة جبريل عليه السلام على مدى ثلاث وعشرين سنة.",
-      "definition_fr": "Le livre saint de l'islam, la parole même d'Allah révélée au Prophète Mouhammad ﷺ par l'ange Jibrîl sur vingt-trois ans.",
+      "definition": "The holy book of Islam, the literal word of Allah, revealed to the Prophet Muhammad ﷺ through the angel Jibril over 23 years.",
+      "definition_ar": "كتاب الله المنزَّل على النبي محمد ﷺ بواسطة جبريل عليه السلام في ثلاث وعشرين سنة، وهو كلام الله تعالى.",
+      "definition_fr": "Le livre saint de l'islam, la parole même d'Allah, révélée au Prophète Mouhammad ﷺ par l'ange Jibrîl sur vingt-trois ans.",
       "verified": true
     },
     {
       "id": "hadith",
       "term_en": "Hadith",
       "term_ar": "الحديث",
-      "term_fr": "Hadîth",
-      "definition": "A recorded saying, action, or approval of the Prophet Muhammad ﷺ. Collections graded as 'sahih' (authentic) are the most reliable.",
-      "definition_ar": "ما رُوي عن النبي محمد ﷺ من قول أو فعل أو تقرير. وأوثق ما رُوي ما حُكم عليه بالصحة.",
-      "definition_fr": "Une parole, un acte ou une approbation rapportés du Prophète Mouhammad ﷺ. Les recueils classés « sahîh » (authentiques) sont les plus fiables.",
+      "term_fr": "Hadith",
+      "definition": "A report of something the Prophet Muhammad ﷺ said, did or approved of. Hadith scholars grade each report, and the most reliable are called 'sahih' (authentic).",
+      "definition_ar": "ما رُوي عن النبي محمد ﷺ من قول أو فعل أو تقرير. ويحكم علماء الحديث على كل رواية، وأوثقها الصحيح.",
+      "definition_fr": "Récit d'une parole, d'un acte ou d'une approbation du Prophète Mouhammad ﷺ. Les savants du hadith évaluent chaque récit\u00a0; les plus fiables sont dits «\u00a0sahîh\u00a0» (authentiques).",
       "verified": true
     },
     {
@@ -36,9 +36,9 @@
       "term_en": "Sunnah",
       "term_ar": "السنة",
       "term_fr": "Sunna",
-      "definition": "The way of the Prophet Muhammad ﷺ: his practices, habits, and teachings that Muslims strive to follow.",
-      "definition_ar": "هدي النبي محمد ﷺ في أقواله وأفعاله وأحواله، وهي الطريق الذي يسعى المسلمون لاتباعه.",
-      "definition_fr": "La voie du Prophète Mouhammad ﷺ : ses pratiques, ses habitudes et ses enseignements, que les musulmans s'efforcent de suivre.",
+      "definition": "The way of the Prophet Muhammad ﷺ: what he taught, did and approved of. In rulings the word also means an act that is recommended and not obligatory.",
+      "definition_ar": "طريقة النبي محمد ﷺ في أقواله وأفعاله وتقريراته. وتُطلق في الأحكام أيضًا على العمل المستحب غير الواجب.",
+      "definition_fr": "La voie du Prophète Mouhammad ﷺ\u00a0: ce qu'il a enseigné, fait et approuvé. Dans les règles, le mot désigne aussi un acte recommandé et non obligatoire.",
       "verified": true
     },
     {
@@ -46,19 +46,19 @@
       "term_en": "Salah",
       "term_ar": "الصلاة",
       "term_fr": "Salât",
-      "definition": "The five daily obligatory prayers. Also called salat or namaz in some cultures.",
-      "definition_ar": "الصلوات الخمس المفروضة في اليوم. وتُسمى أيضًا (نماز) في بعض الثقافات.",
-      "definition_fr": "Les cinq prières quotidiennes obligatoires. On dit aussi salat ou namaz selon les cultures.",
+      "definition": "Prayer, above all the five obligatory prayers of each day. In some languages it is called namaz.",
+      "definition_ar": "العبادة ذات القيام والركوع والسجود، وأعظمها الصلوات الخمس المفروضة كل يوم. وتسمى «نماز» في بعض اللغات.",
+      "definition_fr": "La prière, et avant tout les cinq prières obligatoires de chaque jour. Dans certaines langues, on l'appelle namaz.",
       "verified": true
     },
     {
       "id": "wudu",
       "term_en": "Wudu",
       "term_ar": "الوضوء",
-      "term_fr": "Wudû'",
-      "definition": "Ablution: the ritual washing performed before prayer to achieve a state of purity.",
-      "definition_ar": "غسل أعضاء مخصوصة قبل الصلاة للتطهر، وهو شرط لصحة الصلاة.",
-      "definition_fr": "Les ablutions : le lavage rituel accompli avant la prière pour se mettre en état de pureté.",
+      "term_fr": "Woudoû'",
+      "definition": "Ablution: washing and wiping certain parts of the body to be in a state of purity for prayer.",
+      "definition_ar": "غسل أعضاء مخصوصة ومسح الرأس تطهرًا، وهو شرط لصحة الصلاة.",
+      "definition_fr": "Les ablutions\u00a0: laver et essuyer certaines parties du corps pour être en état de pureté avant la prière.",
       "verified": true
     },
     {
@@ -66,9 +66,9 @@
       "term_en": "Rakah",
       "term_ar": "ركعة",
       "term_fr": "Rak'a",
-      "definition": "A single unit or cycle of prayer. Each prayer consists of 2, 3, or 4 rakaat.",
-      "definition_ar": "وحدة من وحدات الصلاة، تشتمل على القيام والركوع والسجود. وكل صلاة من اثنتين أو ثلاث أو أربع ركعات.",
-      "definition_fr": "Une unité ou un cycle de prière. Chaque prière comporte 2, 3 ou 4 rak'ât.",
+      "definition": "One unit of prayer: standing, bowing and two prostrations. Each obligatory prayer has 2, 3 or 4 rakaat.",
+      "definition_ar": "وحدة من وحدات الصلاة، فيها قيام وركوع وسجدتان. وكل صلاة مفروضة ركعتان أو ثلاث أو أربع.",
+      "definition_fr": "Une unité de prière\u00a0: la station debout, l'inclinaison et deux prosternations. Chaque prière obligatoire compte 2, 3 ou 4 rak'ât.",
       "verified": true
     },
     {
@@ -76,9 +76,9 @@
       "term_en": "Dua",
       "term_ar": "الدعاء",
       "term_fr": "Dou'â'",
-      "definition": "Personal supplication or prayer to Allah. Can be made at any time, in any language.",
-      "definition_ar": "مناجاة العبد لربه ودعاؤه إياه. يجوز في أي وقت وبأي لغة.",
-      "definition_fr": "Invocation personnelle adressée à Allah. Elle peut être faite à tout moment et dans n'importe quelle langue.",
+      "definition": "Asking Allah for something. It can be done at any time, in any language and in your own words.",
+      "definition_ar": "سؤال العبد ربه. ويجوز في أي وقت وبأي لغة وبالألفاظ التي يختارها.",
+      "definition_fr": "Demander quelque chose à Allah. Cela peut se faire à tout moment, dans n'importe quelle langue et avec ses propres mots.",
       "verified": true
     },
     {
@@ -86,9 +86,9 @@
       "term_en": "Iman",
       "term_ar": "الإيمان",
       "term_fr": "Îmân",
-      "definition": "Faith or belief. Specifically, belief in the six articles of faith.",
-      "definition_ar": "التصديق والاعتقاد، وعلى وجه التحديد الإيمان بأركانه الستة.",
-      "definition_fr": "La foi ou la croyance. Plus précisément, la croyance aux six piliers de la foi.",
+      "definition": "Faith: belief in the heart, words on the tongue and deeds of the body. It rests on six beliefs, called the pillars of iman.",
+      "definition_ar": "اعتقاد بالقلب وقول باللسان وعمل بالجوارح. ويقوم على ستة أركان تسمى أركان الإيمان.",
+      "definition_fr": "La foi\u00a0: une conviction du cœur, des paroles de la langue et des actes du corps. Elle repose sur six croyances, appelées les piliers de l'îmân.",
       "verified": true
     },
     {
@@ -96,9 +96,9 @@
       "term_en": "Tawhid",
       "term_ar": "التوحيد",
       "term_fr": "Tawhîd",
-      "definition": "The Oneness of Allah, the most fundamental concept in Islam. Allah is One, with no partners.",
-      "definition_ar": "إفراد الله بالوحدانية في ربوبيته وألوهيته وأسمائه وصفاته. أهم المعاني في الإسلام: الله واحد لا شريك له.",
-      "definition_fr": "L'unicité d'Allah, la notion la plus fondamentale de l'islam. Allah est Un, sans associé.",
+      "definition": "Holding that Allah is one: one in His lordship, alone in deserving worship, and unlike anything in His names and attributes. It is the foundation of Islam.",
+      "definition_ar": "إفراد الله تعالى بالربوبية والألوهية والأسماء والصفات. وهو أصل الإسلام.",
+      "definition_fr": "Reconnaître qu'Allah est Un\u00a0: unique dans Sa seigneurie, seul à mériter l'adoration, et sans pareil dans Ses noms et Ses attributs. C'est le fondement de l'islam.",
       "verified": true
     },
     {
@@ -106,9 +106,9 @@
       "term_en": "Shahada",
       "term_ar": "الشهادة",
       "term_fr": "Chahâda",
-      "definition": "The declaration of faith: 'There is no god but Allah, and Muhammad is the Messenger of Allah.'",
-      "definition_ar": "الإقرار والشهادة بأن لا إله إلا الله وأن محمدًا رسول الله.",
-      "definition_fr": "L'attestation de foi : « Il n'y a de divinité qu'Allah, et Mouhammad est le Messager d'Allah. »",
+      "definition": "The declaration of faith by which a person enters Islam: 'There is no god but Allah, and Muhammad is the Messenger of Allah.'",
+      "definition_ar": "شهادة أن لا إله إلا الله وأن محمدًا رسول الله، وبها يدخل المرء في الإسلام.",
+      "definition_fr": "L'attestation de foi par laquelle on entre en islam\u00a0: «\u00a0Il n'y a de divinité qu'Allah, et Mouhammad est le Messager d'Allah.\u00a0»",
       "verified": true
     },
     {
@@ -116,7 +116,7 @@
       "term_en": "Qibla",
       "term_ar": "القبلة",
       "term_fr": "Qibla",
-      "definition": "The direction of the Kaaba in Makkah, which Muslims face during prayer.",
+      "definition": "The direction of the Kaaba in Makkah, which Muslims face in prayer.",
       "definition_ar": "جهة الكعبة في مكة المكرمة، يستقبلها المسلمون في صلاتهم.",
       "definition_fr": "La direction de la Ka'ba à La Mecque, vers laquelle les musulmans se tournent pour prier.",
       "verified": true
@@ -126,9 +126,9 @@
       "term_en": "Kaaba",
       "term_ar": "الكعبة",
       "term_fr": "Ka'ba",
-      "definition": "The sacred cubic structure in Makkah. It was originally built by Prophet Ibrahim (Abraham) and his son Ismail.",
-      "definition_ar": "البيت المكعّب المقدس في مكة المكرمة. بناه إبراهيم عليه السلام وابنه إسماعيل عليه السلام.",
-      "definition_fr": "L'édifice cubique sacré situé à La Mecque. Il fut édifié à l'origine par le prophète Ibrâhîm (Abraham) et son fils Ismâ'îl.",
+      "definition": "The House of Allah in Makkah, built in the shape of a cube, which Muslims face in prayer. The Prophet Ibrahim (Abraham) and his son Ismail raised its foundations (Quran 2:127).",
+      "definition_ar": "بيت الله الحرام في مكة المكرمة، وهو قبلة المسلمين. رفع قواعده إبراهيم وابنه إسماعيل عليهما السلام (البقرة: 127).",
+      "definition_fr": "La Maison d'Allah à La Mecque, en forme de cube, vers laquelle les musulmans se tournent pour prier. Le prophète Ibrâhîm (Abraham) et son fils Ismâ'îl en ont élevé les fondations (Coran 2:127).",
       "verified": true
     },
     {
@@ -136,9 +136,9 @@
       "term_en": "Masjid",
       "term_ar": "المسجد",
       "term_fr": "Masjid",
-      "definition": "A mosque: the place of worship for Muslims. Literally means 'place of prostration'.",
-      "definition_ar": "مكان عبادة المسلمين. ومعناه في اللغة: موضع السجود.",
-      "definition_fr": "Une mosquée, le lieu de prière des musulmans. Le mot signifie littéralement « lieu de prosternation ».",
+      "definition": "A mosque, the place where Muslims pray. The word means 'place of prostration'.",
+      "definition_ar": "المكان الذي يصلي فيه المسلمون. ومعناه في اللغة: موضع السجود.",
+      "definition_fr": "Une mosquée, le lieu où les musulmans prient. Le mot signifie «\u00a0lieu de prosternation\u00a0».",
       "verified": true
     },
     {
@@ -146,7 +146,7 @@
       "term_en": "Ummah",
       "term_ar": "الأمة",
       "term_fr": "Oumma",
-      "definition": "The global community of Muslims, regardless of nationality, ethnicity, or language.",
+      "definition": "The worldwide community of Muslims, whatever their nationality, ethnicity or language.",
       "definition_ar": "جماعة المسلمين في العالم كله، على اختلاف أوطانهم وأعراقهم ولغاتهم.",
       "definition_fr": "La communauté mondiale des musulmans, sans distinction de nationalité, d'origine ou de langue.",
       "verified": true
@@ -156,9 +156,9 @@
       "term_en": "Haram",
       "term_ar": "حرام",
       "term_fr": "Harâm",
-      "definition": "Forbidden or prohibited in Islam (e.g., consuming alcohol, pork, lying).",
-      "definition_ar": "ما حرّمه الله ورسوله ﷺ، كشرب الخمر وأكل لحم الخنزير والكذب ونحوها.",
-      "definition_fr": "Interdit en islam (par exemple consommer de l'alcool ou du porc, ou mentir).",
+      "definition": "Forbidden in Islam, such as drinking alcohol, eating pork or lying.",
+      "definition_ar": "ما حرّمه الله ورسوله ﷺ، كشرب الخمر وأكل لحم الخنزير والكذب.",
+      "definition_fr": "Interdit en islam, comme boire de l'alcool, manger du porc ou mentir.",
       "verified": true
     },
     {
@@ -166,9 +166,9 @@
       "term_en": "Halal",
       "term_ar": "حلال",
       "term_fr": "Halâl",
-      "definition": "Permissible or lawful in Islam.",
+      "definition": "Permitted in Islam.",
       "definition_ar": "ما أباحه الله ورسوله ﷺ من الأفعال والأطعمة وغيرها.",
-      "definition_fr": "Permis et licite en islam.",
+      "definition_fr": "Permis en islam.",
       "verified": true
     },
     {
@@ -176,9 +176,9 @@
       "term_en": "Jannah",
       "term_ar": "الجنة",
       "term_fr": "Janna",
-      "definition": "Paradise: the eternal reward for righteous believers in the Hereafter.",
-      "definition_ar": "دار الخلود في الآخرة، يجازي الله بها المؤمنين الصالحين.",
-      "definition_fr": "Le Paradis, la récompense éternelle des croyants pieux dans l'au-delà.",
+      "definition": "Paradise, the lasting home of the believers in the life to come.",
+      "definition_ar": "دار النعيم الدائم في الآخرة، أعدّها الله للمؤمنين.",
+      "definition_fr": "Le Paradis, la demeure éternelle des croyants dans l'au-delà.",
       "verified": true
     },
     {
@@ -186,9 +186,9 @@
       "term_en": "Taqwa",
       "term_ar": "التقوى",
       "term_fr": "Taqwâ",
-      "definition": "God-consciousness or piety. Being aware of Allah in all your actions.",
-      "definition_ar": "خشية الله ومراقبته في جميع الأقوال والأفعال، وامتثال أمره واجتناب نهيه.",
-      "definition_fr": "La piété, la conscience d'Allah. Être attentif à Allah dans chacun de ses actes.",
+      "definition": "Being mindful of Allah: doing what He commands and keeping away from what He forbids.",
+      "definition_ar": "مراقبة الله وخشيته، بامتثال أمره واجتناب نهيه.",
+      "definition_fr": "La piété\u00a0: être conscient d'Allah, faire ce qu'Il ordonne et s'écarter de ce qu'Il interdit.",
       "verified": true
     },
     {
@@ -196,9 +196,9 @@
       "term_en": "Dhikr",
       "term_ar": "الذكر",
       "term_fr": "Dhikr",
-      "definition": "Remembrance of Allah through repeating His names, phrases of praise, or Quran recitation.",
-      "definition_ar": "ذكر الله بترديد أسمائه الحسنى وكلمات التسبيح والحمد، أو تلاوة القرآن.",
-      "definition_fr": "Le rappel d'Allah, par la répétition de Ses noms, de formules de louange ou par la récitation du Coran.",
+      "definition": "Remembering Allah by praising Him, repeating words such as subhanallah and alhamdulillah, or reciting the Qur'an.",
+      "definition_ar": "ذكر الله بالتسبيح والتحميد والتهليل والتكبير ونحوها، ومنه تلاوة القرآن.",
+      "definition_fr": "Le rappel d'Allah\u00a0: Le louer, répéter des paroles comme soubhânallâh et al-hamdou lillâh, ou réciter le Coran.",
       "verified": true
     },
     {
@@ -206,9 +206,9 @@
       "term_en": "Sawm",
       "term_ar": "الصوم",
       "term_fr": "Sawm",
-      "definition": "Fasting: abstaining from food, drink, and intimate relations from dawn to sunset.",
-      "definition_ar": "الإمساك عن الطعام والشراب والمعاشرة الزوجية من طلوع الفجر إلى غروب الشمس.",
-      "definition_fr": "Le jeûne : s'abstenir de nourriture, de boisson et de rapports intimes de l'aube au coucher du soleil.",
+      "definition": "Fasting for Allah: no food, drink or intimate relations from dawn to sunset. It is obligatory in Ramadan.",
+      "definition_ar": "الإمساك عن الطعام والشراب والجماع من طلوع الفجر إلى غروب الشمس تعبدًا لله. وهو فرض في رمضان.",
+      "definition_fr": "Le jeûne pour Allah\u00a0: ni nourriture, ni boisson, ni rapports intimes de l'aube au coucher du soleil. Il est obligatoire pendant le Ramadan.",
       "verified": true
     },
     {
@@ -216,9 +216,9 @@
       "term_en": "Zakat",
       "term_ar": "الزكاة",
       "term_fr": "Zakât",
-      "definition": "Obligatory annual charity of 2.5% on qualifying wealth, given to those in need.",
-      "definition_ar": "صدقة سنوية واجبة، مقدارها 2.5٪ من المال الذي بلغ النصاب، تُصرف للمستحقين.",
-      "definition_fr": "Aumône annuelle obligatoire de 2,5 % sur les biens imposables, versée à ceux qui sont dans le besoin.",
+      "definition": "An obligatory charity paid each lunar year on wealth that reaches a set minimum, the nisab. It is 2.5% on money and trade goods, and goes to the groups named in Quran 9:60.",
+      "definition_ar": "صدقة واجبة كل سنة قمرية في المال إذا بلغ حدًّا معلومًا هو النصاب. ومقدارها 2.5٪ في النقود وعروض التجارة، وتُصرف للأصناف المذكورة في سورة التوبة (الآية 60).",
+      "definition_fr": "Aumône obligatoire versée chaque année lunaire sur les biens qui atteignent un seuil, le nisâb. Elle est de 2,5\u00a0% sur l'argent et les marchandises, et revient aux catégories citées dans le Coran 9:60.",
       "verified": true
     },
     {
@@ -226,9 +226,9 @@
       "term_en": "Hajj",
       "term_ar": "الحج",
       "term_fr": "Hajj",
-      "definition": "The annual pilgrimage to Makkah, obligatory once in a lifetime for those who are able.",
-      "definition_ar": "الحج إلى مكة المكرمة في أوقات مخصوصة من العام. وهو واجب على كل مسلم قادر مرة واحدة في عمره.",
-      "definition_fr": "Le pèlerinage annuel à La Mecque, obligatoire une fois dans la vie pour qui en a la capacité.",
+      "definition": "The pilgrimage to Makkah in the month of Dhul Hijjah, obligatory once in a lifetime for those who are able.",
+      "definition_ar": "قصد مكة المكرمة لأداء المناسك في أيام مخصوصة من ذي الحجة. وهو واجب مرة في العمر على المسلم المستطيع.",
+      "definition_fr": "Le pèlerinage à La Mecque pendant le mois de Dhoul Hijja, obligatoire une fois dans la vie pour qui en a la capacité.",
       "verified": true
     }
   ]
