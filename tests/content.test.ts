@@ -87,3 +87,22 @@ test("'Say Ameen' comes straight after al-Fatiha and before any note", () => {
   const [words, after, note] = ["step.words.map", "step.after &&", "step.note &&"].map((part) => step.indexOf(part));
   assert.ok(words > 0 && words < after && after < note);
 });
+
+test("where a rakah ends the prayer says how to get up, and which hadith it's from", () => {
+  const { steps_of_one_rakah: steps, tashahhud } = read("src/data/content/salah-steps.json");
+  const takbirs = (text: string) => text.match(/Allahu Akbar|الله أكبر|Allâhou akbar/g)?.length;
+  for (const step of [steps.at(-1), tashahhud]) {
+    for (const locale of ["", "_ar", "_fr"]) assert.equal(takbirs(step[`before_next_rakah${locale}`]), 1, step.title_en);
+    assert.equal(step.takbir_source.reference, "Sahih Bukhari 789");
+  }
+  // On a phone the words of the step fill the screen, so its keys say it as well.
+  for (const locale of ["en", "ar", "fr"]) {
+    const { standUp, sitUp } = read(`messages/${locale}.json`).steps;
+    assert.deepEqual([standUp, sitUp].map(takbirs), [1, 1], locale);
+  }
+  // On the lesson's page and on the step's own screen.
+  for (const file of ["learn/StepBody", "steps/StepScreen"]) {
+    const drawn = readFileSync(path.join(ROOT, `src/components/${file}.tsx`), "utf8");
+    for (const part of ["step.after &&", "step.references.map"]) assert.ok(drawn.includes(part), `${file}: ${part}`);
+  }
+});
