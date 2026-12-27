@@ -612,15 +612,45 @@
   }
 }
 
+/* On paper: the words in black, no wall, every address a reader would click
+   still named as a source. */
 @media print {
-  body {
-    padding: 0;
+  :root {
+    --ground: #fff !important;
+    --ink: #000 !important;
+    --soft: #333 !important;
+    --line: #999 !important;
+    --wall: 0px !important;
+    --size-body: 11.5pt !important;
+    --size-small: 10pt !important;
+    --size-fine: 8.5pt !important;
+    --size-arabic: 18pt !important;
+    --size-quran: 20pt !important;
   }
-  header,
+  .site-head,
+  .site-foot,
   nav,
   button,
   picture,
   .button {
     display: none !important;
+  }
+  .frame {
+    width: 100%;
+  }
+  .step-body:has(> .figure) {
+    grid-template-columns: 7.5rem 1fr;
+  }
+  .step-body > .figure {
+    position: static;
+  }
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  blockquote,
+  .figure,
+  tr {
+    break-inside: avoid;
   }
 }
