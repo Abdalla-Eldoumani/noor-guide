@@ -50,7 +50,7 @@ export const HOURS = [
   { id: "afternoon", clock: 14.75, level: 0.86, adapt: 0.34, colour: 1.3, tall: [1.13, 4.45] },
   { id: "late", clock: 16.4, level: 0.52, adapt: 0.16, colour: 1.4, tall: [1.24, 4.64] },
   { id: "last-light", clock: 17.1, level: 0.11, adapt: 0.28, colour: 1.35, tall: [1.53, 4.74] },
-  { id: "dusk", clock: 17.75, level: 0.095, adapt: 0.4, colour: 1.15, tall: [1.2, 4.8] },
+  { id: "dusk", clock: 17.75, level: 0.095, adapt: 0.4, colour: 1.15, tall: [1.2, 4.7] },
   { id: "night", moon: 20, open: 3, town: 9, white: [1, 0.475, 0.157], level: 0.0255, adapt: 1, colour: 0.75, tall: [3.47, 4.5] },
   { id: "lamp-off", clock: 18.35, level: 0.012, adapt: 0.5, colour: 0.8, tall: [1.2, 4.8] },
 ];
