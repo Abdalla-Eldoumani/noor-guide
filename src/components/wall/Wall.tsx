@@ -9,8 +9,15 @@ const SIZES = {
   long: { widths: [1200], width: 1200, height: 2809 },
 } as const;
 
+// Goes up when a picture is made again under its old name, because browsers keep
+// them for a week.
+const TAKEN = 2;
+
+const fileOf = (hour: WallHour, frame: Frame, width: number, type: "avif" | "webp") =>
+  `/wall/${hour}-${frame}-${width}.${type}?${TAKEN}`;
+
 export const wallSet = (hour: WallHour, frame: Frame, type: "avif" | "webp") =>
-  SIZES[frame].widths.map((width) => `/wall/${hour}-${frame}-${width}.${type} ${width}w`).join(", ");
+  SIZES[frame].widths.map((width) => `${fileOf(hour, frame, width, type)} ${width}w`).join(", ");
 
 interface WallProps {
   hour: WallHour;
@@ -46,7 +53,7 @@ export function Wall({ hour, frame, sizes, uprightSizes, beside, alt = "", first
       <source type="image/avif" srcSet={wallSet(hour, frame, "avif")} sizes={sizes} />
       {/* next/image would encode these again and wipe the plaster off. */}
       <img
-        src={`/wall/${hour}-${frame}-${SIZES[frame].widths[0]}.webp`}
+        src={fileOf(hour, frame, SIZES[frame].widths[0], "webp")}
         srcSet={wallSet(hour, frame, "webp")}
         sizes={sizes}
         width={SIZES[frame].width}
