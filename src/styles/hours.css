@@ -43,10 +43,10 @@
 
 /* The last part is night for everybody. */
 :root:has([data-hour="night"]),
-:root[data-now="night"]:has([data-hour="now"]) { --ground: #2d231a; --ink: #f1e8dd; --soft: #cabba9; --line: #584a3d; }
+:root[data-now="night"]:has([data-hour="now"]) { --ground: #242a35; --ink: #e8ebf1; --soft: #bbc1cb; --line: #4a515f; }
 
 /* The page that isn't there: the same room with the lamp off. */
-:root:has([data-hour="lamp-off"]) { --ground: #1a2130; --ink: #e6e9f0; --soft: #b3bac8; --line: #3c4557; }
+:root:has([data-hour="lamp-off"]) { --ground: #181e29; --ink: #e3e6ed; --soft: #b3b9c5; --line: #3c4452; }
 
 /* Words that stand on the picture itself, dark by day and pale the rest of the
    time, whatever the device asks for. */
@@ -68,6 +68,6 @@
   --wall-late: #bbb1a3;
   --wall-last-light: #7e6a5d;
   --wall-dusk: #5c626e;
-  --wall-night: #5b4830;
-  --wall-lamp-off: #20293b;
+  --wall-night: #313946;
+  --wall-lamp-off: #181d26;
 }
