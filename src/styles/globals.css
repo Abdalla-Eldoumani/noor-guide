@@ -573,6 +573,13 @@
   .first {
     --headline: clamp(1.8125rem, 1.35rem + 1.95vw, 3.25rem);
   }
+  /* A browser's own bars leave a phone short, so the words go lower there to stay
+     clear of the light. */
+  @media (max-aspect-ratio: 1/1) {
+    .first {
+      padding-bottom: clamp(1.25rem, min(6vh, 20svh - 7rem), 4.5rem);
+    }
+  }
   /* On the narrowest phones the words take more lines, so the wall grows to keep
      them under the light. */
   @media (max-width: 22rem) {
