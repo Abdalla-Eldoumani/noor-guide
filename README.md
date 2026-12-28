@@ -10,7 +10,7 @@ There are nine parts, and each one builds on the one before. They go from belief
 
 Wudu and the prayer can also be gone through one step at a time, with the phone beside you. Each step fills the screen, the screen stays on, and a tap on the lower half goes on.
 
-The light on the walls is one day, from before dawn to a lamp at night, and each part has its hour. On the home page it's the hour outside where you are.
+The light on the walls is one day, from before dawn to moonlight, and each part has its hour. On the home page it's the hour outside where you are.
 
 You don't need an account. Your progress stays in your browser.
 
