@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
 import { HOURS } from "../src/lib/hours.ts";
@@ -32,6 +32,24 @@ test("every hour has its colours, by day and in the dark", () => {
   const once = ["night", "lamp-off"];
   assert.deepEqual(new Set(found("light")), new Set(HOURS.filter((hour) => !once.includes(hour))));
   assert.deepEqual(new Set(found("dark")), new Set([...HOURS, "lamp-off"]));
+});
+
+test("a part that's finished looks lit beside the room in the dark", () => {
+  const mean = (hour: string) => luminance(new RegExp(`--wall-${hour}: (#\\w{6});`).exec(css)![1]);
+  for (const hour of HOURS) {
+    assert.ok(mean(hour) > mean("lamp-off") * 3, `${hour}: ${(mean(hour) / mean("lamp-off")).toFixed(1)} times as bright`);
+  }
+});
+
+test("no picture of the wall is heavier than 43 kB", () => {
+  const folder = path.join(import.meta.dirname, "../public/wall");
+  const pictures = readdirSync(folder);
+  // Two sizes of the wide one, one upright and one long, in two formats. The dark room has no long one.
+  assert.equal(pictures.length, HOURS.length * 8 + 6);
+  for (const name of pictures) {
+    const { size } = statSync(path.join(folder, name));
+    assert.ok(size < 43 * 1024, `${name} is ${(size / 1024).toFixed(1)} kB`);
+  }
 });
 
 test("words can be read on every ground", () => {
