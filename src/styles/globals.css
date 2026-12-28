@@ -307,6 +307,12 @@
     object-fit: cover;
     object-position: 50% 14%;
   }
+  /* The moon's panes stand higher in their picture than the sun's. */
+  @media (max-width: 63.99rem) {
+    [data-hour="night"] .lesson-wall img {
+      object-position: 50% 7%;
+    }
+  }
   @media (min-width: 64rem) {
     .lesson-wall {
       position: fixed;
