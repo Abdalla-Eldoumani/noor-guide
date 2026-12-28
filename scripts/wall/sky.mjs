@@ -23,6 +23,11 @@ const OZONE_M2 = [
   5.019e-25, 3.74e-25, 2.662e-25, 1.852e-25, 1.209e-25, 7.455e-26,
 ];
 const OZONE_PEAK = (300 * 2.687e20) / 15_000;
+// The moon gives sunlight back a little redder: B-V is 0.90 on its sunlit side and
+// 0.64 for the sun (Thejll and others, 2014).
+export const MOONLIGHT = SUNLIGHT.map((e, b) => e * (1 + 0.002 * (NM[b] - 550)));
+// Street lamps, half of them sodium and half LED, in linear sRGB.
+const LAMPS = [1, 0.66, 0.38];
 
 const airScatter = NM.map((nm) => 1.24062e-6 * (nm / 1000) ** -4);
 const hazeExtinction = NM.map((nm) => (HAZE_AT_550 * (nm / 550) ** -1.1) / HAZE_HEIGHT);
@@ -52,6 +57,8 @@ export function toLinearRgb(spectrum) {
     k * (0.0557 * x - 0.204 * y + 1.057 * z),
   ];
 }
+
+export const luminance = ([r, g, b]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
 
 const air = (h) => Math.exp(-h / AIR_HEIGHT);
 const haze = (h) => Math.exp(-h / HAZE_HEIGHT);
@@ -217,14 +224,15 @@ function bounced(h, sunMu) {
 }
 
 // Everything the room needs for one height of the sun, in degrees: the light
-// straight from the sun, and the radiance of the sky in any direction.
-export function daylight(sunHeight) {
+// straight from the sun, and the radiance of the sky in any direction. Or of the
+// moon, which lights the air in the same way. `town` is in hours.mjs.
+export function daylight(sunHeight, source = SUNLIGHT, town = 0) {
   const sunMu = Math.sin((sunHeight * Math.PI) / 180);
   const sunSin = Math.cos((sunHeight * Math.PI) / 180);
   const r = GROUND_RADIUS + 20;
   const c = column(r, sunMu, [0, 0, 0]);
   const seen = sunVisible(r, sunMu);
-  const sun = toLinearRgb(SUNLIGHT.map((e, w) => e * through(c, w) * seen));
+  const sun = toLinearRgb(source.map((e, w) => e * through(c, w) * seen));
 
   const UP = 28;
   const ROUND = 24;
@@ -236,7 +244,7 @@ export function daylight(sunHeight) {
       const phi = (j / (ROUND - 1)) * Math.PI;
       const cosToSun = Math.sin(height) * sunMu + Math.cos(height) * sunSin * Math.cos(phi);
       const { light } = march(r, Math.max(0.0005, Math.sin(height)), sunMu, cosToSun, 48, [airPhase(cosToSun), hazePhase(cosToSun)], bounced);
-      const spectrum = light.map((v, w) => v * SUNLIGHT[w]);
+      const spectrum = light.map((v, w) => v * source[w]);
       sky.set(toLinearRgb(spectrum), (i * ROUND + j) * 3);
       if (i < UP - 1) {
         const next = ((i + 1) / (UP - 1)) ** 2 * (Math.PI / 2);
@@ -247,8 +255,11 @@ export function daylight(sunHeight) {
   }
   // The street outside: pale ground lit by the sun and the sky.
   const street = toLinearRgb(
-    SUNLIGHT.map((e, w) => ((0.24 + (0.1 * (NM[w] - 400)) / 300) / Math.PI) * (e * through(c, w) * seen * Math.max(0, sunMu) + down[w])),
+    source.map((e, w) => ((0.24 + (0.1 * (NM[w] - 400)) / 300) / Math.PI) * (e * through(c, w) * seen * Math.max(0, sunMu) + down[w])),
   );
+
+  const overhead = luminance(sky.subarray((UP - 1) * ROUND * 3));
+  const glow = LAMPS.map((v) => (v * town * overhead) / luminance(LAMPS));
 
   // `up` is the sine of the height, `cosRound` the cosine of the angle from the
   // sun's bearing. Houses across the street hide the lowest few degrees of sky,
@@ -257,9 +268,7 @@ export function daylight(sunHeight) {
     const over = Math.min(1, Math.max(0, (up - 0.02) / 0.2));
     const open = over * over * (3 - 2 * over);
     if (open === 0) {
-      out[0] = street[0];
-      out[1] = street[1];
-      out[2] = street[2];
+      for (let k = 0; k < 3; k++) out[k] = street[k] + glow[k];
       return out;
     }
     const u = Math.sqrt(Math.asin(Math.min(1, up)) / (Math.PI / 2)) * (UP - 1);
@@ -271,7 +280,7 @@ export function daylight(sunHeight) {
     for (let k = 0; k < 3; k++) {
       const at = (a, b) => sky[((i + a) * ROUND + j + b) * 3 + k];
       const above = (at(0, 0) * (1 - fv) + at(0, 1) * fv) * (1 - fu) + (at(1, 0) * (1 - fv) + at(1, 1) * fv) * fu;
-      out[k] = street[k] + (above - street[k]) * open;
+      out[k] = street[k] + (above - street[k]) * open + glow[k];
     }
     return out;
   }
