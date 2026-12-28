@@ -114,6 +114,22 @@ export function sunThroughWindows(sun) {
   };
 }
 
+// The moon moves on while the shutter is open, so its light on the wall is the
+// average of every place it stood in. That's what softens its panes.
+function overTime(track) {
+  const beams = track.map(sunThroughWindows);
+  if (beams.length === 1) return beams[0];
+  return {
+    passes: beams[beams.length >> 1].passes,
+    at(px, py, pz, out) {
+      let seen = 0;
+      for (const beam of beams) seen += beam.at(px, py, pz, out)[0];
+      out[0] = seen / beams.length;
+      return out;
+    },
+  };
+}
+
 const inside = (v, list) => list.some(([a, b]) => v > a && v < b);
 
 // Points spread over both openings, for the light of the sky.
@@ -199,19 +215,19 @@ const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 
 // Light that has bounced off the room at least once, arriving at every node of
 // a coarse grid over the wall. The room is a bare box, so every patch sees every
-// other one and the sums are plain radiosity.
-export function lightTheRoom({ day, sun, lamp, step = 0.08 }) {
+// other one and the sums are plain radiosity. `track` is where the light
+// stood while the picture was taken.
+export function lightTheRoom({ day, sun, track, step = 0.08 }) {
   const all = patches(0.36);
   const N = all.length;
   const direct = new Float64Array(N * 3);
-  const beam = day && sun ? sunThroughWindows(sun) : null;
-  const round = sun ? [sun[0] / Math.hypot(sun[0], sun[2]), sun[2] / Math.hypot(sun[0], sun[2])] : [1, 0];
+  const beam = overTime(track);
+  const round = [sun[0] / Math.hypot(sun[0], sun[2]), sun[2] / Math.hypot(sun[0], sun[2])];
   const hit = [0, 0, 0, 0];
 
   all.forEach((patch, i) => {
     const vector = new Float64Array(9);
-    if (day) fromSky(patch.p, day, round, vector);
-    if (lamp) lamp.reaches(patch.p, vector);
+    fromSky(patch.p, day, round, vector);
     for (let c = 0; c < 3; c++) {
       direct[i * 3 + c] = Math.max(0, patch.n[0] * vector[c * 3] + patch.n[1] * vector[c * 3 + 1] + patch.n[2] * vector[c * 3 + 2]);
     }
@@ -266,8 +282,7 @@ export function lightTheRoom({ day, sun, lamp, step = 0.08 }) {
     for (let i = 0; i < across; i++) {
       const p = [Math.min(ROOM.width - 0.02, Math.max(0.02, i * step)), Math.min(ROOM.height - 0.02, Math.max(0.02, j * step)), 0];
       vector.fill(0);
-      if (day) fromSky(p, day, round, vector);
-      if (lamp) lamp.reaches(p, vector);
+      fromSky(p, day, round, vector);
       for (let k = 0; k < N; k++) {
         const b = all[k];
         if (b.p[2] < 1e-6) continue;
