@@ -52,12 +52,13 @@ On the home page the hour is `now`. `src/lib/hour-now.ts` works out the height o
 
 The pictures in `public/wall` come from `node scripts/wall/render.mjs`, which takes about two minutes for each hour on a small machine:
 
-- `sky.mjs` works out the sun and the sky for a time of day, at sixteen wavelengths.
+- `hours.mjs` says where the sun stands at each hour. They're one day in December at 24.7 degrees north. Only the moon is June's: a full moon in December passes almost overhead, behind this wall, and never shines on it.
+- `sky.mjs` works out the light and the sky for that sun or moon, at sixteen wavelengths.
 - `room.mjs` lets that light into a room through two windows and bounces it around.
 - `plaster.mjs` trowels a wall, stroke by stroke.
 - `picture.mjs` lights the wall, and `develop.mjs` turns the light into a photograph.
 
-There are three views. `wide` never moves, so that in the list of the nine parts you see the light cross the wall. `tall` is for phones. `long` stands beside a lesson and slides down as the page scrolls, by CSS alone, so the light shows how far you are. The files keep their names when they're made again, and browsers keep them for a week.
+There are three views. `wide` never moves, so that in the list of the nine parts you see the light cross the wall. `tall` is for phones. `long` stands beside a lesson and slides down as the page scrolls, by CSS alone, so the light shows how far you are. The files keep their names when they're made again, and browsers keep them for a week, so `TAKEN` in `Wall.tsx` goes up when that happens.
 
 ## Type
 
